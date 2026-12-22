@@ -1,0 +1,111 @@
+.studyBar { grid-template-columns: var(--columns); column-gap: var(--gutter); }
+.studyBar .workLink:first-child { justify-self: start; grid-column: 1 / 4; }
+.studyBar .workLink:last-child { justify-self: end; grid-column: 10 / -1; }
+.studyBar .contentsTrigger { grid-column: 4 / 10; }
+.workLink, .contentsTrigger {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 44px;
+  font-size: var(--small);
+  font-weight: 510;
+}
+.workLink svg { width: 1.25em; height: 1.25em; }
+.workLink svg, .contentsTrigger svg { transition: transform .32s var(--ease), color .32s; }
+.workLink:hover svg { color: var(--accent); transform: translateX(.2rem); }
+.workLink:hover .lucide-chevron-left { transform: translateX(-.2rem); }
+.contentsTrigger span + span { display: none; }
+.contentsTrigger { justify-content: center; min-width: 0; }
+.contentsTrigger span { white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
+.contentsTrigger:hover svg { color: var(--accent); }
+.contentsTrigger:has(+ :popover-open) svg { transform: rotate(180deg); }
+.contents {
+  color: var(--text);
+  background: var(--paper);
+  margin: 0 auto;
+  inset: var(--bar) 0 auto;
+  width: min(27rem, 100%);
+  max-height: calc(90dvh - var(--bar));
+  padding: .25rem min(1.5rem, var(--page)) 1rem;
+  border: 1px solid var(--line);
+  box-shadow: 0 1.5rem 2rem #10101010;
+  overscroll-behavior: contain;
+}
+.contents:popover-open { animation: slideIn .32s var(--ease); }
+.contents a { display: flex; align-items: center; padding-block: .7rem; min-height: 44px; }
+.contents a + a { border-top: 1px solid var(--line); }
+.contents a:hover { text-decoration: underline; text-underline-offset: 4px; }
+@keyframes reading { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .studyBar::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 -1px;
+      height: 2px;
+      background: var(--accent);
+      transform-origin: left;
+      animation: reading linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
+.study header { margin-bottom: 3rem; }
+.study h1 { margin: .15em 0 .4em; }
+.caseCopy {
+  display: grid;
+  grid-template-columns: var(--columns);
+  gap: var(--gutter);
+}
+.caseCopy > :first-child { grid-column: 1 / 6; max-width: 30ch; }
+.caseCopy > :last-child { grid-column: 7 / -1; }
+.caseDeck { font-size: var(--medium); line-height: 1.22; }
+.caseRole { display: grid; justify-items: start; align-content: start; gap: .55rem; }
+.caseRole p, .caseChapter .caseCopy p {
+  font-size: var(--body);
+  max-width: 62ch;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+.caseCopy .workLink { text-decoration: underline dotted 1px; text-underline-offset: 5px; }
+.caseCopy .workLink:hover { text-decoration-style: solid; }
+.caseRole p .workLink { min-height: 0; }
+.caseChapter, .caseNext { margin-top: var(--section); }
+.caseChapter .caseCopy { margin-bottom: 2.5rem; }
+.caseChapter h2, .caseNext h2 { font-size: 3.35rem; }
+.caseNext .caseCard { border-top: 1px solid var(--text); }
+.viewSwitch { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.viewSwitch button { min-height: 44px; font-weight: 500; color: var(--muted); }
+.viewSwitch button:is(:hover,[aria-pressed=true]) {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: .4rem;
+  text-decoration-color: var(--accent);
+}
+.viewCaptions { display: grid; color: var(--muted); max-width: 64ch; margin-top: .5rem; }
+.viewCaptions p { grid-area: 1 / 1; }
+@media (min-width: 1850px) {
+  .caseChapter h2, .caseNext h2 { font-size: 4rem; }
+  .caseRole p, .caseChapter .caseCopy p { font-size: 1.35rem; }
+}
+@media (max-width: 1100px) {
+  .caseChapter h2, .caseNext h2 { font-size: 2.625rem; }
+}
+@media (max-width: 820px) {
+  .caseCopy { grid-template-columns: minmax(0,1fr); gap: 1.25rem; }
+  .caseCopy > :first-child, .caseCopy > :last-child { grid-column: 1; max-width: none; }
+  .caseChapter h2, .caseNext h2 { font-size: 2rem; }
+  .study header { margin-bottom: 1.5rem; }
+  .study h1 { margin: .25em 0 .5em; }
+  .caseChapter .caseCopy { margin-bottom: 1.5rem; }
+  .studyBar { display: flex; justify-content: space-between; gap: 1rem; }
+  .studyBar .workLink { flex-shrink: 0; }
+}
+@media (max-width: 460px) {
+  .contentsTrigger span:first-child { display: none; }
+  .contentsTrigger span + span { display: inline; }
+  .studyBar { gap: .6rem; }
+  .studyBar .workLink, .contentsTrigger { font-size: .84rem; gap: .2rem; }
+  .caseCopy { overflow-wrap: anywhere; }
+  .caseChapter h2, .caseNext h2 { font-size: 1.875rem; }
+}

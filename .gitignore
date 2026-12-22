@@ -1,5 +1,11 @@
 node_modules/
 dist/
+dist-drafts/
+src/work/drafts/
+src/work/components/EverWorkerDemo.jsx
+src/work/components/everworker-demo.css
+public/omburo/assets/cases/everworker/
+public/omburo/assets/case-covers/everworker-*
 .env
 .env.*
 !.env.example

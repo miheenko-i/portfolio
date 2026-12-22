@@ -1,0 +1,54 @@
+.loan-demo {
+  grid-column: 1 / -1;
+  min-width: 0;
+  background: #bbcde8;
+  color: #101933;
+  display: grid;
+  place-items: center;
+  padding: 7.5% 9%;
+  container-type: inline-size;
+  grid-template-columns: minmax(0, 1fr);
+  font: 490 1rem/1.32 var(--font-body);
+  letter-spacing: 0;
+  --bank: #1645ec;
+}
+.loan-demo * { box-sizing: border-box; }
+.loan-demo .loan-panel { width: 100%; display: grid; grid-template-columns: 1.13fr 1fr; border-radius: 1.1em; background: white; overflow: hidden; }
+.loan-demo .loan-inputs, .loan-demo .loan-result { padding: 2.5em; display: flex; flex-direction: column; justify-content: center; }
+.loan-demo .loan-inputs { gap: 1.7em; }
+.loan-demo h3 { font: 600 1.8em/1.1 var(--font-heading); letter-spacing: 0; margin: 0; }
+.loan-demo .loan-tabs { display: flex; background: #eef2f9; padding: .2em; border-radius: .85em; }
+.loan-demo button { font: inherit; font-size: .9em; border: none; letter-spacing: inherit; flex: 1; padding: .65em .1em; cursor: pointer; background: none; color: #48536b; border-radius: .75em; min-height: 42px; }
+.loan-demo button[aria-pressed="true"] { color: var(--bank); background: white; box-shadow: 0 1px 8px #2a4b8022; }
+.loan-demo :focus-visible { outline: 2px solid var(--bank); outline-offset: 2px; }
+.loan-demo .loan-control { display: grid; }
+.loan-demo .loan-control>span, .loan-demo .loan-result dl>div { display: flex; justify-content: space-between; align-items: baseline; }
+.loan-demo .loan-control b { font-size: 1.21em; font-weight: 590; }
+.loan-demo .loan-control>span:last-child { color: #56647c; font-size: .81em; }
+.loan-demo input[type=range] {
+  width: 100%; height: max(42px,2.3em); font: inherit; appearance: none; border: none; padding: 0; margin: 0;
+  cursor: pointer; background: linear-gradient(to right, var(--bank) var(--stop), #dfe6f2 var(--stop)) center / 100% .28em no-repeat;
+}
+.loan-demo .loan-control input::-webkit-slider-thumb { appearance: none; width: 1.25em; height: 1.25em; border-radius: 50%; background: var(--bank); box-shadow: 0 0 0 .16em white, 0 1px 6px #12365b55; }
+.loan-demo .loan-control input::-moz-range-thumb { width: 1.25em; height: 1.25em; border-radius: 50%; background: var(--bank); border: 2px solid white; }
+.loan-demo .loan-result { background: #113ddb; color: white; }
+.loan-demo .loan-result strong { margin: .18em 0 .48em; font-size: 2.8em; line-height: 1.15; font-weight: 580; }
+.loan-demo .loan-result dl, .loan-demo .loan-result dd { margin: 0; }
+.loan-demo .loan-result dl>div { padding: .38em 0; font-variant-numeric: tabular-nums; }
+.loan-demo .loan-result dt { color: #deebff; }
+.loan-demo .loan-result dl>div:last-child { margin-top: .8em; padding: 1em 0 0; border-top: 1px solid #ffffff63; }
+@media (max-width: 1000px) {
+  .loan-demo { padding: 5%; }
+}
+@container (max-width: 850px) {
+  .loan-demo .loan-inputs,.loan-demo .loan-result { padding: 1.65em; }
+}
+@container (max-width: 680px) {
+  .loan-demo .loan-panel { grid-template-columns: 100%; }
+  .loan-demo .loan-panel { font-size: .875rem; }
+  .loan-demo .loan-control > span, .loan-demo .loan-result dl > div { flex-wrap: wrap; gap: .25em; }
+  .loan-demo .loan-inputs,.loan-demo .loan-result { padding: 1.28em; gap: 1.2em; }
+  .loan-demo .loan-result { gap: 0; }
+  .loan-demo .loan-result strong { font-size: 2.25em; }
+  .loan-demo .loan-control b { font-size: 1.09em; }
+}

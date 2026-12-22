@@ -1,0 +1,33 @@
+/* Navigation is still handled by the browser, including history restoration. */
+@view-transition { navigation: auto; }
+@keyframes leavePage {
+  to { opacity: 0; transform: translateY(-2.5rem) scale(.985); }
+}
+@keyframes enterPage {
+  from { opacity: 0; transform: translateY(3.5rem); }
+}
+@keyframes leaveDetail {
+  to { opacity: 0; transform: translateY(3.5rem); }
+}
+@keyframes enterIndex {
+  from { opacity: 0; transform: translateY(-1.75rem) scale(.985); }
+}
+::view-transition-old(root) { animation: leavePage .38s var(--ease) both; }
+::view-transition-new(root) { animation: enterPage .56s var(--ease) both; }
+:root[data-return]::view-transition-old(root) { animation-name: leaveDetail; }
+:root[data-return]::view-transition-new(root) { animation-name: enterIndex; }
+::view-transition-group(project) {
+  animation-duration: .68s;
+  animation-timing-function: cubic-bezier(.64,0,.16,1);
+  z-index: 1;
+}
+::view-transition-image-pair(project) { overflow: clip; }
+::view-transition-old(project), ::view-transition-new(project) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation-duration: .48s;
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-new(*), ::view-transition-old(*) { animation: none !important; }
+}

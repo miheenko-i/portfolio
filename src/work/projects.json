@@ -1,0 +1,4255 @@
+[
+  {
+    "id": "case-belka",
+    "position": 2,
+    "source": "https://new.omburo.com/work/websites/belka-digital",
+    "categories": [
+      "websites"
+    ],
+    "title": "Belka Digital",
+    "website": "https://belka.ai/",
+    "deck": "We designed and built a website in four languages to help mining teams evaluate Belka’s AI system for mineral processing.",
+    "tags": "Web design, development & localization",
+    "services": [
+      "websites",
+      "localization"
+    ],
+    "role": "Website design, development and localization, with assistance from Visual Point.",
+    "slug": "belka",
+    "listing": {
+      "image": {
+        "src": "/assets/case-covers/belka-scene-1440.webp",
+        "srcSet": "/assets/case-covers/belka-scene-768.webp 768w, /assets/case-covers/belka-scene-1440.webp 1440w, /assets/case-covers/belka-scene-2400.webp 2400w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "A yellow haul truck on a winding road in an open-pit mine"
+      },
+      "title": "Belka Digital",
+      "description": "We designed and built a website in four languages to help mining teams evaluate Belka’s AI system for mineral processing.",
+      "tags": "Web design, development & localization"
+    },
+    "cover": 1,
+    "chapters": [
+      {
+        "title": "The operator’s decision",
+        "body": "As the ore changes, a plant operator has to decide whether to adjust the equipment. That decision gave us a way to introduce Belka to a manager evaluating the system. We used footage of a mine and mill to establish where it works, then connected Belka’s reported results to the product page.",
+        "rows": [
+          2
+        ]
+      },
+      {
+        "title": "How the system reaches a recommendation",
+        "body": "An engineer needs to know where a suggested setting comes from. We organized the product page around how Belka combines equipment readings with plant and laboratory data, predicts concentrate quality and recommends an adjustment. A customer interview explains how the system fits into an existing plant.",
+        "rows": [
+          [
+            10,
+            3
+          ],
+          4
+        ]
+      },
+      {
+        "title": "Four languages on a phone",
+        "body": "We adapted the home, product and team pages for English, Spanish, Russian and Kazakh. In our mobile layouts, a three-line English headline takes four lines in Kazakh. We chose Tilda Sans for letters such as Ө and Қ and adjusted line breaks to keep the film and the next step in view.",
+        "rows": [
+          5,
+          [
+            6,
+            7
+          ],
+          9
+        ]
+      },
+      {
+        "title": "The people behind the system",
+        "body": "Choosing an industrial system also means choosing a team to work with. We used the founders’ backgrounds in mining and automation to show what experience they bring to a plant. From there, visitors can reach the right office in their own language.",
+        "rows": [
+          11,
+          8
+        ]
+      },
+      {
+        "title": "A product page a manager can pass on",
+        "body": "The person who first discovers Belka may ask an engineer to review the technical details. We gave each language its own product URL so a manager can send a colleague straight to the explanation in the language they work in."
+      }
+    ],
+    "media": {
+      "1": {
+        "alt": "The Belka.ai homepage on a laptop resting on a steel ledge",
+        "still": {
+          "src": "/assets/cases/belka-ai/01-1440.webp",
+          "srcSet": "/assets/cases/belka-ai/01-768.webp 768w, /assets/cases/belka-ai/01-1440.webp 1440w, /assets/cases/belka-ai/01-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "The Belka.ai homepage on a laptop resting on a steel ledge"
+        },
+        "video": null
+      },
+      "2": {
+        "alt": "The homepage scrolls from a working mine to the results reported by Belka",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/belka-ai/02-2400.mp4",
+          "mobile": "/assets/cases/belka-ai/02-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "The homepage scrolls from mining footage to animated figures",
+          "poster": "/assets/cases/belka-ai/02-1440.webp"
+        }
+      },
+      "3": {
+        "alt": "Four product icons beside a close view of the ore",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/belka-ai/03-2400.mp4",
+          "mobile": "/assets/cases/belka-ai/03-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Four icons draw in sequence beside footage of ore analysis",
+          "poster": "/assets/cases/belka-ai/03-1440.webp"
+        }
+      },
+      "4": {
+        "alt": "The Belka product page moves from a rotating metal form to the process and a customer interview",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/belka-ai/04-2400.mp4",
+          "mobile": "/assets/cases/belka-ai/04-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "The product animation, ore analysis and customer interview",
+          "poster": "/assets/cases/belka-ai/04-1440.webp"
+        }
+      },
+      "5": {
+        "alt": "Mobile homepages in English, Spanish, Russian and Kazakh",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/belka-ai/05-2400.mp4",
+          "mobile": "/assets/cases/belka-ai/05-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "The opening sequence in four languages on mobile",
+          "poster": "/assets/cases/belka-ai/05-1440.webp"
+        }
+      },
+      "6": {
+        "alt": "The letters O and Ө in Manrope and Tilda Sans",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/belka-ai/06-2400.mp4",
+          "mobile": "/assets/cases/belka-ai/06-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Comparing O, A and K with the Kazakh letters Ө, Ә and Қ",
+          "poster": "/assets/cases/belka-ai/06-1440.webp"
+        }
+      },
+      "7": {
+        "alt": "The navigation menu opens and closes on the Kazakh product page",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/belka-ai/07-2400.mp4",
+          "mobile": "/assets/cases/belka-ai/07-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Opening and closing the mobile menu in Kazakh",
+          "poster": "/assets/cases/belka-ai/07-1440.webp"
+        }
+      },
+      "8": {
+        "alt": "The contact page on desktop and mobile",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/belka-ai/08-2400.mp4",
+          "mobile": "/assets/cases/belka-ai/08-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Moving from the team to the contact page on desktop and mobile",
+          "poster": "/assets/cases/belka-ai/08-1440.webp?v=2"
+        }
+      },
+      "9": {
+        "alt": "Opening the language selector and the mobile menu",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/belka-ai/09-2400.mp4",
+          "mobile": "/assets/cases/belka-ai/09-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "The language selector and mobile navigation in use",
+          "poster": "/assets/cases/belka-ai/09-1440.webp"
+        }
+      },
+      "10": {
+        "alt": "A rotating metal form behind the Belka wordmark",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/belka-ai/10-2400.mp4",
+          "mobile": "/assets/cases/belka-ai/10-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "The metallic form rotates behind the Belka wordmark",
+          "poster": "/assets/cases/belka-ai/10-1440.webp"
+        }
+      },
+      "11": {
+        "alt": "The complete English team page on desktop and mobile, including both founders, company values and office contacts",
+        "still": {
+          "src": "/assets/cases/belka-ai/11-1440.webp",
+          "srcSet": "/assets/cases/belka-ai/11-768.webp 768w, /assets/cases/belka-ai/11-1440.webp 1440w, /assets/cases/belka-ai/11-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 3396,
+          "alt": "The complete English team page on desktop and mobile, including both founders, company values and office contacts"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/belka-ai/11-2400.webp"
+      }
+    }
+  },
+  {
+    "id": "case-mighty-buildings",
+    "position": 3,
+    "source": "https://new.omburo.com/work/branding/mighty-buildings",
+    "categories": [
+      "branding"
+    ],
+    "title": "Mighty Buildings",
+    "deck": "An identity for a builder of 3D-printed homes, designed to help buyers picture the finished space.",
+    "tags": "Brand identity",
+    "services": [
+      "branding"
+    ],
+    "role": "Early visual identity and graphic patterns. We created the Courtyard House concept and visitor materials for this case.",
+    "slug": "mighty-buildings",
+    "listing": {
+      "image": {
+        "src": "/assets/cases/mighty-buildings/03-1440.webp",
+        "srcSet": "/assets/cases/mighty-buildings/03-768.webp 768w, /assets/cases/mighty-buildings/03-1440.webp 1440w, /assets/cases/mighty-buildings/03-2880.webp 2880w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "Mighty Buildings sign in the materials library"
+      },
+      "title": "Mighty Buildings",
+      "description": "An identity for a builder of 3D-printed homes, designed to help buyers picture the finished space.",
+      "tags": "Brand identity"
+    },
+    "cover": 1,
+    "chapters": [
+      {
+        "title": "From a printed panel to a home",
+        "body": "An engineer can learn a lot from a sample of a 3D-printed wall. A homebuyer wants to see how that wall would look in the living room. We developed an early identity for Mighty Buildings in graphite and bronze, with a mark and patterns to connect its technical presentations and residential projects.",
+        "rows": [
+          [
+            2,
+            3
+          ],
+          4,
+          5
+        ]
+      },
+      {
+        "title": "After the viewing",
+        "body": "For this case, we imagined a home called Courtyard House. We designed an invitation, visitor passes and a project book that follows the route from the entrance to the terrace. Someone returning from a viewing could use the book to walk a partner through the house.",
+        "rows": [
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            15
+          ],
+          9
+        ]
+      },
+      {
+        "title": "Explaining the building process",
+        "body": "To show what 3D printing means for the finished space, we paired close studies of a printed surface with views of the house. Two short films let viewers follow the house as it takes shape and see how light moves across the ridges of a wall.",
+        "rows": [
+          [
+            10,
+            11
+          ],
+          "courtyardFilms",
+          14
+        ]
+      },
+      {
+        "title": "One identity for the whole visit",
+        "body": "The website concept lets a buyer explore the house or go straight to the materials. The same mark that identifies Mighty Buildings online appears on the invitation and project book, giving visitors a way to recognize the builder long after the viewing."
+      }
+    ],
+    "media": {
+      "1": {
+        "alt": "Mighty Buildings symbol and wordmark",
+        "still": {
+          "src": "/assets/cases/mighty-buildings/01-1440.webp",
+          "srcSet": "/assets/cases/mighty-buildings/01-768.webp 768w, /assets/cases/mighty-buildings/01-1440.webp 1440w, /assets/cases/mighty-buildings/01-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Mighty Buildings symbol and wordmark"
+        },
+        "video": null
+      },
+      "2": {
+        "alt": "Exterior of Courtyard House against the mountains",
+        "still": {
+          "src": "/assets/cases/mighty-buildings/02-1440.webp",
+          "srcSet": "/assets/cases/mighty-buildings/02-768.webp 768w, /assets/cases/mighty-buildings/02-1440.webp 1440w, /assets/cases/mighty-buildings/02-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Exterior of Courtyard House against the mountains"
+        },
+        "video": null
+      },
+      "3": {
+        "alt": "Mighty Buildings sign in the materials library",
+        "still": {
+          "src": "/assets/cases/mighty-buildings/03-1440.webp",
+          "srcSet": "/assets/cases/mighty-buildings/03-768.webp 768w, /assets/cases/mighty-buildings/03-1440.webp 1440w, /assets/cases/mighty-buildings/03-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Mighty Buildings sign in the materials library"
+        },
+        "video": null
+      },
+      "4": {
+        "alt": "Light and dark business cards with an enlarged outline of the Mighty Buildings mark",
+        "still": {
+          "src": "/assets/cases/mighty-buildings/identity/cards-1440.webp",
+          "srcSet": "/assets/cases/mighty-buildings/identity/cards-768.webp 768w, /assets/cases/mighty-buildings/identity/cards-1440.webp 1440w, /assets/cases/mighty-buildings/identity/cards-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Light and dark business cards with an enlarged outline of the Mighty Buildings mark"
+        },
+        "video": null
+      },
+      "5": {
+        "alt": "Scale model of the house and the shaded courtyard",
+        "still": {
+          "src": "/assets/cases/mighty-buildings/05-1440.webp",
+          "srcSet": "/assets/cases/mighty-buildings/05-768.webp 768w, /assets/cases/mighty-buildings/05-1440.webp 1440w, /assets/cases/mighty-buildings/05-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Scale model of the house and the shaded courtyard"
+        },
+        "video": null
+      },
+      "6": {
+        "alt": "Courtyard House project book and design notes",
+        "still": {
+          "src": "/assets/cases/mighty-buildings/06-1440.webp",
+          "srcSet": "/assets/cases/mighty-buildings/06-768.webp 768w, /assets/cases/mighty-buildings/06-1440.webp 1440w, /assets/cases/mighty-buildings/06-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Courtyard House project book and design notes"
+        },
+        "video": null
+      },
+      "7": {
+        "alt": "Studio invitation and matching envelope",
+        "still": {
+          "src": "/assets/cases/mighty-buildings/07-1440.webp",
+          "srcSet": "/assets/cases/mighty-buildings/07-768.webp 768w, /assets/cases/mighty-buildings/07-1440.webp 1440w, /assets/cases/mighty-buildings/07-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Studio invitation and matching envelope"
+        },
+        "video": null
+      },
+      "8": {
+        "alt": "Open house pass with a repeating roof pattern beside a pale green design team pass",
+        "still": {
+          "src": "/assets/cases/mighty-buildings/identity/open-house-1440.webp",
+          "srcSet": "/assets/cases/mighty-buildings/identity/open-house-768.webp 768w, /assets/cases/mighty-buildings/identity/open-house-1440.webp 1440w, /assets/cases/mighty-buildings/identity/open-house-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Open house pass with a repeating roof pattern beside a pale green design team pass"
+        },
+        "video": null
+      },
+      "9": {
+        "alt": "Mighty Buildings van parked outside the house",
+        "still": {
+          "src": "/assets/cases/mighty-buildings/09-1440.webp",
+          "srcSet": "/assets/cases/mighty-buildings/09-768.webp 768w, /assets/cases/mighty-buildings/09-1440.webp 1440w, /assets/cases/mighty-buildings/09-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Mighty Buildings van parked outside the house"
+        },
+        "video": null
+      },
+      "10": {
+        "alt": "Courtyard House presentation cover",
+        "still": {
+          "src": "/assets/cases/mighty-buildings/10-1440.webp",
+          "srcSet": "/assets/cases/mighty-buildings/10-768.webp 768w, /assets/cases/mighty-buildings/10-1440.webp 1440w, /assets/cases/mighty-buildings/10-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Courtyard House presentation cover"
+        },
+        "video": null
+      },
+      "11": {
+        "alt": "Printed material samples showing how a wall is built in layers",
+        "still": {
+          "src": "/assets/cases/mighty-buildings/11-1440.webp",
+          "srcSet": "/assets/cases/mighty-buildings/11-768.webp 768w, /assets/cases/mighty-buildings/11-1440.webp 1440w, /assets/cases/mighty-buildings/11-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Printed material samples showing how a wall is built in layers"
+        },
+        "video": null
+      },
+      "14": {
+        "alt": "Courtyard House website concept with a view into the garden",
+        "still": {
+          "src": "/assets/cases/mighty-buildings/14-1440.webp",
+          "srcSet": "/assets/cases/mighty-buildings/14-768.webp 768w, /assets/cases/mighty-buildings/14-1440.webp 1440w, /assets/cases/mighty-buildings/14-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Courtyard House website concept with a view into the garden"
+        },
+        "video": null
+      },
+      "15": {
+        "alt": "Paul Antonyuk’s Mighty Buildings photo badge for the 3D printing team",
+        "still": {
+          "src": "/assets/cases/mighty-buildings/identity/paul-1440.webp",
+          "srcSet": "/assets/cases/mighty-buildings/identity/paul-768.webp 768w, /assets/cases/mighty-buildings/identity/paul-1440.webp 1440w, /assets/cases/mighty-buildings/identity/paul-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Paul Antonyuk’s Mighty Buildings photo badge for the 3D printing team"
+        },
+        "video": null
+      },
+      "courtyardFilms": {
+        "alt": "Courtyard House grows layer by layer beside light moving across the ridges of a printed wall",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/mighty-buildings/identity/courtyard-2400.mp4",
+          "mobile": "/assets/cases/mighty-buildings/identity/courtyard-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Courtyard House grows layer by layer beside light moving across the ridges of a printed wall",
+          "poster": "/assets/cases/mighty-buildings/identity/courtyard-1440.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "case-di-group",
+    "position": 4,
+    "source": "https://new.omburo.com/work/branding/di-group",
+    "categories": [
+      "branding"
+    ],
+    "title": "DI Group",
+    "deck": "Four divisions needed to sign their own work while keeping the DI Group name recognizable to clients.",
+    "tags": "Brand identity",
+    "services": [
+      "branding"
+    ],
+    "role": "Group and division identities, brand guidelines, print specifications, signage and wayfinding design.",
+    "slug": "di-group",
+    "listing": {
+      "image": {
+        "src": "/assets/cases/di-group/02-1440.webp",
+        "srcSet": "/assets/cases/di-group/02-768.webp 768w, /assets/cases/di-group/02-1440.webp 1440w, /assets/cases/di-group/02-2880.webp 2880w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "DI Group reception and wall sign"
+      },
+      "title": "DI Group",
+      "description": "Four divisions needed to sign their own work while keeping the DI Group name recognizable to clients.",
+      "tags": "Brand identity"
+    },
+    "cover": 1,
+    "chapters": [
+      {
+        "title": "What the divisions share",
+        "body": "A client might start a project with Labs and take it into production with Manufacturing. We designed a family of logos that makes that relationship clear. The letters DI stay in a fixed position while the frame expands to fit each division’s name.",
+        "rows": [
+          2,
+          "divisions",
+          4
+        ]
+      },
+      {
+        "title": "Finding the right team",
+        "body": "We used color to help people find the team they came to see. A visitor meeting Labs can follow the blue from a business card to the office signs. Each division keeps its name alongside its color, so the distinction survives a black-and-white printout.",
+        "rows": [
+          [
+            5,
+            6
+          ],
+          7,
+          8
+        ]
+      },
+      {
+        "title": "Four teams on one project",
+        "body": "We invented a desktop volume control to show how the divisions could present a joint project. A test plan from Labs asks whether the dial can be turned by feel. Manufacturing compares grip finishes, Marketing invites people to try it and Investments considers a first production run.",
+        "rows": [
+          9,
+          [
+            10,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          14
+        ]
+      },
+      {
+        "title": "Putting the guidelines to work",
+        "body": "We documented how to size and position the mark, choose type and reproduce it in print. The guidelines also cover factory lettering, windows and indoor signs. A print supplier and a signage contractor can work from the same rules even when their production methods differ."
+      }
+    ],
+    "media": {
+      "1": {
+        "alt": "DI Group signature in white on charcoal",
+        "still": {
+          "src": "/assets/cases/di-group/01-1440.webp",
+          "srcSet": "/assets/cases/di-group/01-768.webp 768w, /assets/cases/di-group/01-1440.webp 1440w, /assets/cases/di-group/01-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "DI Group signature in white on charcoal"
+        },
+        "video": null
+      },
+      "2": {
+        "alt": "DI Group reception and wall sign",
+        "still": {
+          "src": "/assets/cases/di-group/02-1440.webp",
+          "srcSet": "/assets/cases/di-group/02-768.webp 768w, /assets/cases/di-group/02-1440.webp 1440w, /assets/cases/di-group/02-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "DI Group reception and wall sign"
+        },
+        "video": null
+      },
+      "4": {
+        "alt": "DI Manufacturing sign on the factory exterior",
+        "still": {
+          "src": "/assets/cases/di-group/04-1440.webp",
+          "srcSet": "/assets/cases/di-group/04-768.webp 768w, /assets/cases/di-group/04-1440.webp 1440w, /assets/cases/di-group/04-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "DI Manufacturing sign on the factory exterior"
+        },
+        "video": null
+      },
+      "5": {
+        "alt": "DI Labs business card with a blue reverse",
+        "still": {
+          "src": "/assets/cases/di-group/05-1440.webp",
+          "srcSet": "/assets/cases/di-group/05-768.webp 768w, /assets/cases/di-group/05-1440.webp 1440w, /assets/cases/di-group/05-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "DI Labs business card with a blue reverse"
+        },
+        "video": null
+      },
+      "6": {
+        "alt": "Employee and visitor passes for DI Labs and DI Group",
+        "still": {
+          "src": "/assets/cases/di-group/06-1440.webp",
+          "srcSet": "/assets/cases/di-group/06-768.webp 768w, /assets/cases/di-group/06-1440.webp 1440w, /assets/cases/di-group/06-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Employee and visitor passes for DI Labs and DI Group"
+        },
+        "video": null
+      },
+      "7": {
+        "alt": "Engineer at a microscope and a prototype volume dial",
+        "still": {
+          "src": "/assets/cases/di-group/07-1440.webp",
+          "srcSet": "/assets/cases/di-group/07-768.webp 768w, /assets/cases/di-group/07-1440.webp 1440w, /assets/cases/di-group/07-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Engineer at a microscope and a prototype volume dial"
+        },
+        "video": null
+      },
+      "8": {
+        "alt": "Prototype review cover and test plan",
+        "still": {
+          "src": "/assets/cases/di-group/08-1440.webp",
+          "srcSet": "/assets/cases/di-group/08-768.webp 768w, /assets/cases/di-group/08-1440.webp 1440w, /assets/cases/di-group/08-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Prototype review cover and test plan"
+        },
+        "video": null
+      },
+      "9": {
+        "alt": "Blue opening slide for the desktop dial presentation",
+        "still": {
+          "src": "/assets/cases/di-group/09-1440.webp",
+          "srcSet": "/assets/cases/di-group/09-768.webp 768w, /assets/cases/di-group/09-1440.webp 1440w, /assets/cases/di-group/09-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Blue opening slide for the desktop dial presentation"
+        },
+        "video": null
+      },
+      "10": {
+        "alt": "Volume control concept shown alongside the metal dial",
+        "still": {
+          "src": "/assets/cases/di-group/10-1440.webp",
+          "srcSet": "/assets/cases/di-group/10-768.webp 768w, /assets/cases/di-group/10-1440.webp 1440w, /assets/cases/di-group/10-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Volume control concept shown alongside the metal dial"
+        },
+        "video": null
+      },
+      "11": {
+        "alt": "Close-up of the grooves around the edge of the dial",
+        "still": {
+          "src": "/assets/cases/di-group/11-1440.webp",
+          "srcSet": "/assets/cases/di-group/11-768.webp 768w, /assets/cases/di-group/11-1440.webp 1440w, /assets/cases/di-group/11-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Close-up of the grooves around the edge of the dial"
+        },
+        "video": null
+      },
+      "12": {
+        "alt": "DI Labs and Manufacturing posts about prototyping and grip",
+        "still": {
+          "src": "/assets/cases/di-group/12-1440.webp",
+          "srcSet": "/assets/cases/di-group/12-768.webp 768w, /assets/cases/di-group/12-1440.webp 1440w, /assets/cases/di-group/12-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "DI Labs and Manufacturing posts about prototyping and grip"
+        },
+        "video": null
+      },
+      "13": {
+        "alt": "Marketing and Investments posts about the demo and production run",
+        "still": {
+          "src": "/assets/cases/di-group/13-1440.webp",
+          "srcSet": "/assets/cases/di-group/13-768.webp 768w, /assets/cases/di-group/13-1440.webp 1440w, /assets/cases/di-group/13-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Marketing and Investments posts about the demo and production run"
+        },
+        "video": null
+      },
+      "14": {
+        "alt": "DI Group hardware development homepage",
+        "still": {
+          "src": "/assets/cases/di-group/14-1440.webp",
+          "srcSet": "/assets/cases/di-group/14-768.webp 768w, /assets/cases/di-group/14-1440.webp 1440w, /assets/cases/di-group/14-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "DI Group hardware development homepage"
+        },
+        "video": null
+      },
+      "divisions": {
+        "alt": "The DI frame expands and changes color for Labs, Manufacturing, Marketing and Investments",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/di-group/identity/divisions-2400.mp4",
+          "mobile": "/assets/cases/di-group/identity/divisions-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "The DI frame expands and changes color for Labs, Manufacturing, Marketing and Investments",
+          "poster": "/assets/cases/di-group/identity/divisions-1440.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "case-intosquare",
+    "position": 5,
+    "source": "https://new.omburo.com/work/products/intosquare",
+    "categories": [
+      "products",
+      "websites"
+    ],
+    "title": "IntoSquare",
+    "projectLabel": "Our own product",
+    "website": "https://intosquare.app",
+    "deck": "From a Figma frame to a Squarespace page your client can edit.",
+    "tags": "Product design & development",
+    "services": [
+      "development",
+      "automation",
+      "websites"
+    ],
+    "role": "Figma plugin, Chrome extension and website.",
+    "slug": "intosquare",
+    "listing": {
+      "image": {
+        "src": "/assets/case-covers/intosquare-scene-1440.webp",
+        "srcSet": "/assets/case-covers/intosquare-scene-768.webp 768w, /assets/case-covers/intosquare-scene-1440.webp 1440w, /assets/case-covers/intosquare-scene-2400.webp 2400w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "The red lamp from IntoSquare’s demo shop in warm afternoon light"
+      },
+      "title": "IntoSquare",
+      "description": "From a Figma frame to a Squarespace page your client can edit.",
+      "tags": "Product design & development"
+    },
+    "cover": 1,
+    "chapters": [
+      {
+        "title": "The first edit",
+        "body": "A shop owner needs to change a headline. We wanted that to take one click in Squarespace, even though the page started in Figma.",
+        "rows": [
+          2
+        ]
+      },
+      {
+        "title": "One frame, two tools",
+        "body": "Copy the frame in Figma. Preview it in Chrome, then choose where it goes on the page.",
+        "views": [
+          {
+            "label": "Blocks",
+            "pair": [
+              3,
+              4
+            ],
+            "caption": "Keep a heading and paragraph together as a Stack, or place each block freely on the grid."
+          },
+          {
+            "label": "Styles",
+            "pair": [
+              9,
+              10
+            ],
+            "caption": "Pick up type and colors from local styles or a selection on the canvas."
+          }
+        ]
+      },
+      {
+        "title": "One section or the whole site?",
+        "body": "A new section shouldn’t change every page. Site Styles has its own review step, so designers can back up the theme before applying fonts, colors and buttons site-wide.",
+        "rows": [
+          5
+        ]
+      },
+      {
+        "title": "Start with a reference",
+        "body": "Smart mode turns a screenshot or a short brief into a draft. Here’s the same workflow with a photo gallery and a restaurant page.",
+        "rows": [
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      {
+        "title": "Try it before installing",
+        "body": "On the product site, switch to mobile, change the palette and see which parts of the design stay editable.",
+        "rows": [
+          8
+        ]
+      },
+      {
+        "title": "Back at the shop",
+        "body": "The owner can swap a photo, rewrite the headline or change a button directly in Squarespace."
+      }
+    ],
+    "media": {
+      "1": {
+        "alt": "IntoSquare wordmark beside a red table lamp selected in Figma",
+        "still": {
+          "src": "/assets/cases/intosquare/01-1440.webp",
+          "srcSet": "/assets/cases/intosquare/01-768.webp 768w, /assets/cases/intosquare/01-1440.webp 1440w, /assets/cases/intosquare/01-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "IntoSquare wordmark beside a red table lamp selected in Figma"
+        },
+        "video": null
+      },
+      "2": {
+        "alt": "The lamp shop headline selected for editing in Squarespace",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/intosquare/02-2400.mp4",
+          "mobile": "/assets/cases/intosquare/02-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Import a Figma frame and edit the lamp headline in Squarespace",
+          "poster": "/assets/cases/intosquare/02-1440.webp"
+        }
+      },
+      "3": {
+        "alt": "The Figma plugin with a Lamp collection frame and mobile layout options",
+        "still": {
+          "src": "/assets/cases/intosquare/03-1440.webp",
+          "srcSet": "/assets/cases/intosquare/03-768.webp 768w, /assets/cases/intosquare/03-1440.webp 1440w, /assets/cases/intosquare/03-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1728,
+          "alt": "The Figma plugin with a Lamp collection frame and mobile layout options"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/intosquare/03-2400.webp"
+      },
+      "4": {
+        "alt": "The Chrome extension with the Moro site selected as the import destination",
+        "still": {
+          "src": "/assets/cases/intosquare/04-1440.webp",
+          "srcSet": "/assets/cases/intosquare/04-768.webp 768w, /assets/cases/intosquare/04-1440.webp 1440w, /assets/cases/intosquare/04-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1728,
+          "alt": "The Chrome extension with the Moro site selected as the import destination"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/intosquare/04-2400.webp"
+      },
+      "5": {
+        "alt": "The citrus shop with blue typography, pink background and blood oranges",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/intosquare/05-2400.mp4",
+          "mobile": "/assets/cases/intosquare/05-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Apply a Figma palette and type styles to the citrus shop",
+          "poster": "/assets/cases/intosquare/05-1440.webp"
+        }
+      },
+      "6": {
+        "alt": "A Travel Journal gallery with three architectural photographs",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/intosquare/06-2400.mp4",
+          "mobile": "/assets/cases/intosquare/06-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Build a gallery from a screenshot and three new photos in Smart Mode",
+          "poster": "/assets/cases/intosquare/06-1440.webp"
+        }
+      },
+      "7": {
+        "alt": "Casa Rossa booking section with a terracotta arch facing the sea",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/intosquare/07-2400.mp4",
+          "mobile": "/assets/cases/intosquare/07-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Create the Casa Rossa section from a prompt and a photo in Smart Mode",
+          "poster": "/assets/cases/intosquare/07-1440.webp"
+        }
+      },
+      "8": {
+        "alt": "The interactive Squarespace block example on the IntoSquare website",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/intosquare/08-2400.mp4",
+          "mobile": "/assets/cases/intosquare/08-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Try the interactive examples on the IntoSquare website",
+          "poster": "/assets/cases/intosquare/08-1440.webp"
+        }
+      },
+      "9": {
+        "alt": "Styles in Figma with options to scan local styles or samples on the canvas",
+        "still": {
+          "src": "/assets/cases/intosquare/09-1440.webp",
+          "srcSet": "/assets/cases/intosquare/09-768.webp 768w, /assets/cases/intosquare/09-1440.webp 1440w, /assets/cases/intosquare/09-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1728,
+          "alt": "Styles in Figma with options to scan local styles or samples on the canvas"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/intosquare/09-2400.webp"
+      },
+      "10": {
+        "alt": "Styles in Chrome with controls to back up the current theme and apply site styles",
+        "still": {
+          "src": "/assets/cases/intosquare/10-1440.webp",
+          "srcSet": "/assets/cases/intosquare/10-768.webp 768w, /assets/cases/intosquare/10-1440.webp 1440w, /assets/cases/intosquare/10-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1728,
+          "alt": "Styles in Chrome with controls to back up the current theme and apply site styles"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/intosquare/10-2400.webp"
+      }
+    }
+  },
+  {
+    "id": "case-verger",
+    "position": 6,
+    "source": "https://new.omburo.com/work/products/verger",
+    "categories": [
+      "products",
+      "branding"
+    ],
+    "title": "Verger",
+    "projectLabel": "Our own product",
+    "website": "https://verger.city/",
+    "deck": "We built Verger to help travellers find places in a new city using the ones they love at home.",
+    "tags": "Brand identity, product design & development, AI integration",
+    "services": [
+      "development",
+      "branding",
+      "automation"
+    ],
+    "role": "We designed the visual identity, logo animation and mobile interface, built the web app and connected AI recommendations to place data.",
+    "slug": "verger",
+    "listing": {
+      "image": {
+        "src": "/assets/case-covers/verger-scene-1440.webp",
+        "srcSet": "/assets/case-covers/verger-scene-768.webp 768w, /assets/case-covers/verger-scene-1440.webp 1440w, /assets/case-covers/verger-scene-2400.webp 2400w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "A Vergi charm on a backpack overlooking a Lisbon tram"
+      },
+      "title": "Verger",
+      "description": "We built a travel app that uses five favourite places to suggest where to go in a new city.",
+      "tags": "Our product · Brand identity, product design & AI"
+    },
+    "cover": 1,
+    "chapters": [
+      {
+        "title": "What makes a café yours?",
+        "body": "Two people can give the same café five stars. One loves the crowd. The other goes early for the quiet window seat. We wanted the app to pick up on that difference. After sign-up, a short guide asks people to start with five places they already know.",
+        "rows": [
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "title": "Five favourites in London",
+        "body": "A gallery and a coffee shop can both have quiet corners and plenty of natural light. We show people what the AI picked up from their favourites so they can correct a guess or add a missing interest. We used a sample profile and fictional venues for this trip.",
+        "rows": [
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      {
+        "title": "A morning in Lisbon",
+        "body": "There’s time for a coffee before a meeting. We let the traveller switch off modern art and small galleries for this search while keeping both interests in their profile.",
+        "rows": [
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      {
+        "title": "A travelling companion",
+        "body": "The coloured dots that settle into the V gave us a way to introduce movement in a very small space. We saved the bigger gesture for the wait between choosing a city and getting results. Vergi, our little explorer, dances beside a timer and a cancel button.",
+        "rows": [
+          8
+        ]
+      },
+      {
+        "title": "Why this place?",
+        "body": "A recommendation is easier to judge when you can see what prompted it. We put the matching interests beside each place. On a larger screen, the traveller can compare three cafés at a glance and open the shortlist in Maps.",
+        "rows": [
+          13
+        ]
+      },
+      {
+        "title": "Saved for Saturday",
+        "body": "The garden at The Greenhouse looks like a good spot for coffee with a friend on Saturday. A tap on “Want to visit” saves it to the Wishlist. We kept bookmarks out of the taste profile because a plan says little about how the visit will go.",
+        "rows": [
+          [
+            9,
+            10
+          ]
+        ]
+      },
+      {
+        "title": "After the first visit",
+        "body": "For coffee before the meeting, the traveller picks Jardim Coffee and finds a quiet seat by the window. Tapping “Loved it” adds the café to My taste, so Verger can use that visit to suggest places on the next trip.",
+        "rows": [
+          [
+            11,
+            12
+          ]
+        ]
+      },
+      {
+        "title": "A profile that travels",
+        "body": "The traveller now has favourites in London and Lisbon. They can revisit either collection and decide which places should shape future trips. Verger is currently open for early access."
+      }
+    ],
+    "media": {
+      "1": {
+        "alt": "The Verger wordmark and Vergi, a lavender explorer with a backpack and sun hat",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/verger/01-2400.mp4",
+          "mobile": "/assets/cases/verger/01-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Coloured dots bounce into the V of the Verger logo",
+          "poster": "/assets/cases/verger/01-1440.webp"
+        }
+      },
+      "2": {
+        "alt": "The Verger logo and rotating venue types on the early access page",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/verger/02-2400.mp4",
+          "mobile": "/assets/cases/verger/02-1024.mp4",
+          "width": 2400,
+          "height": 2880,
+          "label": "The Verger logo animates as the headline cycles through eight types of places",
+          "poster": "/assets/cases/verger/02-1440.webp?v=2"
+        }
+      },
+      "3": {
+        "alt": "The first-run guide asks for five favourite places",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/verger/03-2400.mp4",
+          "mobile": "/assets/cases/verger/03-1024.mp4",
+          "width": 2400,
+          "height": 2880,
+          "label": "First sign-in and the guide to choosing favourite places",
+          "poster": "/assets/cases/verger/03-1440.webp"
+        }
+      },
+      "4": {
+        "alt": "A search for Field Gallery in London while building a taste profile",
+        "still": {
+          "src": "/assets/cases/verger/04-1440.webp",
+          "srcSet": "/assets/cases/verger/04-768.webp 768w, /assets/cases/verger/04-1440.webp 1440w, /assets/cases/verger/04-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1728,
+          "alt": "A search for Field Gallery in London while building a taste profile"
+        },
+        "video": null
+      },
+      "5": {
+        "alt": "Editable interests inferred from favourite places, including natural light and quiet corners",
+        "still": {
+          "src": "/assets/cases/verger/05-1440.webp",
+          "srcSet": "/assets/cases/verger/05-768.webp 768w, /assets/cases/verger/05-1440.webp 1440w, /assets/cases/verger/05-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1728,
+          "alt": "Editable interests inferred from favourite places, including natural light and quiet corners"
+        },
+        "video": null
+      },
+      "6": {
+        "alt": "City search results with country flags, starting with Lisbon in Portugal",
+        "still": {
+          "src": "/assets/cases/verger/06-1440.webp?v=3",
+          "srcSet": "/assets/cases/verger/06-768.webp?v=3 768w, /assets/cases/verger/06-1440.webp?v=3 1440w, /assets/cases/verger/06-2400.webp?v=3 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1728,
+          "alt": "City search results with country flags, starting with Lisbon in Portugal"
+        },
+        "video": null
+      },
+      "7": {
+        "alt": "Modern art and small galleries switched off for the Lisbon search",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/verger/07-2400.mp4",
+          "mobile": "/assets/cases/verger/07-1024.mp4",
+          "width": 2400,
+          "height": 2880,
+          "label": "Turn off two interests for just this search",
+          "poster": "/assets/cases/verger/07-1440.webp"
+        }
+      },
+      "8": {
+        "alt": "Vergi dances while Verger looks for places in Lisbon",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/verger/08-2400.mp4",
+          "mobile": "/assets/cases/verger/08-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Vergi dances while the search timer counts up",
+          "poster": "/assets/cases/verger/08-1440.webp"
+        }
+      },
+      "9": {
+        "alt": "The Greenhouse in Estrela, with a garden photo and matching interests",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/verger/09-2400.mp4?v=2",
+          "mobile": "/assets/cases/verger/09-1024.mp4?v=2",
+          "width": 2400,
+          "height": 2880,
+          "label": "Open The Greenhouse in Explore and save it to the Wishlist",
+          "poster": "/assets/cases/verger/09-1440.webp?v=2"
+        }
+      },
+      "10": {
+        "alt": "The Lisbon Wishlist with Riverside Museum and The Greenhouse",
+        "still": {
+          "src": "/assets/cases/verger/10-1440.webp?v=2",
+          "srcSet": "/assets/cases/verger/10-768.webp?v=2 768w, /assets/cases/verger/10-1440.webp?v=2 1440w, /assets/cases/verger/10-2400.webp?v=2 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1728,
+          "alt": "The Lisbon Wishlist with Riverside Museum and The Greenhouse"
+        },
+        "video": null
+      },
+      "11": {
+        "alt": "The café marked as both saved and loved",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/verger/11-2400.mp4",
+          "mobile": "/assets/cases/verger/11-1024.mp4",
+          "width": 2400,
+          "height": 2880,
+          "label": "Tap the heart to add Jardim Coffee to My taste",
+          "poster": "/assets/cases/verger/11-1440.webp"
+        }
+      },
+      "12": {
+        "alt": "Favourite places in Lisbon, with Galeria Azul and Jardim Coffee",
+        "still": {
+          "src": "/assets/cases/verger/12-1440.webp?v=3",
+          "srcSet": "/assets/cases/verger/12-768.webp?v=3 768w, /assets/cases/verger/12-1440.webp?v=3 1440w, /assets/cases/verger/12-2400.webp?v=3 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1728,
+          "alt": "Favourite places in Lisbon, with Galeria Azul and Jardim Coffee"
+        },
+        "video": null
+      },
+      "13": {
+        "alt": "The desktop Explore page compares three cafés in Lisbon and shows their matching interests",
+        "still": {
+          "src": "/assets/cases/verger/13-1440.webp",
+          "srcSet": "/assets/cases/verger/13-768.webp 768w, /assets/cases/verger/13-1440.webp 1440w, /assets/cases/verger/13-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1386,
+          "alt": "The desktop Explore page compares three cafés in Lisbon and shows their matching interests"
+        },
+        "video": null
+      }
+    }
+  },
+  {
+    "id": "case-hotkeys",
+    "position": 7,
+    "source": "https://new.omburo.com/work/products/google-slides-hotkeys",
+    "categories": [
+      "products"
+    ],
+    "title": "Google Slides Hotkeys",
+    "projectLabel": "Our own product",
+    "website": "https://chromewebstore.google.com/detail/google-slides-hotkeys/apajomfjhfpdcgllbjhigjnemanjdkla",
+    "deck": "We built a Chrome extension for people who spend hours in Google Slides, with 31 shortcuts they can customize.",
+    "tags": "Product design & development",
+    "services": [
+      "development"
+    ],
+    "role": "Product and interface design, Chrome extension development, localization and release.",
+    "slug": "hotkeys",
+    "listing": {
+      "image": {
+        "src": "/assets/case-covers/hotkeys-scene-1440.webp",
+        "srcSet": "/assets/case-covers/hotkeys-scene-768.webp 768w, /assets/case-covers/hotkeys-scene-1440.webp 1440w, /assets/case-covers/hotkeys-scene-2400.webp 2400w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "A yellow key with the Google Slides Hotkeys lightning symbol"
+      },
+      "title": "Google Slides Hotkeys",
+      "description": "We built a Chrome extension for people who spend hours in Google Slides, with 31 shortcuts they can customize.",
+      "tags": "Product design & development"
+    },
+    "cover": 1,
+    "chapters": [
+      {
+        "title": "Two trips through the Arrange menu",
+        "body": "Line up three graphics, then give them equal space. Each step sends you back to the same menu. We built Google Slides Hotkeys for people who repeat those adjustments across a whole presentation. Try both shortcuts in the demo below using the buttons or the keys shown.",
+        "demo": "hotkeys"
+      },
+      {
+        "title": "Seeing which tool is active",
+        "body": "A keyboard shortcut can change the drawing tool while the cursor stays on the slide. We put a small label next to the cursor so people can cycle through shapes and see what they’ll draw next without looking back at the toolbar.",
+        "rows": [
+          2
+        ]
+      },
+      {
+        "title": "A second way to run a command",
+        "body": "We wanted the extension to be useful on the first slide, before anyone had learned a shortcut. We made the cheat sheet searchable and let people run commands directly from it. Search for “rotate” and choose a direction. The panel closes and the graphic turns while it stays selected.",
+        "rows": [
+          5
+        ]
+      },
+      {
+        "title": "Learning at your own pace",
+        "body": "A newcomer may want to study the commands before switching on the shortcuts. An experienced user may want the whole screen for the slide. We gave the panel and the shortcuts separate switches so people can use either one on its own.",
+        "views": [
+          {
+            "label": "English",
+            "pair": [
+              3,
+              4
+            ]
+          },
+          {
+            "label": "Español",
+            "pair": [
+              7,
+              8
+            ]
+          },
+          {
+            "label": "Русский",
+            "pair": [
+              9,
+              10
+            ]
+          },
+          {
+            "label": "简体中文",
+            "pair": [
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Keeping habits from other tools",
+        "body": "Designers moving between Figma and Slides are used to particular key combinations. We built a Figma preset and made individual commands editable so people can keep the shortcuts they already use to draw, arrange and style objects.",
+        "rows": [
+          6
+        ]
+      },
+      {
+        "title": "Working across languages",
+        "body": "We published the extension in English, Spanish, Russian and Simplified Chinese. We also made it recognize the editor’s menu labels independently of the panel language. A designer can keep the cheat sheet in English while working in a Spanish editor."
+      }
+    ],
+    "media": {
+      "1": {
+        "alt": "Three rows of graphics on a yellow slide in Google Slides, with the shortcut for vertical spacing",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/hotkeys/01-layout-2400.mp4",
+          "mobile": "/assets/cases/hotkeys/01-layout-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Use keyboard shortcuts to rotate, duplicate, flip, align and evenly space graphics in Google Slides",
+          "poster": "/assets/cases/hotkeys/01-layout-1440.webp"
+        }
+      },
+      "2": {
+        "alt": "A yellow ellipse and the keys for changing its fill",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/hotkeys/02-2400.mp4",
+          "mobile": "/assets/cases/hotkeys/02-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Cycle through the shape tools, draw an ellipse and change its fill",
+          "poster": "/assets/cases/hotkeys/02-1440.webp"
+        }
+      },
+      "3": {
+        "alt": "Dark English extension panel with two independent switches",
+        "still": {
+          "src": "/assets/cases/hotkeys/03-1440.webp",
+          "srcSet": "/assets/cases/hotkeys/03-768.webp 768w, /assets/cases/hotkeys/03-1440.webp 1440w, /assets/cases/hotkeys/03-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Dark English extension panel with two independent switches"
+        },
+        "video": null
+      },
+      "4": {
+        "alt": "Light English extension panel with two independent switches",
+        "still": {
+          "src": "/assets/cases/hotkeys/04-1440.webp",
+          "srcSet": "/assets/cases/hotkeys/04-768.webp 768w, /assets/cases/hotkeys/04-1440.webp 1440w, /assets/cases/hotkeys/04-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Light English extension panel with two independent switches"
+        },
+        "video": null
+      },
+      "5": {
+        "alt": "Results for rotate in the keyboard shortcut list",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/hotkeys/05-2400.mp4",
+          "mobile": "/assets/cases/hotkeys/05-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Search for rotate in the shortcut list and turn a graphic clockwise",
+          "poster": "/assets/cases/hotkeys/05-1440.webp"
+        }
+      },
+      "6": {
+        "alt": "Custom shortcuts in dark mode",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/hotkeys/06-2400.mp4",
+          "mobile": "/assets/cases/hotkeys/06-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Reassign the Align left shortcut and switch to dark mode",
+          "poster": "/assets/cases/hotkeys/06-1440.webp"
+        }
+      },
+      "7": {
+        "alt": "Panel oscuro de Google Slides Hotkeys en español",
+        "still": {
+          "src": "/assets/cases/hotkeys/07-1440.webp",
+          "srcSet": "/assets/cases/hotkeys/07-768.webp 768w, /assets/cases/hotkeys/07-1440.webp 1440w, /assets/cases/hotkeys/07-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Panel oscuro de Google Slides Hotkeys en español"
+        },
+        "video": null
+      },
+      "8": {
+        "alt": "Panel claro de Google Slides Hotkeys en español",
+        "still": {
+          "src": "/assets/cases/hotkeys/08-1440.webp",
+          "srcSet": "/assets/cases/hotkeys/08-768.webp 768w, /assets/cases/hotkeys/08-1440.webp 1440w, /assets/cases/hotkeys/08-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Panel claro de Google Slides Hotkeys en español"
+        },
+        "video": null
+      },
+      "9": {
+        "alt": "Тёмная панель расширения на русском языке",
+        "still": {
+          "src": "/assets/cases/hotkeys/09-1440.webp",
+          "srcSet": "/assets/cases/hotkeys/09-768.webp 768w, /assets/cases/hotkeys/09-1440.webp 1440w, /assets/cases/hotkeys/09-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Тёмная панель расширения на русском языке"
+        },
+        "video": null
+      },
+      "10": {
+        "alt": "Светлая панель расширения на русском языке",
+        "still": {
+          "src": "/assets/cases/hotkeys/10-1440.webp",
+          "srcSet": "/assets/cases/hotkeys/10-768.webp 768w, /assets/cases/hotkeys/10-1440.webp 1440w, /assets/cases/hotkeys/10-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Светлая панель расширения на русском языке"
+        },
+        "video": null
+      },
+      "11": {
+        "alt": "简体中文深色快捷键面板",
+        "still": {
+          "src": "/assets/cases/hotkeys/11-1440.webp",
+          "srcSet": "/assets/cases/hotkeys/11-768.webp 768w, /assets/cases/hotkeys/11-1440.webp 1440w, /assets/cases/hotkeys/11-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "简体中文深色快捷键面板"
+        },
+        "video": null
+      },
+      "12": {
+        "alt": "简体中文浅色快捷键面板",
+        "still": {
+          "src": "/assets/cases/hotkeys/12-1440.webp",
+          "srcSet": "/assets/cases/hotkeys/12-768.webp 768w, /assets/cases/hotkeys/12-1440.webp 1440w, /assets/cases/hotkeys/12-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "简体中文浅色快捷键面板"
+        },
+        "video": null
+      }
+    },
+    "demoAssets": [
+      "/assets/cases/hotkeys/rings.svg",
+      "/assets/cases/hotkeys/quarters.svg",
+      "/assets/cases/hotkeys/bloom.svg"
+    ]
+  },
+  {
+    "id": "case-mino",
+    "position": 8,
+    "source": "https://new.omburo.com/work/branding/mino",
+    "categories": [
+      "branding"
+    ],
+    "title": "MINO",
+    "deck": "For Los Angeles mover MINO, we created an identity customers could recognize from their first estimate to moving day.",
+    "tags": "Brand identity",
+    "services": [
+      "branding"
+    ],
+    "role": "Logo, typography and color palette, with concepts for crew uniforms, packaging, a moving guide and a website.",
+    "slug": "mino",
+    "listing": {
+      "image": {
+        "src": "/assets/cases/mino/02-1440.webp",
+        "srcSet": "/assets/cases/mino/02-768.webp 768w, /assets/cases/mino/02-1440.webp 1440w, /assets/cases/mino/02-2880.webp 2880w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "Yellow MINO symbol embroidered on a brown crew cap"
+      },
+      "title": "MINO",
+      "description": "For Los Angeles mover MINO, we created an identity customers could recognize from their first estimate to moving day.",
+      "tags": "Brand identity"
+    },
+    "cover": 1,
+    "chapters": [
+      {
+        "title": "From a name to a familiar symbol",
+        "body": "When a crew arrives at the door, the customer wants to know they’re letting in the people they booked. We drew two opposing arrows with an N in the space between them. The uniform concept shows how the symbol can identify a crew member even without the full company name.",
+        "rows": [
+          [
+            2,
+            3
+          ],
+          4,
+          5
+        ]
+      },
+      {
+        "title": "What goes where, and what comes out first",
+        "body": "We explored how MINO could help customers plan their first evening in a new home. A “Kitchen” label gets a box to the right room but still leaves the family looking for the kettle. Our sample guide pairs room labels with a simple instruction to load the “Open first” box last.",
+        "rows": [
+          [
+            6,
+            7
+          ],
+          8,
+          9
+        ]
+      },
+      {
+        "title": "Offering useful advice before the booking",
+        "body": "We carried the packing advice into sample social posts and a website concept. A person still planning the move can use the tips straight away. When they know where they’re headed and what they’re taking, the site invites them to request an estimate.",
+        "rows": [
+          [
+            10,
+            11
+          ],
+          12
+        ]
+      },
+      {
+        "title": "One logo, different suppliers",
+        "body": "A printer making tape and an embroiderer stitching a cap work with different constraints. We designed light and dark versions of the wordmark and a single-color symbol. The uniform and packaging concepts show where each version would work best."
+      }
+    ],
+    "media": {
+      "1": {
+        "alt": "MINO wordmark with two yellow arrows forming the N",
+        "still": {
+          "src": "/assets/cases/mino/01-1440.webp",
+          "srcSet": "/assets/cases/mino/01-768.webp 768w, /assets/cases/mino/01-1440.webp 1440w, /assets/cases/mino/01-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "MINO wordmark with two yellow arrows forming the N"
+        },
+        "video": null
+      },
+      "2": {
+        "alt": "Yellow MINO symbol embroidered on a brown crew cap",
+        "still": {
+          "src": "/assets/cases/mino/02-1440.webp",
+          "srcSet": "/assets/cases/mino/02-768.webp 768w, /assets/cases/mino/02-1440.webp 1440w, /assets/cases/mino/02-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Yellow MINO symbol embroidered on a brown crew cap"
+        },
+        "video": null
+      },
+      "3": {
+        "alt": "Crew shirt and packing tape carrying the arrow symbol",
+        "still": {
+          "src": "/assets/cases/mino/03-1440.webp",
+          "srcSet": "/assets/cases/mino/03-768.webp 768w, /assets/cases/mino/03-1440.webp 1440w, /assets/cases/mino/03-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Crew shirt and packing tape carrying the arrow symbol"
+        },
+        "video": null
+      },
+      "4": {
+        "alt": "Kitchen and Open first labels for moving boxes",
+        "still": {
+          "src": "/assets/cases/mino/04-1440.webp",
+          "srcSet": "/assets/cases/mino/04-768.webp 768w, /assets/cases/mino/04-1440.webp 1440w, /assets/cases/mino/04-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Kitchen and Open first labels for moving boxes"
+        },
+        "video": null
+      },
+      "5": {
+        "alt": "MINO sign at the dispatch desk",
+        "still": {
+          "src": "/assets/cases/mino/05-1440.webp",
+          "srcSet": "/assets/cases/mino/05-768.webp 768w, /assets/cases/mino/05-1440.webp 1440w, /assets/cases/mino/05-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "MINO sign at the dispatch desk"
+        },
+        "video": null
+      },
+      "6": {
+        "alt": "Move coordinator’s business card in cream and brown",
+        "still": {
+          "src": "/assets/cases/mino/06-1440.webp",
+          "srcSet": "/assets/cases/mino/06-768.webp 768w, /assets/cases/mino/06-1440.webp 1440w, /assets/cases/mino/06-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Move coordinator’s business card in cream and brown"
+        },
+        "video": null
+      },
+      "7": {
+        "alt": "Moving day guide and move plan",
+        "still": {
+          "src": "/assets/cases/mino/07-1440.webp",
+          "srcSet": "/assets/cases/mino/07-768.webp 768w, /assets/cases/mino/07-1440.webp 1440w, /assets/cases/mino/07-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Moving day guide and move plan"
+        },
+        "video": null
+      },
+      "8": {
+        "alt": "Moving across LA presentation cover",
+        "still": {
+          "src": "/assets/cases/mino/08-1440.webp",
+          "srcSet": "/assets/cases/mino/08-768.webp 768w, /assets/cases/mino/08-1440.webp 1440w, /assets/cases/mino/08-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Moving across LA presentation cover"
+        },
+        "video": null
+      },
+      "9": {
+        "alt": "Packing guide showing a kettle set aside for the first night",
+        "still": {
+          "src": "/assets/cases/mino/09-1440.webp",
+          "srcSet": "/assets/cases/mino/09-768.webp 768w, /assets/cases/mino/09-1440.webp 1440w, /assets/cases/mino/09-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Packing guide showing a kettle set aside for the first night"
+        },
+        "video": null
+      },
+      "10": {
+        "alt": "Last in, first out packing tip alongside a mover in uniform",
+        "still": {
+          "src": "/assets/cases/mino/10-1440.webp",
+          "srcSet": "/assets/cases/mino/10-768.webp 768w, /assets/cases/mino/10-1440.webp 1440w, /assets/cases/mino/10-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Last in, first out packing tip alongside a mover in uniform"
+        },
+        "video": null
+      },
+      "11": {
+        "alt": "Social posts about finding the kettle and requesting a quote",
+        "still": {
+          "src": "/assets/cases/mino/11-1440.webp",
+          "srcSet": "/assets/cases/mino/11-768.webp 768w, /assets/cases/mino/11-1440.webp 1440w, /assets/cases/mino/11-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Social posts about finding the kettle and requesting a quote"
+        },
+        "video": null
+      },
+      "12": {
+        "alt": "MINO homepage with an estimate request and a family packing",
+        "still": {
+          "src": "/assets/cases/mino/12-1440.webp",
+          "srcSet": "/assets/cases/mino/12-768.webp 768w, /assets/cases/mino/12-1440.webp 1440w, /assets/cases/mino/12-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "MINO homepage with an estimate request and a family packing"
+        },
+        "video": null
+      }
+    }
+  },
+  {
+    "id": "case-intana",
+    "position": 9,
+    "source": "https://new.omburo.com/work/branding/intana-legal",
+    "categories": [
+      "branding",
+      "websites"
+    ],
+    "title": "Intana Legal",
+    "deck": "Intana came to us with a name. We designed the law firm’s identity and stayed on for two years.",
+    "tags": "Brand identity, web design & print",
+    "services": [
+      "branding",
+      "websites",
+      "presentations"
+    ],
+    "role": "Visual identity, website design, client documents, presentations, brochures, email campaigns and social media design.",
+    "slug": "intana",
+    "listing": {
+      "image": {
+        "src": "/assets/cases/intana/02-1440.webp?v=2",
+        "srcSet": "/assets/cases/intana/02-768.webp?v=2 768w, /assets/cases/intana/02-1440.webp?v=2 1440w, /assets/cases/intana/02-2880.webp?v=2 2880w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "Intana Legal street sign with the red corner aligned over the letter t"
+      },
+      "title": "Intana Legal",
+      "description": "Intana came to us with a name. We designed the law firm’s identity and stayed on for two years.",
+      "tags": "Brand identity, web design & print"
+    },
+    "cover": 1,
+    "chapters": [
+      {
+        "title": "A signature for the firm’s work",
+        "body": "A letter from Intana might land on a client’s desk alongside papers from several other advisers. We wanted the firm’s work to be easy to pick out. We gave the wordmark a red fold, repeated it on letters and folders, and drew monochrome versions for office printing. The reception rendering shows the mark at architectural scale.",
+        "rows": [
+          2,
+          4,
+          [
+            3,
+            6
+          ],
+          5
+        ]
+      },
+      {
+        "title": "Finding the right lawyer",
+        "body": "A property buyer may know the problem well and know very little about the firm. We designed the site so visitors can start with a practice area, find the lawyers who handle that kind of work and contact the team.",
+        "rows": [
+          "websiteConcept",
+          [
+            19,
+            20
+          ]
+        ]
+      },
+      {
+        "title": "What a client needs to decide",
+        "body": "Our templates give the lawyers a structure for briefing a client. The opening document defines what the firm will review. The slides bring unresolved questions to the meeting. A checklist sets out what to collect at closing. We created a fictional property deal, The Printworks, to show how the three fit together.",
+        "rows": [
+          8,
+          10,
+          [
+            11,
+            12
+          ],
+          13
+        ]
+      },
+      {
+        "title": "Client pitches and conference talks",
+        "body": "Intana used a white cover for its firm profile and a dark one for a conference talk on tax overpayments. For a joint pitch with Rosexpertiza, a photograph of the factory floor sets the scene. Inside, we turned long lists of tax services into questions a client might ask.",
+        "rows": [
+          21,
+          22
+        ]
+      },
+      {
+        "title": "Inside the PowerPoint template",
+        "body": "The red fold in the logo gives the photographs their shape. Lawyers can switch between light and dark covers, then choose a layout for the numbers, a comparison of two teams or a list of industries.",
+        "rows": [
+          "slideTemplate"
+        ]
+      },
+      {
+        "title": "Sharing the firm’s expertise",
+        "body": "A question like “Who pays for repairs?” can introduce a prospective client to the real estate practice. We designed brochures, email campaigns and social posts to give lawyers ways to share their expertise. The event materials illustrate how the firm could invite people to a briefing and share it afterward.",
+        "rows": [
+          14,
+          15,
+          16,
+          [
+            17,
+            18
+          ]
+        ]
+      },
+      {
+        "title": "Two years on retainer",
+        "body": "For the next two years we worked with Intana on retainer. We adapted the identity for the firm’s social channel and created layouts for new articles and announcements. The team could introduce a topic in a short post and develop it in a client presentation using the same visual language."
+      }
+    ],
+    "media": {
+      "1": {
+        "alt": "Intana Legal wordmark with a red folded corner",
+        "still": {
+          "src": "/assets/cases/intana/01-1440.webp",
+          "srcSet": "/assets/cases/intana/01-768.webp 768w, /assets/cases/intana/01-1440.webp 1440w, /assets/cases/intana/01-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Intana Legal wordmark with a red folded corner"
+        },
+        "video": null
+      },
+      "2": {
+        "alt": "Intana Legal street sign with the red corner aligned over the letter t",
+        "still": {
+          "src": "/assets/cases/intana/02-1440.webp?v=2",
+          "srcSet": "/assets/cases/intana/02-768.webp?v=2 768w, /assets/cases/intana/02-1440.webp?v=2 1440w, /assets/cases/intana/02-2880.webp?v=2 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Intana Legal street sign with the red corner aligned over the letter t"
+        },
+        "video": null
+      },
+      "3": {
+        "alt": "Front and back of a partner’s business card",
+        "still": {
+          "src": "/assets/cases/intana/03-1440.webp",
+          "srcSet": "/assets/cases/intana/03-768.webp 768w, /assets/cases/intana/03-1440.webp 1440w, /assets/cases/intana/03-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Front and back of a partner’s business card"
+        },
+        "video": null
+      },
+      "4": {
+        "alt": "A receptionist working behind a tall red counter beside the Intana Legal sign",
+        "still": {
+          "src": "/assets/cases/intana/04-1440.webp?v=2",
+          "srcSet": "/assets/cases/intana/04-768.webp?v=2 768w, /assets/cases/intana/04-1440.webp?v=2 1440w, /assets/cases/intana/04-2880.webp?v=2 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "A receptionist working behind a tall red counter beside the Intana Legal sign"
+        },
+        "video": null
+      },
+      "5": {
+        "alt": "A person holding a black Intana Legal notebook beside a white patterned notebook with a red pen",
+        "still": {
+          "src": "/assets/cases/intana/identity/notebook-pair-1440.webp",
+          "srcSet": "/assets/cases/intana/identity/notebook-pair-768.webp 768w, /assets/cases/intana/identity/notebook-pair-1440.webp 1440w, /assets/cases/intana/identity/notebook-pair-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "A person holding a black Intana Legal notebook beside a white patterned notebook with a red pen"
+        },
+        "video": null
+      },
+      "6": {
+        "alt": "Folder covers in black and white with a red corner",
+        "still": {
+          "src": "/assets/cases/intana/06-1440.webp",
+          "srcSet": "/assets/cases/intana/06-768.webp 768w, /assets/cases/intana/06-1440.webp 1440w, /assets/cases/intana/06-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Folder covers in black and white with a red corner"
+        },
+        "video": null
+      },
+      "8": {
+        "alt": "The Printworks acquisition brief and scope of work",
+        "still": {
+          "src": "/assets/cases/intana/08-1440.webp",
+          "srcSet": "/assets/cases/intana/08-768.webp 768w, /assets/cases/intana/08-1440.webp 1440w, /assets/cases/intana/08-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The Printworks acquisition brief and scope of work"
+        },
+        "video": null
+      },
+      "10": {
+        "alt": "Opening slide for a briefing on buying a building with a working print studio",
+        "still": {
+          "src": "/assets/cases/intana/10-1440.webp",
+          "srcSet": "/assets/cases/intana/10-768.webp 768w, /assets/cases/intana/10-1440.webp 1440w, /assets/cases/intana/10-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Opening slide for a briefing on buying a building with a working print studio"
+        },
+        "video": null
+      },
+      "11": {
+        "alt": "Lease presentation slide asking who can use the loading bay",
+        "still": {
+          "src": "/assets/cases/intana/11-1440.webp",
+          "srcSet": "/assets/cases/intana/11-768.webp 768w, /assets/cases/intana/11-1440.webp 1440w, /assets/cases/intana/11-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Lease presentation slide asking who can use the loading bay"
+        },
+        "video": null
+      },
+      "12": {
+        "alt": "Handover checklist alongside the keys to the property",
+        "still": {
+          "src": "/assets/cases/intana/12-1440.webp",
+          "srcSet": "/assets/cases/intana/12-768.webp 768w, /assets/cases/intana/12-1440.webp 1440w, /assets/cases/intana/12-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Handover checklist alongside the keys to the property"
+        },
+        "video": null
+      },
+      "13": {
+        "alt": "Buying a building with tenants, a field guide with office windows on the cover and a checklist inside",
+        "still": {
+          "src": "/assets/cases/intana/identity/tenants-guide-1440.webp",
+          "srcSet": "/assets/cases/intana/identity/tenants-guide-768.webp 768w, /assets/cases/intana/identity/tenants-guide-1440.webp 1440w, /assets/cases/intana/identity/tenants-guide-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Buying a building with tenants, a field guide with office windows on the cover and a checklist inside"
+        },
+        "video": null
+      },
+      "14": {
+        "alt": "Speaker at a real estate briefing",
+        "still": {
+          "src": "/assets/cases/intana/14-1440.webp",
+          "srcSet": "/assets/cases/intana/14-768.webp 768w, /assets/cases/intana/14-1440.webp 1440w, /assets/cases/intana/14-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Speaker at a real estate briefing"
+        },
+        "video": null
+      },
+      "15": {
+        "alt": "Speaker and guest passes for the briefing",
+        "still": {
+          "src": "/assets/cases/intana/15-1440.webp",
+          "srcSet": "/assets/cases/intana/15-768.webp 768w, /assets/cases/intana/15-1440.webp 1440w, /assets/cases/intana/15-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Speaker and guest passes for the briefing"
+        },
+        "video": null
+      },
+      "16": {
+        "alt": "Guest pass and tote bag with the red corner motif",
+        "still": {
+          "src": "/assets/cases/intana/16-1440.webp",
+          "srcSet": "/assets/cases/intana/16-768.webp 768w, /assets/cases/intana/16-1440.webp 1440w, /assets/cases/intana/16-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Guest pass and tote bag with the red corner motif"
+        },
+        "video": null
+      },
+      "17": {
+        "alt": "Social posts about the cost of repairs and the tenant’s side of a deal",
+        "still": {
+          "src": "/assets/cases/intana/17-1440.webp",
+          "srcSet": "/assets/cases/intana/17-768.webp 768w, /assets/cases/intana/17-1440.webp 1440w, /assets/cases/intana/17-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Social posts about the cost of repairs and the tenant’s side of a deal"
+        },
+        "video": null
+      },
+      "18": {
+        "alt": "Social posts announcing a real estate briefing and closing checklist",
+        "still": {
+          "src": "/assets/cases/intana/18-1440.webp",
+          "srcSet": "/assets/cases/intana/18-768.webp 768w, /assets/cases/intana/18-1440.webp 1440w, /assets/cases/intana/18-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Social posts announcing a real estate briefing and closing checklist"
+        },
+        "video": null
+      },
+      "19": {
+        "alt": "Real estate practice page with services for buyers, owners and tenants",
+        "still": {
+          "src": "/assets/cases/intana/19-1440.webp?v=2",
+          "srcSet": "/assets/cases/intana/19-768.webp?v=2 768w, /assets/cases/intana/19-1440.webp?v=2 1440w, /assets/cases/intana/19-2880.webp?v=2 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Real estate practice page with services for buyers, owners and tenants"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/intana/identity/real-estate-full.webp"
+      },
+      "20": {
+        "alt": "Mobile views of services, real estate and contact details",
+        "still": {
+          "src": "/assets/cases/intana/20-1440.webp",
+          "srcSet": "/assets/cases/intana/20-768.webp 768w, /assets/cases/intana/20-1440.webp 1440w, /assets/cases/intana/20-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Mobile views of services, real estate and contact details"
+        },
+        "video": null
+      },
+      "21": {
+        "alt": "Four Intana presentation covers for the firm profile, joint audit pitch, airport conference and business advisory practice",
+        "still": {
+          "src": "/assets/cases/intana/identity/slide-covers-1440.webp?v=2",
+          "srcSet": "/assets/cases/intana/identity/slide-covers-768.webp?v=2 768w, /assets/cases/intana/identity/slide-covers-1440.webp?v=2 1440w, /assets/cases/intana/identity/slide-covers-2400.webp?v=2 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Four Intana presentation covers for the firm profile, joint audit pitch, airport conference and business advisory practice"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/intana/identity/slide-covers-2400.webp?v=2",
+        "mobileSheet": {
+          "width": 1200,
+          "height": 2676,
+          "srcSet": "/assets/cases/intana/identity/slide-covers-phone-768.webp?v=2 768w, /assets/cases/intana/identity/slide-covers-phone-1200.webp?v=2 1200w"
+        }
+      },
+      "22": {
+        "alt": "Eight slides showing the team, practice areas, client questions, deal stages and selected audit and valuation work",
+        "still": {
+          "src": "/assets/cases/intana/identity/slide-inside-1440.webp",
+          "srcSet": "/assets/cases/intana/identity/slide-inside-768.webp 768w, /assets/cases/intana/identity/slide-inside-1440.webp 1440w, /assets/cases/intana/identity/slide-inside-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1613,
+          "alt": "Eight slides showing the team, practice areas, client questions, deal stages and selected audit and valuation work"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/intana/identity/slide-inside-2400.webp",
+        "mobileSheet": {
+          "width": 1200,
+          "height": 5288,
+          "srcSet": "/assets/cases/intana/identity/slide-inside-phone-768.webp 768w, /assets/cases/intana/identity/slide-inside-phone-1200.webp 1200w"
+        }
+      },
+      "websiteConcept": {
+        "alt": "Intana Legal homepage concept from the opening animation through services and partner profiles to the article filters",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/intana/identity/website-2400.mp4",
+          "mobile": "/assets/cases/intana/identity/website-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Intana Legal homepage concept from the opening animation through services and partner profiles to the article filters",
+          "poster": "/assets/cases/intana/identity/website-1440.webp"
+        }
+      },
+      "slideTemplate": {
+        "alt": "Intana PowerPoint layouts in motion, from photo covers to a comparison of the two firms and their industry experience",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/intana/identity/slide-template-2400.mp4?v=2",
+          "mobile": "/assets/cases/intana/identity/slide-template-1024.mp4?v=2",
+          "width": 2400,
+          "height": 1350,
+          "label": "Intana PowerPoint layouts in motion, from photo covers to a comparison of the two firms and their industry experience",
+          "poster": "/assets/cases/intana/identity/slide-template-1440.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "case-mcg",
+    "position": 10,
+    "source": "https://new.omburo.com/work/websites/mcg",
+    "categories": [
+      "websites"
+    ],
+    "title": "MCG",
+    "website": "https://mcgmatters.com/",
+    "deck": "MCG advises business owners and their families on decisions like selling a stake or passing a company to the next generation. We designed and built a bilingual website that introduces the people and thinking behind the practice.",
+    "tags": "Web design & no-code development on Tilda",
+    "services": [
+      "websites"
+    ],
+    "role": "We designed the desktop and mobile layouts, built both language versions in Tilda Zero Block and set up the article templates and enquiry form.",
+    "slug": "mcg",
+    "listing": {
+      "image": {
+        "src": "/assets/case-covers/mcg-scene-1440.webp",
+        "srcSet": "/assets/case-covers/mcg-scene-768.webp 768w, /assets/case-covers/mcg-scene-1440.webp 1440w, /assets/case-covers/mcg-scene-2400.webp 2400w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "Two people in conversation in a glass atrium, from MCG’s essay on corporate governance"
+      },
+      "title": "MCG",
+      "description": "MCG advises business owners and their families on decisions like selling a stake or passing a company to the next generation. We designed and built a bilingual website that introduces the people and thinking behind the practice.",
+      "tags": "Web design & no-code development on Tilda"
+    },
+    "cover": 1,
+    "chapters": [
+      {
+        "title": "Who would I be talking to?",
+        "body": "A business owner may recognise a situation long before they know what kind of advice to ask for. We opened with the kinds of decisions MCG works on, then introduced its founder, Dmitry Plotnikov. As the page moves from city skylines to a single portrait, the focus shifts from the reach of the practice to the person across the table.",
+        "rows": [
+          2
+        ]
+      },
+      {
+        "title": "Room for two languages",
+        "body": "The three principles fit side by side on a wide screen. On a phone, we stacked them and turned the vertical dividers into horizontal rules. In Zero Block we adjusted the spacing for each language so the longer Russian paragraphs could keep the same type size.",
+        "views": [
+          {
+            "label": "English",
+            "pair": [
+              3,
+              4
+            ]
+          },
+          {
+            "label": "Русский",
+            "pair": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A closer look at how MCG thinks",
+        "body": "An essay about AI in negotiations gives a prospective client a way to get to know the firm. We built separate English and Russian feeds in Tilda. On the homepage, four illustrated stories sit in a row. Open one and the text settles into a narrow reading column.",
+        "rows": [
+          7
+        ]
+      },
+      {
+        "title": "From browsing to reading on a phone",
+        "body": "The edge of the next cover invites a swipe. Once a reader chooses a story, the photograph fills the column and the close button moves to the bottom of the screen, within reach of a thumb.",
+        "rows": [
+          8
+        ]
+      },
+      {
+        "title": "Starting a conversation",
+        "body": "A visitor considering a change in ownership may have several questions at once. The form leaves space to describe the subject in their own words. On desktop, the contact options sit beside the form. On mobile, they come first.",
+        "rows": [
+          9
+        ]
+      },
+      {
+        "title": "Publishing on Tilda",
+        "body": "The practice now has an English and a Russian homepage, each with its own selection of articles. The team can publish a new piece through Tilda Feeds using the same layout for the date, headline, cover and text."
+      }
+    ],
+    "media": {
+      "1": {
+        "alt": "MCG homepage with a film of international city skylines behind the introduction",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/mcg/01-2400.mp4",
+          "mobile": "/assets/cases/mcg/01-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "MCG homepage with its original skyline film",
+          "poster": "/assets/cases/mcg/01-1440.webp"
+        }
+      },
+      "2": {
+        "alt": "The MCG homepage from the opening skyline to the enquiry form",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/mcg/02-2400.mp4?v=2",
+          "mobile": "/assets/cases/mcg/02-1024.mp4?v=2",
+          "width": 2400,
+          "height": 1350,
+          "label": "Full homepage walkthrough with animated sections, articles and the contact form",
+          "poster": "/assets/cases/mcg/02-1440.webp?v=2"
+        }
+      },
+      "3": {
+        "alt": "Three columns introducing the values of MCG in English",
+        "still": {
+          "src": "/assets/cases/mcg/03-1440.webp",
+          "srcSet": "/assets/cases/mcg/03-768.webp 768w, /assets/cases/mcg/03-1440.webp 1440w, /assets/cases/mcg/03-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Three columns introducing the values of MCG in English"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/mcg/03-2400.webp"
+      },
+      "4": {
+        "alt": "English mobile menu and the values arranged in a single column",
+        "still": {
+          "src": "/assets/cases/mcg/04-1440.webp",
+          "srcSet": "/assets/cases/mcg/04-768.webp 768w, /assets/cases/mcg/04-1440.webp 1440w, /assets/cases/mcg/04-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "English mobile menu and the values arranged in a single column"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/mcg/04-2400.webp"
+      },
+      "5": {
+        "alt": "The Russian desktop layout with longer paragraphs under each principle",
+        "still": {
+          "src": "/assets/cases/mcg/05-1440.webp",
+          "srcSet": "/assets/cases/mcg/05-768.webp 768w, /assets/cases/mcg/05-1440.webp 1440w, /assets/cases/mcg/05-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The Russian desktop layout with longer paragraphs under each principle"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/mcg/05-2400.webp"
+      },
+      "6": {
+        "alt": "The Russian navigation drawer and mobile values page",
+        "still": {
+          "src": "/assets/cases/mcg/06-1440.webp",
+          "srcSet": "/assets/cases/mcg/06-768.webp 768w, /assets/cases/mcg/06-1440.webp 1440w, /assets/cases/mcg/06-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The Russian navigation drawer and mobile values page"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/mcg/06-2400.webp"
+      },
+      "7": {
+        "alt": "Opening an essay on AI in negotiations from News & Insights",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/mcg/07-2400.mp4",
+          "mobile": "/assets/cases/mcg/07-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Opening, reading and closing a desktop article",
+          "poster": "/assets/cases/mcg/07-1440.webp"
+        }
+      },
+      "8": {
+        "alt": "Browsing the mobile feed and reading an article on global logistics",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/mcg/08-2400.mp4?v=2",
+          "mobile": "/assets/cases/mcg/08-1024.mp4?v=2",
+          "width": 2400,
+          "height": 1350,
+          "label": "Browsing and reading News & Insights on a phone",
+          "poster": "/assets/cases/mcg/08-1440.webp"
+        }
+      },
+      "9": {
+        "alt": "The contact form on desktop and mobile with the desktop footer",
+        "still": {
+          "src": "/assets/cases/mcg/09-1440.webp",
+          "srcSet": "/assets/cases/mcg/09-768.webp 768w, /assets/cases/mcg/09-1440.webp 1440w, /assets/cases/mcg/09-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 936,
+          "alt": "The contact form on desktop and mobile with the desktop footer"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/mcg/09-2400.webp"
+      }
+    }
+  },
+  {
+    "id": "case-online-banking",
+    "position": 11,
+    "source": "https://new.omburo.com/work/products/online-banking",
+    "categories": [
+      "products",
+      "websites"
+    ],
+    "title": "Online Banking",
+    "projectLabel": "Project",
+    "deck": "Jamie runs a café and uses the same bank for personal and business accounts. We designed the screens Jamie sees and the tools the bank uses on the other side.",
+    "tags": "Digital strategy, prototyping & UX/UI design",
+    "services": [
+      "development",
+      "websites"
+    ],
+    "role": "In 2020, we worked with consultants and the bank’s product teams on mobile and desktop banking, branch tools, direct sales and executive reporting. We built prototypes and tested them with the teams and focus groups.",
+    "slug": "online-banking",
+    "listing": {
+      "image": {
+        "src": "/assets/case-covers/online-banking-scene-1440.webp",
+        "srcSet": "/assets/case-covers/online-banking-scene-768.webp 768w, /assets/case-covers/online-banking-scene-1440.webp 1440w, /assets/case-covers/online-banking-scene-2400.webp 2400w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "A cobalt debit card in a leather wallet on a brushed steel counter"
+      },
+      "title": "Online Banking",
+      "description": "Jamie runs a café and uses the same bank for personal and business accounts. We designed the screens Jamie sees and the tools the bank uses on the other side.",
+      "tags": "Digital strategy, prototyping & UX/UI design"
+    },
+    "cover": 1,
+    "chapters": [
+      {
+        "title": "Is the monthly fee worth it?",
+        "body": "The free card earns one mile per dollar. The Plus plan costs $5 a month and earns more. We let Jamie compare both plans against the same monthly spending to see exactly what the extra $5 buys.",
+        "rows": [
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "title": "A card goes missing",
+        "body": "Jamie can check recent purchases and freeze the card while looking for it. We placed the temporary freeze alongside spending limits and other controls for that card.",
+        "rows": [
+          18
+        ]
+      },
+      {
+        "title": "What happens to the miles?",
+        "body": "On desktop, switching to points brings up two details before Jamie confirms. The new reward starts next month. The 12,480 miles already earned stay in the account.",
+        "rows": [
+          4
+        ]
+      },
+      {
+        "title": "A second machine for the morning rush",
+        "body": "Linden Café needs a second espresso machine. It costs $12,000. Before applying for a business loan, Jamie wants to know how much will come out of the café’s account each month and what the machine will cost in the end.",
+        "rows": [
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      {
+        "title": "Start with a term or a monthly payment",
+        "body": "Try stretching the loan from two years to three. The monthly payment falls, but interest adds up. Switch to “By payment” to work backwards from what the café can afford each month.",
+        "demo": "loan"
+      },
+      {
+        "title": "From estimate to signature",
+        "body": "The application keeps the estimate in view. Jamie checks the business details, chooses where the money should go and signs with a digital certificate. A separate schedule shows how each payment reduces the balance.",
+        "rows": [
+          7,
+          8
+        ]
+      },
+      {
+        "title": "Pick up where Jamie left off",
+        "body": "At the branch, Alex opens the 10 a.m. appointment. The signed application and the selected account are already there. Alex can focus on verifying the café’s details and leave a note for the next person who calls.",
+        "rows": [
+          9,
+          [
+            10,
+            11
+          ]
+        ]
+      },
+      {
+        "title": "Will the team hit its target?",
+        "body": "Branch staff track their own progress across products. Direct sales managers also set targets for a team. Here, a manager raises two targets. The plan goes up to 110 new clients, while the forecast stays at 101. The gap is visible as soon as the plan changes.",
+        "rows": [
+          12,
+          [
+            13,
+            14
+          ]
+        ]
+      },
+      {
+        "title": "What’s holding up onboarding?",
+        "body": "We worked with the bank’s analytics team on the CEO dashboard. Opening a delayed project keeps the business figures in sight and reveals where help is needed. Six roles are still open on the business side and three in technology. The next milestone is an interview shortlist.",
+        "rows": [
+          15,
+          [
+            16,
+            17
+          ]
+        ]
+      },
+      {
+        "title": "What moved into development",
+        "body": "Alongside familiar solutions, we prototyped more ambitious ways to handle the same tasks. The bank selected several of those ideas for development. We adapted the final interfaces to its design guidelines. For this case study, we refreshed the screens and used fictional people and figures to keep the bank anonymous."
+      }
+    ],
+    "media": {
+      "1": {
+        "alt": "Choosing travel miles and reviewing the Plus plan on a digital debit card",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/online-banking/01-2400.mp4?v=2",
+          "mobile": "/assets/cases/online-banking/01-1024.mp4?v=2",
+          "width": 2400,
+          "height": 1350,
+          "label": "Choosing a digital card and rewards plan",
+          "poster": "/assets/cases/online-banking/01-1440.webp?v=2"
+        }
+      },
+      "2": {
+        "alt": "Silver plane and blue suitcase for the travel rewards programme",
+        "still": {
+          "src": "/assets/cases/online-banking/02-1440.webp",
+          "srcSet": "/assets/cases/online-banking/02-768.webp 768w, /assets/cases/online-banking/02-1440.webp 1440w, /assets/cases/online-banking/02-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Silver plane and blue suitcase for the travel rewards programme"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/online-banking/02-2400.webp"
+      },
+      "3": {
+        "alt": "Monthly mileage at the same spending level for two plans",
+        "still": {
+          "src": "/assets/cases/online-banking/03-1440.webp",
+          "srcSet": "/assets/cases/online-banking/03-768.webp 768w, /assets/cases/online-banking/03-1440.webp 1440w, /assets/cases/online-banking/03-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Monthly mileage at the same spending level for two plans"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/online-banking/03-2400.webp"
+      },
+      "4": {
+        "alt": "Switching from travel miles to points in desktop banking",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/online-banking/04-2400.mp4",
+          "mobile": "/assets/cases/online-banking/04-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Changing rewards on desktop",
+          "poster": "/assets/cases/online-banking/04-1440.webp"
+        }
+      },
+      "5": {
+        "alt": "Fresh espresso pouring into a cobalt cup at the café",
+        "still": {
+          "src": "/assets/cases/online-banking/05-1440.webp",
+          "srcSet": "/assets/cases/online-banking/05-768.webp 768w, /assets/cases/online-banking/05-1440.webp 1440w, /assets/cases/online-banking/05-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Fresh espresso pouring into a cobalt cup at the café"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/online-banking/05-2400.webp"
+      },
+      "6": {
+        "alt": "Monthly payment and total interest on a two-year equipment loan",
+        "still": {
+          "src": "/assets/cases/online-banking/06-1440.webp",
+          "srcSet": "/assets/cases/online-banking/06-768.webp 768w, /assets/cases/online-banking/06-1440.webp 1440w, /assets/cases/online-banking/06-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Monthly payment and total interest on a two-year equipment loan"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/online-banking/06-2400.webp"
+      },
+      "7": {
+        "alt": "Choosing a payout account and signing an application with a digital certificate",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/online-banking/07-2400.mp4",
+          "mobile": "/assets/cases/online-banking/07-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Reviewing and signing a loan application",
+          "poster": "/assets/cases/online-banking/07-1440.webp"
+        }
+      },
+      "8": {
+        "alt": "The first and last payments on a two-year loan",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/online-banking/08-2400.mp4",
+          "mobile": "/assets/cases/online-banking/08-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Following the repayment schedule to the last instalment",
+          "poster": "/assets/cases/online-banking/08-1440.webp"
+        }
+      },
+      "9": {
+        "alt": "An adviser opens a scheduled appointment and checks an application",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/online-banking/09-2400.mp4",
+          "mobile": "/assets/cases/online-banking/09-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Reviewing a client appointment at the branch",
+          "poster": "/assets/cases/online-banking/09-1440.webp"
+        }
+      },
+      "10": {
+        "alt": "The branch calendar for Monday 18 May",
+        "still": {
+          "src": "/assets/cases/online-banking/10-1440.webp",
+          "srcSet": "/assets/cases/online-banking/10-768.webp 768w, /assets/cases/online-banking/10-1440.webp 1440w, /assets/cases/online-banking/10-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The branch calendar for Monday 18 May"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/online-banking/10-2400.webp"
+      },
+      "11": {
+        "alt": "A saved note about the café owner’s preferred time to call",
+        "still": {
+          "src": "/assets/cases/online-banking/11-1440.webp",
+          "srcSet": "/assets/cases/online-banking/11-768.webp 768w, /assets/cases/online-banking/11-1440.webp 1440w, /assets/cases/online-banking/11-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "A saved note about the café owner’s preferred time to call"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/online-banking/11-2400.webp"
+      },
+      "12": {
+        "alt": "Setting individual targets and tracking the team forecast",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/online-banking/12-2400.mp4",
+          "mobile": "/assets/cases/online-banking/12-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Updating a direct sales plan",
+          "poster": "/assets/cases/online-banking/12-1440.webp"
+        }
+      },
+      "13": {
+        "alt": "The branch adviser’s personal progress across four product lines",
+        "still": {
+          "src": "/assets/cases/online-banking/13-1440.webp",
+          "srcSet": "/assets/cases/online-banking/13-768.webp 768w, /assets/cases/online-banking/13-1440.webp 1440w, /assets/cases/online-banking/13-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The branch adviser’s personal progress across four product lines"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/online-banking/13-2400.webp"
+      },
+      "14": {
+        "alt": "Projected month-end sales against a target of 110 new clients",
+        "still": {
+          "src": "/assets/cases/online-banking/14-1440.webp",
+          "srcSet": "/assets/cases/online-banking/14-768.webp 768w, /assets/cases/online-banking/14-1440.webp 1440w, /assets/cases/online-banking/14-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Projected month-end sales against a target of 110 new clients"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/online-banking/14-2400.webp"
+      },
+      "15": {
+        "alt": "Drilling into staffing delays from an executive dashboard",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/online-banking/15-2400.mp4",
+          "mobile": "/assets/cases/online-banking/15-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Exploring an onboarding delay on the CEO dashboard",
+          "poster": "/assets/cases/online-banking/15-1440.webp"
+        }
+      },
+      "16": {
+        "alt": "Hires against planned headcount for business, technology and legal teams",
+        "still": {
+          "src": "/assets/cases/online-banking/16-1440.webp",
+          "srcSet": "/assets/cases/online-banking/16-768.webp 768w, /assets/cases/online-banking/16-1440.webp 1440w, /assets/cases/online-banking/16-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Hires against planned headcount for business, technology and legal teams"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/online-banking/16-2400.webp"
+      },
+      "17": {
+        "alt": "Recruitment milestones for the onboarding team",
+        "still": {
+          "src": "/assets/cases/online-banking/17-1440.webp",
+          "srcSet": "/assets/cases/online-banking/17-768.webp 768w, /assets/cases/online-banking/17-1440.webp 1440w, /assets/cases/online-banking/17-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Recruitment milestones for the onboarding team"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/online-banking/17-2400.webp"
+      },
+      "18": {
+        "alt": "Freezing a digital card, viewing transactions and checking travel miles",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/online-banking/18-2400.mp4?v=2",
+          "mobile": "/assets/cases/online-banking/18-1024.mp4?v=2",
+          "width": 2400,
+          "height": 1350,
+          "label": "Card controls, account activity and travel miles",
+          "poster": "/assets/cases/online-banking/18-1440.webp?v=2"
+        }
+      }
+    }
+  },
+  {
+    "id": "case-zyxel-keenetic",
+    "position": 12,
+    "source": "https://new.omburo.com/work/products/zyxel-keenetic",
+    "categories": [
+      "products",
+      "websites"
+    ],
+    "title": "Zyxel Keenetic",
+    "deck": "Who’s using the Wi-Fi? Can the kids get online after bedtime? We designed a mobile app and a web dashboard that put everyday questions like these within reach.",
+    "tags": "UX/UI design for iOS, Android & web",
+    "services": [
+      "development",
+      "websites"
+    ],
+    "role": "In 2018, we worked from the architecture and prototypes supplied by Zyxel’s engineering team. We refined the user flows, designed two generations of the mobile app and adapted the main controls for Keenetic Cloud on the web.",
+    "slug": "zyxel-keenetic",
+    "listing": {
+      "image": {
+        "src": "/assets/case-covers/zyxel-keenetic-scene-1440.webp",
+        "srcSet": "/assets/case-covers/zyxel-keenetic-scene-768.webp 768w, /assets/case-covers/zyxel-keenetic-scene-1440.webp 1440w, /assets/case-covers/zyxel-keenetic-scene-2400.webp 2400w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "Sunlight passing through the clear plug of a blue Ethernet cable"
+      },
+      "title": "Zyxel Keenetic",
+      "description": "Who’s using the Wi-Fi? Can the kids get online after bedtime? We designed a mobile app and a web dashboard that put everyday questions like these within reach.",
+      "tags": "UX/UI design for iOS, Android & web"
+    },
+    "cover": 1,
+    "chapters": [
+      {
+        "title": "From a network list to a dashboard",
+        "body": "In the original My.Keenetic app, connection speeds sat in small type above the device list. We brought live traffic to the top of the dashboard and gave each device its own controls. In the redrawn screens, Mia’s phone is selected so you can see its speed limit and content filter side by side with the network overview.",
+        "rows": [
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "title": "Connecting for the first time",
+        "body": "Once the cables are in, it’s hard to read the tiny password on the back of a router. In the app, you name the network, choose Wi-Fi and scan the QR code on the label to join.",
+        "rows": [
+          23
+        ]
+      },
+      {
+        "title": "Which router is mine?",
+        "body": "When two routers turn up, the model and local address help you tell them apart. Once you sign in, you can name the router after the room it’s in. Next time, you’ll see “Living room” in the app.",
+        "rows": [
+          24
+        ]
+      },
+      {
+        "title": "When the router doesn’t appear",
+        "body": "At home, the app points you to Wi-Fi settings so you can check the connection and try again. Away from home, you can look up a router with its Cloud ID instead.",
+        "rows": [
+          [
+            25,
+            26
+          ]
+        ]
+      },
+      {
+        "title": "Which device is using the connection?",
+        "body": "Eight devices share one connection. Watch the green stream widen as Mia’s iPad starts a large download. In the app, each device’s name, connection type and speed sit together, so you can find the tablet at a glance.",
+        "rows": [
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      {
+        "title": "Slowing down one download",
+        "body": "A large download on a tablet can interrupt a video call on a laptop. Open the tablet, set a limit and save. The chart shows what happens to that device’s traffic once the new limit takes effect.",
+        "rows": [
+          7
+        ]
+      },
+      {
+        "title": "One bedtime for two devices",
+        "body": "A schedule on the tablet still leaves the phone online. A family profile lets a parent pick both devices and set weekday hours once. They can also choose a content filter or pause access for an hour without changing the weekly routine.",
+        "rows": [
+          8,
+          [
+            9,
+            10
+          ]
+        ]
+      },
+      {
+        "title": "Wi-Fi for an afternoon",
+        "body": "Guests need the internet, but they don’t need access to a home printer or camera. We kept the guest network name, password and timer together. Once the network is on, the same screen offers a way to share it.",
+        "rows": [
+          11
+        ]
+      },
+      {
+        "title": "Adding the studio from home",
+        "body": "The same Cloud ID works in the web app. Watch what happens when the last digit is wrong. The number stays in the field, so you can correct it, check the model and sign in without starting over.",
+        "rows": [
+          27
+        ]
+      },
+      {
+        "title": "A wider view of Keenetic Cloud",
+        "body": "We started the web interface with a shorter list of tasks. Someone looking after a home, a studio and a lake house needs to see which location is offline first. Cards show activity at a glance. A compact list makes it easier to compare routers and open their details.",
+        "rows": [
+          12
+        ]
+      },
+      {
+        "title": "Inside the studio network",
+        "body": "The web dashboard shows how the workshop extender and reception bridge connect to the office router. Open Workshop on your phone to check the link speed and see how many devices share it.",
+        "rows": [
+          [
+            28,
+            29
+          ]
+        ]
+      },
+      {
+        "title": "What happened at the lake house?",
+        "body": "The desktop shows the router’s current state. The phone keeps a record of changes. Switch between the three moments to see how they tell the same story.",
+        "views": [
+          {
+            "label": "Online",
+            "pair": [
+              17,
+              18
+            ],
+            "caption": "At 18:21, Alex turns on alerts for the lake house."
+          },
+          {
+            "label": "Offline",
+            "pair": [
+              19,
+              20
+            ],
+            "caption": "At 18:42, the router stops responding."
+          },
+          {
+            "label": "Back online",
+            "pair": [
+              21,
+              22
+            ],
+            "caption": "At 18:49, the router is back after seven minutes."
+          }
+        ]
+      },
+      {
+        "title": "A closer look at traffic",
+        "body": "How did Saturday compare with the rest of the week? The time range changes the chart and the device breakdown together. Moving over a bar reveals how much data went in each direction.",
+        "rows": [
+          13
+        ]
+      },
+      {
+        "title": "Details worth keeping close",
+        "body": "The warranty list pairs each router with its location and expiry date. KeenDNS gives it a name that people can use to reach its settings away from home.",
+        "rows": [
+          [
+            14,
+            15
+          ]
+        ]
+      },
+      {
+        "title": "Beyond the dashboard",
+        "body": "The same controls appear across setup, Wi-Fi settings and family profiles. A person who knows how to check one device can use those familiar patterns to manage a second network.",
+        "rows": [
+          16
+        ]
+      },
+      {
+        "title": "Released on iOS and Android",
+        "body": "The mobile app shipped on the App Store and Google Play. Zyxel’s in-house team continued to develop the product after our work on the first two versions."
+      }
+    ],
+    "media": {
+      "1": {
+        "alt": "Keenetic dashboard showing live download and upload rates and devices at home",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/zyxel-keenetic/01-2400.mp4",
+          "mobile": "/assets/cases/zyxel-keenetic/01-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Live network overview",
+          "poster": "/assets/cases/zyxel-keenetic/01-1440.webp"
+        }
+      },
+      "2": {
+        "alt": "Before. Original My.Keenetic network controls on iOS and Android",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/02-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/02-768.webp 768w, /assets/cases/zyxel-keenetic/02-1440.webp 1440w, /assets/cases/zyxel-keenetic/02-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Before. Original My.Keenetic network controls on iOS and Android"
+        },
+        "video": null
+      },
+      "3": {
+        "alt": "After. Redrawn Keenetic traffic dashboard and speed limit controls for Mia’s phone",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/03-1440.webp?v=2",
+          "srcSet": "/assets/cases/zyxel-keenetic/03-768.webp?v=2 768w, /assets/cases/zyxel-keenetic/03-1440.webp?v=2 1440w, /assets/cases/zyxel-keenetic/03-2400.webp?v=2 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "After. Redrawn Keenetic traffic dashboard and speed limit controls for Mia’s phone"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/03-2400.webp?v=2"
+      },
+      "5": {
+        "alt": "Download speeds for eight devices connected to a Keenetic Titan router",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/zyxel-keenetic/05-2400.mp4?v=2",
+          "mobile": "/assets/cases/zyxel-keenetic/05-1024.mp4?v=2",
+          "width": 2400,
+          "height": 1800,
+          "label": "Download traffic across eight devices as Mia’s iPad starts a large download",
+          "showLabel": true,
+          "poster": "/assets/cases/zyxel-keenetic/05-1440.webp?v=2"
+        }
+      },
+      "6": {
+        "alt": "Device list with Wi-Fi bands, Ethernet and current speeds",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/06-1440.webp?v=2",
+          "srcSet": "/assets/cases/zyxel-keenetic/06-768.webp?v=2 768w, /assets/cases/zyxel-keenetic/06-1440.webp?v=2 1440w, /assets/cases/zyxel-keenetic/06-2400.webp?v=2 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Device list with Wi-Fi bands, Ethernet and current speeds"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/06-2400.webp?v=2"
+      },
+      "7": {
+        "alt": "A download limit on an iPad and the resulting change in traffic",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/zyxel-keenetic/07-2400.mp4",
+          "mobile": "/assets/cases/zyxel-keenetic/07-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Limiting a tablet to 50 Mbps",
+          "poster": "/assets/cases/zyxel-keenetic/07-1440.webp"
+        }
+      },
+      "8": {
+        "alt": "A phone and tablet grouped under one weekday schedule",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/zyxel-keenetic/08-2400.mp4",
+          "mobile": "/assets/cases/zyxel-keenetic/08-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Creating a weekday schedule for two devices",
+          "poster": "/assets/cases/zyxel-keenetic/08-1440.webp"
+        }
+      },
+      "9": {
+        "alt": "Selecting the 12+ content filter for a family profile",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/09-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/09-768.webp 768w, /assets/cases/zyxel-keenetic/09-1440.webp 1440w, /assets/cases/zyxel-keenetic/09-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Selecting the 12+ content filter for a family profile"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/09-2400.webp"
+      },
+      "10": {
+        "alt": "Confirmation before pausing two devices for one hour",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/10-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/10-768.webp 768w, /assets/cases/zyxel-keenetic/10-1440.webp 1440w, /assets/cases/zyxel-keenetic/10-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Confirmation before pausing two devices for one hour"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/10-2400.webp"
+      },
+      "11": {
+        "alt": "Switching on a separate guest network for four hours",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/zyxel-keenetic/11-2400.mp4",
+          "mobile": "/assets/cases/zyxel-keenetic/11-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Enabling guest Wi-Fi for four hours",
+          "poster": "/assets/cases/zyxel-keenetic/11-1440.webp"
+        }
+      },
+      "12": {
+        "alt": "Keenetic Cloud locations in grid and list views, with a router detail panel",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/zyxel-keenetic/12-2400.mp4",
+          "mobile": "/assets/cases/zyxel-keenetic/12-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Managing routers across locations",
+          "poster": "/assets/cases/zyxel-keenetic/12-1440.webp"
+        }
+      },
+      "13": {
+        "alt": "Daily and weekly traffic charts with a breakdown by device",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/zyxel-keenetic/13-2400.mp4",
+          "mobile": "/assets/cases/zyxel-keenetic/13-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Comparing daily and weekly data use",
+          "poster": "/assets/cases/zyxel-keenetic/13-1440.webp"
+        }
+      },
+      "14": {
+        "alt": "Warranty records for the routers at Home, Studio and Lake house",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/14-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/14-768.webp 768w, /assets/cases/zyxel-keenetic/14-1440.webp 1440w, /assets/cases/zyxel-keenetic/14-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Warranty records for the routers at Home, Studio and Lake house"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/14-2400.webp"
+      },
+      "15": {
+        "alt": "KeenDNS address and shortcut to router settings",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/15-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/15-768.webp 768w, /assets/cases/zyxel-keenetic/15-1440.webp 1440w, /assets/cases/zyxel-keenetic/15-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "KeenDNS address and shortcut to router settings"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/15-2400.webp"
+      },
+      "16": {
+        "alt": "A moving collection of app screens from sign-in to Wi-Fi and access controls",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/zyxel-keenetic/16-2400.mp4?v=2",
+          "mobile": "/assets/cases/zyxel-keenetic/16-1024.mp4?v=2",
+          "width": 2400,
+          "height": 1350,
+          "label": "Touring the mobile app",
+          "poster": "/assets/cases/zyxel-keenetic/16-1440.webp?v=2"
+        }
+      },
+      "17": {
+        "alt": "The lake house router is online with three devices connected",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/17-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/17-768.webp 768w, /assets/cases/zyxel-keenetic/17-1440.webp 1440w, /assets/cases/zyxel-keenetic/17-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The lake house router is online with three devices connected"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/17-2400.webp"
+      },
+      "18": {
+        "alt": "Mobile event log after turning on connection alerts",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/18-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/18-768.webp 768w, /assets/cases/zyxel-keenetic/18-1440.webp 1440w, /assets/cases/zyxel-keenetic/18-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Mobile event log after turning on connection alerts"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/18-2400.webp"
+      },
+      "19": {
+        "alt": "Last contact with the offline router at 18:42",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/19-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/19-768.webp 768w, /assets/cases/zyxel-keenetic/19-1440.webp 1440w, /assets/cases/zyxel-keenetic/19-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Last contact with the offline router at 18:42"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/19-2400.webp"
+      },
+      "20": {
+        "alt": "The phone records a loss of contact with Keenetic Cloud",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/20-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/20-768.webp 768w, /assets/cases/zyxel-keenetic/20-1440.webp 1440w, /assets/cases/zyxel-keenetic/20-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The phone records a loss of contact with Keenetic Cloud"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/20-2400.webp"
+      },
+      "21": {
+        "alt": "The router is back online at 18:49",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/21-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/21-768.webp 768w, /assets/cases/zyxel-keenetic/21-1440.webp 1440w, /assets/cases/zyxel-keenetic/21-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The router is back online at 18:49"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/21-2400.webp"
+      },
+      "22": {
+        "alt": "Event history showing the seven-minute interruption",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/22-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/22-768.webp 768w, /assets/cases/zyxel-keenetic/22-1440.webp 1440w, /assets/cases/zyxel-keenetic/22-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Event history showing the seven-minute interruption"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/22-2400.webp"
+      },
+      "23": {
+        "alt": "Creating the Home network, choosing Wi-Fi and scanning the QR code on the router label",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/zyxel-keenetic/23-2400.mp4",
+          "mobile": "/assets/cases/zyxel-keenetic/23-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "First connection, from naming a network to joining Wi-Fi by QR code",
+          "poster": "/assets/cases/zyxel-keenetic/23-1440.webp"
+        }
+      },
+      "24": {
+        "alt": "Selecting Keenetic Titan, signing in, naming it Living room and opening the dashboard",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/zyxel-keenetic/24-2400.mp4",
+          "mobile": "/assets/cases/zyxel-keenetic/24-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Choosing a router, signing in and opening the Home dashboard",
+          "poster": "/assets/cases/zyxel-keenetic/24-1440.webp"
+        }
+      },
+      "25": {
+        "alt": "Local search with shortcuts to Wi-Fi settings and another scan",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/25-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/25-768.webp 768w, /assets/cases/zyxel-keenetic/25-1440.webp 1440w, /assets/cases/zyxel-keenetic/25-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Local search with shortcuts to Wi-Fi settings and another scan"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/25-2400.webp"
+      },
+      "26": {
+        "alt": "Finding a router remotely by its ten-digit Cloud ID in the mobile app",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/26-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/26-768.webp 768w, /assets/cases/zyxel-keenetic/26-1440.webp 1440w, /assets/cases/zyxel-keenetic/26-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Finding a router remotely by its ten-digit Cloud ID in the mobile app"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/26-2400.webp"
+      },
+      "27": {
+        "alt": "Correcting a Cloud ID, signing in to Keenetic Giga and adding Studio to My networks",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/zyxel-keenetic/27-2400.mp4",
+          "mobile": "/assets/cases/zyxel-keenetic/27-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Adding the studio router by Cloud ID in Keenetic Cloud",
+          "poster": "/assets/cases/zyxel-keenetic/27-1440.webp"
+        }
+      },
+      "28": {
+        "alt": "The main router, workshop extender and reception bridge in the Studio network",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/28-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/28-768.webp 768w, /assets/cases/zyxel-keenetic/28-1440.webp 1440w, /assets/cases/zyxel-keenetic/28-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The main router, workshop extender and reception bridge in the Studio network"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/28-2400.webp"
+      },
+      "29": {
+        "alt": "Workshop extender with its uplink speed and connected device count",
+        "still": {
+          "src": "/assets/cases/zyxel-keenetic/29-1440.webp",
+          "srcSet": "/assets/cases/zyxel-keenetic/29-768.webp 768w, /assets/cases/zyxel-keenetic/29-1440.webp 1440w, /assets/cases/zyxel-keenetic/29-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Workshop extender with its uplink speed and connected device count"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/zyxel-keenetic/29-2400.webp"
+      }
+    }
+  },
+  {
+    "id": "case-homesmile",
+    "position": 13,
+    "source": "https://new.omburo.com/work/products/homesmile",
+    "categories": [
+      "products",
+      "websites",
+      "branding"
+    ],
+    "title": "HomeSmile",
+    "deck": "We designed a Canadian real estate platform around a map, from the first neighbourhood search to a viewing with a local realtor.",
+    "tags": "Product design, design system, identity & social media",
+    "services": [
+      "development",
+      "websites",
+      "branding"
+    ],
+    "website": "https://homesmile.ca/",
+    "role": "Over nearly a year, we took HomeSmile from competitor research and user journeys to a working prototype. We designed the logo, the interface for phones and desktops, the component library and the social campaign.",
+    "slug": "homesmile",
+    "listing": {
+      "image": {
+        "src": "/assets/case-covers/homesmile-scene-1440.webp",
+        "srcSet": "/assets/case-covers/homesmile-scene-768.webp 768w, /assets/case-covers/homesmile-scene-1440.webp 1440w, /assets/case-covers/homesmile-scene-2400.webp 2400w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "A passerby outside a brick Toronto home with a bright blue front door"
+      },
+      "title": "HomeSmile",
+      "description": "We designed a Canadian real estate platform around a map, from the first neighbourhood search to a viewing with a local realtor.",
+      "tags": "Product design, design system, identity & social media"
+    },
+    "cover": 1,
+    "chapters": [
+      {
+        "title": "Keeping your place on the map",
+        "body": "A buyer might like the kitchen in one house and the street of another. Comparing the two means moving between photos, prices and a map. We studied how competing services handled those switches, then mapped the steps from picking a neighbourhood to arranging a visit.",
+        "rows": [
+          2
+        ]
+      },
+      {
+        "title": "We started with the smallest screen",
+        "body": "On a phone, a list of homes can easily hide the streets behind it. We built a prototype with a list you can pull up to browse and slide down to check the location. Saving a home adds it to a shortlist where you can compare rooms and floor area side by side.",
+        "rows": [
+          5
+        ]
+      },
+      {
+        "title": "One address, several states",
+        "body": "A pin can show a home for sale, a recent sale or the place you just saved. We worked out those states alongside the logo, type and icons. Each control went into a shared library so the map, search results and property pages could use the same cues.",
+        "rows": [
+          [
+            3,
+            4
+          ],
+          6
+        ]
+      },
+      {
+        "title": "Two ways into the search",
+        "body": "Someone with a street in mind can start typing on the homepage. Someone still deciding where to live can browse places around Toronto. Both paths lead back to listings in the area they chose.",
+        "rows": [
+          20,
+          12
+        ]
+      },
+      {
+        "title": "What else is on this block?",
+        "body": "An asking price makes more sense next to recent sales. Buyers can set a time window for sold homes and check school boundaries on the same map. On mobile, each filter opens in a separate panel. A saved search keeps the criteria together for the next visit.",
+        "rows": [
+          7,
+          21
+        ]
+      },
+      {
+        "title": "Inside a listing",
+        "body": "Price, bedrooms and floor area sit in the same position on every card. Open a home and there’s room for its history, a photo tour and a floor plan. The address and asking price stay in view as you move through the rooms.",
+        "rows": [
+          [
+            8,
+            9
+          ],
+          10
+        ]
+      },
+      {
+        "title": "What would it cost each month?",
+        "body": "We carried the price of the Argyle Street home into the mortgage calculator. As the buyer adjusts the down payment or the number of years, the monthly payment and total interest change together.",
+        "rows": [
+          11
+        ]
+      },
+      {
+        "title": "A time to see the house",
+        "body": "A buyer can choose a video tour or an in-person visit, pick a time and check the request before sending it. A separate contact form lets people ask a question first and choose how they’d like to hear back.",
+        "rows": [
+          15,
+          [
+            16,
+            17
+          ]
+        ]
+      },
+      {
+        "title": "The two sides of a sale",
+        "body": "Buyers want to know when they’ll receive cashback. Sellers want to understand how the commission is split. We used the same three-step layout for both pages, then gave each a different calculator. Here’s how the two views compare for a million-dollar home.",
+        "rows": [
+          [
+            13,
+            14
+          ]
+        ]
+      },
+      {
+        "title": "A portrait to keep",
+        "body": "HomeSmile offers buyers a digital illustration of their new home. For the gift page, we put the watercolour beside a short explanation of what the buyer receives.",
+        "rows": [
+          22
+        ]
+      },
+      {
+        "title": "Toronto in nine squares",
+        "body": "The CN Tower runs through the centre of the grid. Around it, the posts follow people looking for a place, preparing to sell and moving in. For Stories, we brought the price pins, budget slider and viewing calendar into the photographs.",
+        "rows": [
+          18,
+          19
+        ]
+      },
+      {
+        "title": "From a prototype to a platform",
+        "body": "The first prototype followed a buyer from the map to a viewing. By the end of the project, the same design system covered rentals, seller services, mortgage estimates and contact with a realtor. For this case study we revisited the screens with lighter typography and more space around the controls."
+      }
+    ],
+    "media": {
+      "1": {
+        "alt": "A buyer pans across Toronto, selects a price pin and saves a home on Queen Street West",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/homesmile/01-2400.mp4",
+          "mobile": "/assets/cases/homesmile/01-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Exploring the map and saving a home",
+          "poster": "/assets/cases/homesmile/01-1440.webp"
+        }
+      },
+      "2": {
+        "alt": "Four mobile wireframes connect a map search, a shortlist, a property page and a viewing request",
+        "still": {
+          "src": "/assets/cases/homesmile/02-1440.webp",
+          "srcSet": "/assets/cases/homesmile/02-768.webp 768w, /assets/cases/homesmile/02-1440.webp 1440w, /assets/cases/homesmile/02-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Four mobile wireframes connect a map search, a shortlist, a property page and a viewing request"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/homesmile/02-2400.webp"
+      },
+      "3": {
+        "alt": "The HomeSmile.ca wordmark on navy with its yellow roof and multicoloured smile",
+        "still": {
+          "src": "/assets/cases/homesmile/03-1440.webp",
+          "srcSet": "/assets/cases/homesmile/03-768.webp 768w, /assets/cases/homesmile/03-1440.webp 1440w, /assets/cases/homesmile/03-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The HomeSmile.ca wordmark on navy with its yellow roof and multicoloured smile"
+        },
+        "video": null
+      },
+      "4": {
+        "alt": "Twelve icons for navigation, property details, school search and appointments",
+        "still": {
+          "src": "/assets/cases/homesmile/04-1440.webp",
+          "srcSet": "/assets/cases/homesmile/04-768.webp 768w, /assets/cases/homesmile/04-1440.webp 1440w, /assets/cases/homesmile/04-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Twelve icons for navigation, property details, school search and appointments"
+        },
+        "video": null
+      },
+      "5": {
+        "alt": "The mobile list rises above the map and a saved home appears in a side-by-side comparison",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/homesmile/05-2400.mp4",
+          "mobile": "/assets/cases/homesmile/05-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Comparing saved homes on a phone",
+          "poster": "/assets/cases/homesmile/05-1440.webp"
+        }
+      },
+      "6": {
+        "alt": "Onest type, colour palette, map markers, bedroom filters and action buttons",
+        "still": {
+          "src": "/assets/cases/homesmile/06-1440.webp",
+          "srcSet": "/assets/cases/homesmile/06-768.webp 768w, /assets/cases/homesmile/06-1440.webp 1440w, /assets/cases/homesmile/06-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Onest type, colour palette, map markers, bedroom filters and action buttons"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/homesmile/06-2400.webp"
+      },
+      "7": {
+        "alt": "A Toronto map with a one-month sales history and a school catchment area",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/homesmile/07-2400.mp4",
+          "mobile": "/assets/cases/homesmile/07-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Viewing recent sales and school boundaries",
+          "poster": "/assets/cases/homesmile/07-1440.webp"
+        }
+      },
+      "8": {
+        "alt": "A saved two-bedroom home on Queen Street West",
+        "still": {
+          "src": "/assets/cases/homesmile/08-1440.webp",
+          "srcSet": "/assets/cases/homesmile/08-768.webp 768w, /assets/cases/homesmile/08-1440.webp 1440w, /assets/cases/homesmile/08-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "A saved two-bedroom home on Queen Street West"
+        },
+        "video": null
+      },
+      "9": {
+        "alt": "A timeline of the asking price and previous sales on Argyle Street",
+        "still": {
+          "src": "/assets/cases/homesmile/09-1440.webp",
+          "srcSet": "/assets/cases/homesmile/09-768.webp 768w, /assets/cases/homesmile/09-1440.webp 1440w, /assets/cases/homesmile/09-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "A timeline of the asking price and previous sales on Argyle Street"
+        },
+        "video": null
+      },
+      "10": {
+        "alt": "Photos of three rooms and the main-floor plan of the house on Argyle Street",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/homesmile/10-2400.mp4",
+          "mobile": "/assets/cases/homesmile/10-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Touring the house and opening its floor plan",
+          "poster": "/assets/cases/homesmile/10-1440.webp"
+        }
+      },
+      "11": {
+        "alt": "The mortgage calculator updates monthly payments and total interest as the buyer moves two sliders",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/homesmile/11-2400.mp4",
+          "mobile": "/assets/cases/homesmile/11-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Estimating monthly mortgage payments",
+          "poster": "/assets/cases/homesmile/11-1440.webp"
+        }
+      },
+      "12": {
+        "alt": "The popular locations page opens a pair of Oakville listings",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/homesmile/12-2400.mp4",
+          "mobile": "/assets/cases/homesmile/12-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Browsing homes by location",
+          "poster": "/assets/cases/homesmile/12-1440.webp"
+        }
+      },
+      "13": {
+        "alt": "The buyer page explains the route to an offer and shows cashback on a million-dollar home",
+        "still": {
+          "src": "/assets/cases/homesmile/13-1440.webp",
+          "srcSet": "/assets/cases/homesmile/13-768.webp 768w, /assets/cases/homesmile/13-1440.webp 1440w, /assets/cases/homesmile/13-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1920,
+          "alt": "The buyer page explains the route to an offer and shows cashback on a million-dollar home"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/homesmile/13-2400.webp"
+      },
+      "14": {
+        "alt": "The seller page shows the listing process and a breakdown of agent fees",
+        "still": {
+          "src": "/assets/cases/homesmile/14-1440.webp",
+          "srcSet": "/assets/cases/homesmile/14-768.webp 768w, /assets/cases/homesmile/14-1440.webp 1440w, /assets/cases/homesmile/14-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1920,
+          "alt": "The seller page shows the listing process and a breakdown of agent fees"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/homesmile/14-2400.webp"
+      },
+      "15": {
+        "alt": "A buyer requests a Saturday video tour and reviews the time and address",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/homesmile/15-2400.mp4",
+          "mobile": "/assets/cases/homesmile/15-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Requesting a video tour with a realtor",
+          "poster": "/assets/cases/homesmile/15-1440.webp"
+        }
+      },
+      "16": {
+        "alt": "The mobile contact form with a request for a floor plan and a reply by text",
+        "still": {
+          "src": "/assets/cases/homesmile/16-1440.webp",
+          "srcSet": "/assets/cases/homesmile/16-768.webp 768w, /assets/cases/homesmile/16-1440.webp 1440w, /assets/cases/homesmile/16-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The mobile contact form with a request for a floor plan and a reply by text"
+        },
+        "video": null
+      },
+      "17": {
+        "alt": "An invitation to refer a friend on HomeSmile",
+        "still": {
+          "src": "/assets/cases/homesmile/17-1440.webp",
+          "srcSet": "/assets/cases/homesmile/17-768.webp 768w, /assets/cases/homesmile/17-1440.webp 1440w, /assets/cases/homesmile/17-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "An invitation to refer a friend on HomeSmile"
+        },
+        "video": null
+      },
+      "18": {
+        "alt": "A nine-post campaign with the Toronto skyline spanning two squares in the middle column",
+        "still": {
+          "src": "/assets/cases/homesmile/18-1440.webp",
+          "srcSet": "/assets/cases/homesmile/18-768.webp 768w, /assets/cases/homesmile/18-1440.webp 1440w, /assets/cases/homesmile/18-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1416,
+          "alt": "A nine-post campaign with the Toronto skyline spanning two squares in the middle column"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/homesmile/18-2400.webp"
+      },
+      "19": {
+        "alt": "Three vertical Stories bring map pins, a budget slider and a booking calendar into the campaign",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/homesmile/19-2400.mp4",
+          "mobile": "/assets/cases/homesmile/19-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "HomeSmile Stories for search, pricing and tours",
+          "poster": "/assets/cases/homesmile/19-1440.webp"
+        }
+      },
+      "20": {
+        "alt": "The Toronto homepage with a rental search for Trinity Bellwoods",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/homesmile/20-2400.mp4",
+          "mobile": "/assets/cases/homesmile/20-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Looking for a rental in Trinity Bellwoods",
+          "poster": "/assets/cases/homesmile/20-1440.webp"
+        }
+      },
+      "21": {
+        "alt": "Mobile panels for price, bedrooms, home type, recent sales and saved search alerts",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/homesmile/21-2400.mp4",
+          "mobile": "/assets/cases/homesmile/21-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Narrowing and saving a search on mobile",
+          "poster": "/assets/cases/homesmile/21-1440.webp"
+        }
+      },
+      "22": {
+        "alt": "The HomeSmile gift page pairs a watercolour house portrait with an introduction to the collection",
+        "still": {
+          "src": "/assets/cases/homesmile/22-1440.webp",
+          "srcSet": "/assets/cases/homesmile/22-768.webp 768w, /assets/cases/homesmile/22-1440.webp 1440w, /assets/cases/homesmile/22-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "The HomeSmile gift page pairs a watercolour house portrait with an introduction to the collection"
+        },
+        "video": null
+      }
+    }
+  },
+  {
+    "id": "case-iic",
+    "position": 14,
+    "source": "https://new.omburo.com/work/websites/iic",
+    "categories": [
+      "websites"
+    ],
+    "title": "IIC Insurance",
+    "urlSlug": "iic",
+    "deck": "We designed and built a website for IIC Insurance where people can compare policies, get a quote and report a claim.",
+    "tags": "Product design, illustration & WordPress development",
+    "services": [
+      "websites"
+    ],
+    "role": "We mapped the site from scratch, reorganised the content, designed the UX and UI, and created the illustrations. We built the site on WordPress and wrote custom scripts for quotes and claims.",
+    "slug": "iic",
+    "listing": {
+      "image": {
+        "src": "/assets/case-covers/iic-scene-1440.webp",
+        "srcSet": "/assets/case-covers/iic-scene-768.webp 768w, /assets/case-covers/iic-scene-1440.webp 1440w, /assets/case-covers/iic-scene-2400.webp 2400w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "Sunlight on house keys, a yellow cabinet and an armchair beneath a monstera"
+      },
+      "title": "IIC Insurance",
+      "description": "We designed and built a website for IIC Insurance where people can compare policies, get a quote and report a claim.",
+      "tags": "Product design, illustration & WordPress development"
+    },
+    "cover": 1,
+    "chapters": [
+      {
+        "title": "Choosing a policy at a glance",
+        "body": "IIC wanted to make seven personal insurance products easier to explore and buy. We separated the routes for individuals, businesses and partners. Within the personal catalogue, each policy has a familiar object to look for. The same yellow sports bag appears on the homepage, in the catalogue and in the mobile menu.",
+        "rows": [
+          [
+            2,
+            3
+          ],
+          4
+        ]
+      },
+      {
+        "title": "A familiar object for each policy",
+        "body": "A suitcase for a trip, a chair for a flat, a hard hat for a job site. We kept the angle, lighting and scale consistent so people can recognise each illustration even at the size of a menu icon.",
+        "rows": [
+          10
+        ]
+      },
+      {
+        "title": "What does the policy cover?",
+        "body": "A traveller might need to see a doctor abroad or get home after an accident. We gave those questions separate places on the page and kept the quote button in reach as people opened each answer.",
+        "rows": [
+          11
+        ]
+      },
+      {
+        "title": "From an office to a single chair",
+        "body": "Business owners may rent the space they work in and own everything inside it. We split the building, individual rooms, utilities and equipment into separate categories, with examples for each.",
+        "rows": [
+          [
+            12,
+            13
+          ]
+        ]
+      },
+      {
+        "title": "What happens if a pipe bursts?",
+        "body": "IIC has insured people and businesses since 1998. The brief was to bring that experience to a modern website. We put the company’s track record beside the catalogue, then used everyday situations to explain cover. A single leak can ruin a floor, damage a sofa and reach the flat below. The apartment page shows how the policy treats each one.",
+        "rows": [
+          5
+        ]
+      },
+      {
+        "title": "The cost of a year",
+        "body": "A monthly price is easy to read but hard to compare with an annual payment. Our calculator puts both options on the same twelve-month basis. The total updates as people switch, and the quote stays visible while they enter their details.",
+        "rows": [
+          6
+        ]
+      },
+      {
+        "title": "A missing policy number",
+        "body": "If you’ve lost your policy, you’ve probably lost its number too. The help centre takes you straight to a form where you can leave that field blank and request a copy by email.",
+        "rows": [
+          14
+        ]
+      },
+      {
+        "title": "From a leak to a claim",
+        "body": "Someone standing in a wet living room needs a different starting point. We put “Report a claim” in the header and on the policy page. The form starts with what they insured, then guides them through the incident, their contact details and the supporting documents.",
+        "rows": [
+          [
+            7,
+            8
+          ],
+          9
+        ]
+      },
+      {
+        "title": "Time to gather the paperwork",
+        "body": "A repair report can take longer to find than a photo. The form saves the draft on the same device for 24 hours. When the customer returns, they can attach the report, review the details and sign with a code sent by text. The last screen gives them a reference number and a copy of their signed claim."
+      }
+    ],
+    "media": {
+      "1": {
+        "alt": "The IIC homepage switches between apartment, travel, sports and mortgage insurance",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/iic/01-2400.mp4?v=2",
+          "mobile": "/assets/cases/iic/01-1024.mp4?v=2",
+          "width": 2400,
+          "height": 1350,
+          "label": "Exploring policies on the IIC homepage",
+          "poster": "/assets/cases/iic/01-1440.webp?v=2"
+        }
+      },
+      "2": {
+        "alt": "The yellow gym bag, running shoes, dumbbell and tennis ball from the sports insurance illustration",
+        "still": {
+          "src": "/assets/cases/iic/02-1440.webp",
+          "srcSet": "/assets/cases/iic/02-768.webp 768w, /assets/cases/iic/02-1440.webp 1440w, /assets/cases/iic/02-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The yellow gym bag, running shoes, dumbbell and tennis ball from the sports insurance illustration"
+        },
+        "video": null
+      },
+      "3": {
+        "alt": "All seven personal insurance products in the mobile menu",
+        "still": {
+          "src": "/assets/cases/iic/03-1440.webp",
+          "srcSet": "/assets/cases/iic/03-768.webp 768w, /assets/cases/iic/03-1440.webp 1440w, /assets/cases/iic/03-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "All seven personal insurance products in the mobile menu"
+        },
+        "video": null
+      },
+      "4": {
+        "alt": "The personal insurance catalogue and IIC company information on desktop",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/iic/04-2400.mp4",
+          "mobile": "/assets/cases/iic/04-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Browsing the personal insurance catalogue",
+          "poster": "/assets/cases/iic/04-1440.webp"
+        }
+      },
+      "5": {
+        "alt": "The complete apartment insurance page on desktop and mobile, including cover, claims and policy documents",
+        "still": {
+          "src": "/assets/cases/iic/05-1440.webp",
+          "srcSet": "/assets/cases/iic/05-768.webp 768w, /assets/cases/iic/05-1440.webp 1440w, /assets/cases/iic/05-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 2208,
+          "alt": "The complete apartment insurance page on desktop and mobile, including cover, claims and policy documents"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/iic/05-2400.webp"
+      },
+      "6": {
+        "alt": "A customer compares monthly and annual payments in US dollars before entering the apartment address",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/iic/06-2400.mp4?v=2",
+          "mobile": "/assets/cases/iic/06-1024.mp4?v=2",
+          "width": 2400,
+          "height": 1350,
+          "label": "Comparing the yearly cost of two payment options in US dollars",
+          "poster": "/assets/cases/iic/06-1440.webp?v=2"
+        }
+      },
+      "7": {
+        "alt": "Guidance on reporting a burst pipe, with direct access to the claim form",
+        "still": {
+          "src": "/assets/cases/iic/07-1440.webp",
+          "srcSet": "/assets/cases/iic/07-768.webp 768w, /assets/cases/iic/07-1440.webp 1440w, /assets/cases/iic/07-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Guidance on reporting a burst pipe, with direct access to the claim form"
+        },
+        "video": null
+      },
+      "8": {
+        "alt": "A radiator valve leaking onto the oak floor beside the yellow cabinet",
+        "still": {
+          "src": "/assets/cases/iic/08-1440.webp",
+          "srcSet": "/assets/cases/iic/08-768.webp 768w, /assets/cases/iic/08-1440.webp 1440w, /assets/cases/iic/08-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "A radiator valve leaking onto the oak floor beside the yellow cabinet"
+        },
+        "video": null
+      },
+      "9": {
+        "alt": "An apartment claim from policy selection to a signed statement and claim number",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/iic/09-2400.mp4?v=2",
+          "mobile": "/assets/cases/iic/09-1024.mp4?v=2",
+          "width": 2400,
+          "height": 1350,
+          "label": "Reporting water damage, uploading evidence and signing the claim by text message",
+          "poster": "/assets/cases/iic/09-1440.webp?v=2"
+        }
+      },
+      "10": {
+        "alt": "Three rows of illustrations for personal and business insurance products",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/iic/10-2400.mp4",
+          "mobile": "/assets/cases/iic/10-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Twelve insurance illustrations in three moving rows",
+          "poster": "/assets/cases/iic/10-1440.webp"
+        }
+      },
+      "11": {
+        "alt": "Medical care and transport options on the travel insurance page and the quote request form",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/iic/11-2400.mp4",
+          "mobile": "/assets/cases/iic/11-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Checking medical cover before requesting a travel insurance quote",
+          "poster": "/assets/cases/iic/11-1440.webp"
+        }
+      },
+      "12": {
+        "alt": "The mobile business property page with an illustration of an office building",
+        "still": {
+          "src": "/assets/cases/iic/12-1440.webp",
+          "srcSet": "/assets/cases/iic/12-768.webp 768w, /assets/cases/iic/12-1440.webp 1440w, /assets/cases/iic/12-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The mobile business property page with an illustration of an office building"
+        },
+        "video": null
+      },
+      "13": {
+        "alt": "Examples of business property cover, from buildings to office equipment",
+        "still": {
+          "src": "/assets/cases/iic/13-1440.webp",
+          "srcSet": "/assets/cases/iic/13-768.webp 768w, /assets/cases/iic/13-1440.webp 1440w, /assets/cases/iic/13-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Examples of business property cover, from buildings to office equipment"
+        },
+        "video": null
+      },
+      "14": {
+        "alt": "The help centre and a request for a copy of a policy without its number",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/iic/14-2400.mp4",
+          "mobile": "/assets/cases/iic/14-1024.mp4",
+          "width": 2400,
+          "height": 1350,
+          "label": "Requesting a copy of a missing policy by email",
+          "poster": "/assets/cases/iic/14-1440.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "case-bryan-harwood",
+    "position": 15,
+    "source": "https://new.omburo.com/work/websites/bryan-harwood",
+    "categories": [
+      "websites"
+    ],
+    "title": "Bryan Harwood",
+    "website": "https://www.harwood.coach/",
+    "deck": "One coaching website helps leaders, individuals and couples find the right program and book a first call with Bryan.",
+    "tags": "Web design",
+    "services": [
+      "websites"
+    ],
+    "role": "Website structure, responsive design for the homepage and program pages, and consultation links.",
+    "companion": "case-bryan-harwood-branding",
+    "slug": "bryan-harwood",
+    "listing": {
+      "image": {
+        "src": "/assets/case-covers/bryan-harwood-scene-1440.webp",
+        "srcSet": "/assets/case-covers/bryan-harwood-scene-768.webp 768w, /assets/case-covers/bryan-harwood-scene-1440.webp 1440w, /assets/case-covers/bryan-harwood-scene-2400.webp 2400w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "Black and white portrait of Bryan Harwood"
+      },
+      "title": "Bryan Harwood",
+      "description": "One coaching website helps leaders, individuals and couples find the right program and book a first call with Bryan.",
+      "tags": "Web design"
+    },
+    "cover": 2,
+    "chapters": [
+      {
+        "title": "Two reasons to look for a coach",
+        "body": "A founder struggling to delegate and a couple stuck in the same argument are looking for different kinds of help. Bryan works with both. We designed the homepage around situations visitors recognize so they can choose between leadership and communication coaching before they know either program by name.",
+        "rows": [
+          3,
+          4,
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      {
+        "title": "What working with Bryan involves",
+        "body": "We gave each program its own page. The Executive Edge speaks to leaders who find that working harder has stopped helping. For UPLVL Communication, we paired familiar reactions with other ways to respond. On a phone, each example stays next to its alternative so readers can compare them as they go.",
+        "rows": [
+          "home",
+          [
+            "coaching",
+            "communication"
+          ]
+        ]
+      },
+      {
+        "title": "A referral can start on any page",
+        "body": "Someone following a link from a colleague may never see the homepage. We made each program page a complete introduction, with a direct invitation to book a free 30-minute conversation with Bryan."
+      }
+    ],
+    "media": {
+      "2": {
+        "alt": "Current coaching homepage with a portrait of Bryan",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/02-1440.webp?v=2",
+          "srcSet": "/assets/cases/bryan-harwood/02-768.webp?v=2 768w, /assets/cases/bryan-harwood/02-1440.webp?v=2 1440w, /assets/cases/bryan-harwood/02-2880.webp?v=2 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Current coaching homepage with a portrait of Bryan"
+        },
+        "video": null
+      },
+      "3": {
+        "alt": "Mobile homepage introducing coaching at work and at home",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/03-1440.webp?v=3",
+          "srcSet": "/assets/cases/bryan-harwood/03-768.webp?v=3 768w, /assets/cases/bryan-harwood/03-1440.webp?v=3 1440w, /assets/cases/bryan-harwood/03-2880.webp?v=3 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Mobile homepage introducing coaching at work and at home"
+        },
+        "video": null
+      },
+      "4": {
+        "alt": "Program comparison for The Executive Edge and UPLVL Communication",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/04-1440.webp?v=2",
+          "srcSet": "/assets/cases/bryan-harwood/04-768.webp?v=2 768w, /assets/cases/bryan-harwood/04-1440.webp?v=2 1440w, /assets/cases/bryan-harwood/04-2880.webp?v=2 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Program comparison for The Executive Edge and UPLVL Communication"
+        },
+        "video": null
+      },
+      "5": {
+        "alt": "The Executive Edge program on desktop and mobile",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/05-1440.webp?v=2",
+          "srcSet": "/assets/cases/bryan-harwood/05-768.webp?v=2 768w, /assets/cases/bryan-harwood/05-1440.webp?v=2 1440w, /assets/cases/bryan-harwood/05-2880.webp?v=2 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The Executive Edge program on desktop and mobile"
+        },
+        "video": null
+      },
+      "6": {
+        "alt": "UPLVL Communication program on mobile and desktop",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/06-1440.webp?v=2",
+          "srcSet": "/assets/cases/bryan-harwood/06-768.webp?v=2 768w, /assets/cases/bryan-harwood/06-1440.webp?v=2 1440w, /assets/cases/bryan-harwood/06-2880.webp?v=2 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "UPLVL Communication program on mobile and desktop"
+        },
+        "video": null
+      },
+      "home": {
+        "alt": "The homepage introduces Bryan and compares the two programs",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/bryan-harwood/films/home-2400.mp4?v=2",
+          "mobile": "/assets/cases/bryan-harwood/films/home-1024.mp4?v=2",
+          "poster": "/assets/cases/bryan-harwood/films/home-1440.webp?v=2",
+          "width": 2400,
+          "height": 1350,
+          "label": "The homepage introduces Bryan and compares the two programs"
+        }
+      },
+      "coaching": {
+        "alt": "The Executive Edge coaching program for leaders",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/bryan-harwood/films/coaching-2400.mp4?v=2",
+          "mobile": "/assets/cases/bryan-harwood/films/coaching-1024.mp4?v=2",
+          "poster": "/assets/cases/bryan-harwood/films/coaching-1440.webp?v=2",
+          "width": 2400,
+          "height": 1350,
+          "label": "The Executive Edge coaching program for leaders"
+        }
+      },
+      "communication": {
+        "alt": "UPLVL Communication for individuals and couples",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/bryan-harwood/films/communication-2400.mp4?v=2",
+          "mobile": "/assets/cases/bryan-harwood/films/communication-1024.mp4?v=2",
+          "poster": "/assets/cases/bryan-harwood/films/communication-1440.webp?v=2",
+          "width": 2400,
+          "height": 1350,
+          "label": "UPLVL Communication for individuals and couples"
+        }
+      }
+    }
+  },
+  {
+    "id": "case-bryan-harwood-branding",
+    "position": 16,
+    "source": "https://new.omburo.com/work/branding/bryan-harwood",
+    "categories": [
+      "branding"
+    ],
+    "title": "Bryan Harwood",
+    "website": "https://www.harwood.coach/",
+    "deck": "We designed a personal identity for Bryan to use across his leadership and communication coaching programs.",
+    "tags": "Brand identity",
+    "services": [
+      "branding"
+    ],
+    "role": "Visual identity, monogram and wordmark, stationery, coaching materials and templates for online use.",
+    "companion": "case-bryan-harwood",
+    "slug": "bryan-harwood-branding",
+    "listing": {
+      "image": {
+        "src": "/assets/cases/bryan-harwood/01-1440.webp?v=2",
+        "srcSet": "/assets/cases/bryan-harwood/01-768.webp?v=2 768w, /assets/cases/bryan-harwood/01-1440.webp?v=2 1440w, /assets/cases/bryan-harwood/01-2880.webp?v=2 2880w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "White Harwood monogram centered over a river valley"
+      },
+      "title": "Bryan Harwood",
+      "description": "We designed a personal identity for Bryan to use across his leadership and communication coaching programs.",
+      "tags": "Brand identity"
+    },
+    "cover": 1,
+    "chapters": [
+      {
+        "title": "A personal mark for two kinds of coaching",
+        "body": "A chief executive and a couple can come to Bryan for very different reasons. What they share is the experience of sitting down with someone who listens. We built the H in Harwood from two facing chairs, giving Bryan one mark he can use across his practice.",
+        "rows": [
+          [
+            9,
+            10
+          ],
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "title": "What clients take home",
+        "body": "We designed a notebook for decisions clients want to remember between sessions and cards for the moment they need to put an idea into practice. A question as simple as “What have I left unsaid?” can be useful in a team meeting or at the kitchen table.",
+        "rows": [
+          15,
+          [
+            16,
+            17
+          ],
+          18
+        ]
+      },
+      {
+        "title": "Meeting Bryan before the first call",
+        "body": "We designed social posts that give people a taste of a coaching session. A question like “What makes you go quiet?” lets someone try the exercise in private. The LinkedIn banner and video call background give Bryan a consistent presence from the first introduction to an online session.",
+        "rows": [
+          [
+            19,
+            20
+          ],
+          [
+            21,
+            22
+          ]
+        ]
+      },
+      {
+        "title": "How the identity could work on the web",
+        "body": "We developed this identity separately from Bryan’s coaching website. These alternative layouts use a question about a conversation the visitor has been putting off to introduce the two programs. That gives someone arriving from a social post a familiar way into the practice.",
+        "rows": [
+          [
+            23,
+            24
+          ]
+        ]
+      },
+      {
+        "title": "A signature for both programs",
+        "body": "We paired the monogram with Bryan’s name wherever someone might encounter his practice for the first time. On materials clients take home, the small H leaves room for their notes. Both programs can share the same stationery and templates."
+      }
+    ],
+    "media": {
+      "1": {
+        "alt": "White Harwood monogram centered over a river valley",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/01-1440.webp?v=2",
+          "srcSet": "/assets/cases/bryan-harwood/01-768.webp?v=2 768w, /assets/cases/bryan-harwood/01-1440.webp?v=2 1440w, /assets/cases/bryan-harwood/01-2880.webp?v=2 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "White Harwood monogram centered over a river valley"
+        },
+        "video": null
+      },
+      "9": {
+        "alt": "Face to face concept for the Harwood monogram",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/09-1440.webp",
+          "srcSet": "/assets/cases/bryan-harwood/09-768.webp 768w, /assets/cases/bryan-harwood/09-1440.webp 1440w, /assets/cases/bryan-harwood/09-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Face to face concept for the Harwood monogram"
+        },
+        "video": null
+      },
+      "10": {
+        "alt": "Two chairs facing each other in a coaching room",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/10-1440.webp",
+          "srcSet": "/assets/cases/bryan-harwood/10-768.webp 768w, /assets/cases/bryan-harwood/10-1440.webp 1440w, /assets/cases/bryan-harwood/10-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Two chairs facing each other in a coaching room"
+        },
+        "video": null
+      },
+      "11": {
+        "alt": "Bryan Harwood wordmark and chair monogram",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/11-1440.webp?v=2",
+          "srcSet": "/assets/cases/bryan-harwood/11-768.webp?v=2 768w, /assets/cases/bryan-harwood/11-1440.webp?v=2 1440w, /assets/cases/bryan-harwood/11-2880.webp?v=2 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Bryan Harwood wordmark and chair monogram"
+        },
+        "video": null
+      },
+      "12": {
+        "alt": "Studio door sign with the Harwood wordmark",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/12-1440.webp",
+          "srcSet": "/assets/cases/bryan-harwood/12-768.webp 768w, /assets/cases/bryan-harwood/12-1440.webp 1440w, /assets/cases/bryan-harwood/12-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Studio door sign with the Harwood wordmark"
+        },
+        "video": null
+      },
+      "13": {
+        "alt": "Geist and Public Sans typography with a navy, sky and mist palette",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/13-1440.webp",
+          "srcSet": "/assets/cases/bryan-harwood/13-768.webp 768w, /assets/cases/bryan-harwood/13-1440.webp 1440w, /assets/cases/bryan-harwood/13-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Geist and Public Sans typography with a navy, sky and mist palette"
+        },
+        "video": null
+      },
+      "14": {
+        "alt": "White and navy business cards",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/14-1440.webp?v=2",
+          "srcSet": "/assets/cases/bryan-harwood/14-768.webp?v=2 768w, /assets/cases/bryan-harwood/14-1440.webp?v=2 1440w, /assets/cases/bryan-harwood/14-2880.webp?v=2 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "White and navy business cards"
+        },
+        "video": null
+      },
+      "15": {
+        "alt": "Session notes booklet and detail of the monogram on cloth",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/15-1440.webp",
+          "srcSet": "/assets/cases/bryan-harwood/15-768.webp 768w, /assets/cases/bryan-harwood/15-1440.webp 1440w, /assets/cases/bryan-harwood/15-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "Session notes booklet and detail of the monogram on cloth"
+        },
+        "video": null
+      },
+      "16": {
+        "alt": "Session notes cover and a page of reflection prompts",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/16-1440.webp?v=2",
+          "srcSet": "/assets/cases/bryan-harwood/16-768.webp?v=2 768w, /assets/cases/bryan-harwood/16-1440.webp?v=2 1440w, /assets/cases/bryan-harwood/16-2880.webp?v=2 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Session notes cover and a page of reflection prompts"
+        },
+        "video": null
+      },
+      "17": {
+        "alt": "Conversation cards with questions for listening and speaking",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/17-1440.webp",
+          "srcSet": "/assets/cases/bryan-harwood/17-768.webp 768w, /assets/cases/bryan-harwood/17-1440.webp 1440w, /assets/cases/bryan-harwood/17-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Conversation cards with questions for listening and speaking"
+        },
+        "video": null
+      },
+      "18": {
+        "alt": "A client holding a listening prompt",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/18-1440.webp",
+          "srcSet": "/assets/cases/bryan-harwood/18-768.webp 768w, /assets/cases/bryan-harwood/18-1440.webp 1440w, /assets/cases/bryan-harwood/18-2880.webp 2880w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "A client holding a listening prompt"
+        },
+        "video": null
+      },
+      "19": {
+        "alt": "Executive coaching posts about responsibility and listening before giving advice",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/19-1440.webp",
+          "srcSet": "/assets/cases/bryan-harwood/19-768.webp 768w, /assets/cases/bryan-harwood/19-1440.webp 1440w, /assets/cases/bryan-harwood/19-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Executive coaching posts about responsibility and listening before giving advice"
+        },
+        "video": null
+      },
+      "20": {
+        "alt": "Communication coaching posts about going quiet and meeting Bryan",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/20-1440.webp?v=2",
+          "srcSet": "/assets/cases/bryan-harwood/20-768.webp?v=2 768w, /assets/cases/bryan-harwood/20-1440.webp?v=2 1440w, /assets/cases/bryan-harwood/20-2880.webp?v=2 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Communication coaching posts about going quiet and meeting Bryan"
+        },
+        "video": null
+      },
+      "21": {
+        "alt": "LinkedIn banners with the chairs and river landscape",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/21-1440.webp?v=2",
+          "srcSet": "/assets/cases/bryan-harwood/21-768.webp?v=2 768w, /assets/cases/bryan-harwood/21-1440.webp?v=2 1440w, /assets/cases/bryan-harwood/21-2880.webp?v=2 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "LinkedIn banners with the chairs and river landscape"
+        },
+        "video": null
+      },
+      "22": {
+        "alt": "Video call background for coaching sessions",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/22-1440.webp",
+          "srcSet": "/assets/cases/bryan-harwood/22-768.webp 768w, /assets/cases/bryan-harwood/22-1440.webp 1440w, /assets/cases/bryan-harwood/22-2880.webp 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Video call background for coaching sessions"
+        },
+        "video": null
+      },
+      "23": {
+        "alt": "Website concept with Bryan’s portrait and a consultation link",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/23-1440.webp?v=2",
+          "srcSet": "/assets/cases/bryan-harwood/23-768.webp?v=2 768w, /assets/cases/bryan-harwood/23-1440.webp?v=2 1440w, /assets/cases/bryan-harwood/23-2880.webp?v=2 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Website concept with Bryan’s portrait and a consultation link"
+        },
+        "video": null
+      },
+      "24": {
+        "alt": "Mobile concept for both programs and Bryan’s profile",
+        "still": {
+          "src": "/assets/cases/bryan-harwood/24-1440.webp?v=2",
+          "srcSet": "/assets/cases/bryan-harwood/24-768.webp?v=2 768w, /assets/cases/bryan-harwood/24-1440.webp?v=2 1440w, /assets/cases/bryan-harwood/24-2880.webp?v=2 2880w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Mobile concept for both programs and Bryan’s profile"
+        },
+        "video": null
+      }
+    }
+  }
+]

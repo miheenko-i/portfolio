@@ -1,0 +1,370 @@
+{
+  "belka": {
+    "headline": "AI in a processing plant",
+    "discipline": "Web design",
+    "detail": "4 languages",
+    "summary": "I designed a site that shows mine operators where an AI recommendation comes from and what they can do with it.",
+    "deck": "How do you show a plant operator why AI is suggesting a different setting?",
+    "role": "I designed the website around that decision. We built it in four languages with help from Visual Point.",
+    "chapters": {
+      "0": {
+        "body": "When the ore changes, a plant operator has to decide whether to adjust the equipment. The homepage opens with footage of a mine and mill, then leads managers from Belka’s reported results to the product page."
+      },
+      "1": {
+        "body": "An engineer needs to know where a suggested setting comes from. The product page follows the data from equipment readings and laboratory tests to a prediction of concentrate quality and a recommended adjustment. A customer interview puts that process in the context of a working plant."
+      },
+      "2": {
+        "body": "The home, product and team pages each have English, Spanish, Russian and Kazakh versions. On mobile, a three-line English headline takes four lines in Kazakh. The team chose Tilda Sans for letters such as Ө and Қ and adjusted line breaks to keep the film and next step in view."
+      },
+      "3": {
+        "body": "The founders’ backgrounds in mining and automation help managers assess the team they’d be working with. Visitors can then contact the right office in their own language."
+      },
+      "4": {
+        "body": "A manager may want an engineer to check the technical details. Each language has its own product URL, so the manager can share the explanation in the language their colleague works in."
+      }
+    }
+  },
+  "mighty-buildings": {
+    "headline": "3D-printed homes",
+    "discipline": "Brand identity",
+    "detail": "Print & signage",
+    "summary": "I worked on an early identity for Mighty Buildings. The texture of its 3D-printed walls gave us the pattern.",
+    "deck": "A printed wall sample makes sense to an engineer. A buyer wants to see the living room.",
+    "role": "I worked on the early identity and patterns. We developed the Courtyard House concept and visitor materials for this case study.",
+    "chapters": {
+      "0": {
+        "body": "The graphite and bronze palette carries through from technical presentations to residential projects. A shared mark and a family of patterns identify the builder in both settings."
+      },
+      "1": {
+        "body": "Courtyard House is an imagined home. The invitation and visitor passes introduce the property, and a project book follows the route from the entrance to the terrace. After a viewing, a visitor could use it to walk a partner through the house."
+      },
+      "2": {
+        "body": "Close-ups of a printed surface sit alongside views of the house. Two short films follow the building as it takes shape and show how light moves across the ridges of a wall."
+      }
+    }
+  },
+  "di-group": {
+    "headline": "One name, four divisions",
+    "discipline": "Brand identity",
+    "detail": "Wayfinding",
+    "summary": "I worked on the identity and signs that help visitors find the right team, from a business card to the factory entrance.",
+    "deck": "A client can start with DI Labs and finish with Manufacturing. How do they know they’re still working with the same group?",
+    "role": "I worked on the four identities, brand guidelines, print specifications and signage.",
+    "chapters": {
+      "0": {
+        "body": "A client might start a project with Labs and take it into production with Manufacturing. In both logos, the letters DI stay in a fixed position while the frame expands to fit the division’s name."
+      },
+      "1": {
+        "body": "A visitor meeting Labs can follow the blue from a business card to the office signs. Each division keeps its name alongside its color, so the distinction survives a black-and-white printout."
+      },
+      "2": {
+        "body": "The team invented a desktop volume control to show how four divisions could present a joint project. Labs tests whether the dial can be turned by feel. Manufacturing compares grip finishes, Marketing invites people to try it and Investments considers a first production run."
+      },
+      "3": {
+        "body": "The guidelines cover the size and position of the mark, typography and print reproduction, along with factory lettering, windows and indoor signs. A print supplier and a signage contractor can work from the same rules."
+      }
+    }
+  },
+  "intosquare": {
+    "headline": "Figma to Squarespace",
+    "discipline": "Product design",
+    "detail": "Plugin & extension",
+    "summary": "I built a Figma plugin and a Chrome extension that turn a design into editable Squarespace blocks.",
+    "deck": "When a client wants to change a headline, they shouldn’t need the Figma file.",
+    "role": "I designed and built IntoSquare, from selecting a frame in Figma to importing native blocks and styles in Squarespace.",
+    "chapters": {
+      "0": {
+        "body": "A shop owner needs to change a headline. The design goal was to make that a one-click edit in Squarespace, without asking the designer to reopen Figma."
+      },
+      "4": {
+        "body": "The product site lets visitors switch to mobile, change the palette and see which parts of the design stay editable before installing either tool."
+      }
+    }
+  },
+  "verger": {
+    "headline": "A personal city guide",
+    "discipline": "Product design",
+    "detail": "Identity & web app",
+    "summary": "An experiment in finding places by atmosphere. I designed an app that starts with five places you love at home.",
+    "deck": "If you like a quiet corner café in London, where would you go for coffee in Lisbon?",
+    "role": "I worked on Verger’s identity and mobile interface. We connected AI recommendations to real places and let people see why each suggestion came up.",
+    "chapters": {
+      "0": {
+        "body": "Two people can give the same café five stars. One loves the crowd. The other goes early for the quiet window seat. To get at that difference, Verger asks each person to start with five places they know."
+      },
+      "1": {
+        "body": "A gallery and a coffee shop can both have quiet corners and plenty of natural light. Verger shows the interests it inferred so people can correct a guess or add something missing. This example uses a sample profile and fictional venues."
+      },
+      "2": {
+        "body": "There’s time for coffee before a meeting. The traveller can switch off modern art and small galleries for this search while keeping both interests in their profile."
+      },
+      "3": {
+        "body": "In the logo animation, coloured dots settle into a V. The longer wait between choosing a city and getting results leaves room for Vergi to dance beside a timer and a cancel button."
+      },
+      "4": {
+        "body": "Each recommendation lists the interests that prompted it. On a larger screen, the traveller can compare three cafés at a glance and open the shortlist in Maps."
+      },
+      "5": {
+        "body": "The garden at The Greenhouse looks like a good spot for coffee with a friend. Tapping “Want to visit” adds it to the Wishlist. Bookmarks stay out of the taste profile because a plan says little about how the visit will go."
+      },
+      "7": {
+        "body": "The traveller now has favourites in London and Lisbon. They can revisit either collection and decide which places should shape future trips."
+      }
+    }
+  },
+  "hotkeys": {
+    "headline": "Shortcuts for Slides",
+    "discipline": "Product design",
+    "detail": "Chrome extension",
+    "summary": "I built a Chrome extension to align and space objects in Google Slides without going back to the menu.",
+    "deck": "Aligning three objects and spacing them evenly takes two trips to the Arrange menu. I wanted to do it from the keyboard.",
+    "role": "I designed the shortcut controls. We shipped a Chrome extension with 31 customizable shortcuts in four languages.",
+    "chapters": {
+      "0": {
+        "body": "The same two adjustments come up slide after slide. Try them in the demo using the buttons or the keys shown."
+      },
+      "1": {
+        "body": "A shortcut can change the drawing tool while the cursor stays on the slide. A small label follows the cursor, showing which shape will appear next without a glance back at the toolbar."
+      },
+      "2": {
+        "body": "The searchable cheat sheet doubles as a command menu. Search for “rotate” and choose a direction. The panel closes and the graphic turns while it stays selected. That gives newcomers a way to work before they’ve learned a single shortcut."
+      },
+      "3": {
+        "body": "The panel and keyboard shortcuts have separate switches. A newcomer can browse commands before turning on shortcuts. An experienced user can hide the panel and keep the whole screen for the slide."
+      },
+      "4": {
+        "body": "A Figma preset gives designers familiar key combinations when they switch to Slides. They can also edit individual shortcuts for drawing, arranging and styling objects."
+      },
+      "5": {
+        "body": "The team released the extension in English, Spanish, Russian and Simplified Chinese. It recognizes the editor’s menu labels independently of the panel language, so a designer can keep the cheat sheet in English while working in a Spanish editor."
+      }
+    }
+  },
+  "mino": {
+    "headline": "Moving day",
+    "discipline": "Brand identity",
+    "detail": "Packaging",
+    "summary": "I worked on a mark for a Los Angeles moving company, from an embroidered cap to a roll of packing tape.",
+    "deck": "How do you recognize the crew at the door as the company that sent your estimate?",
+    "role": "I worked on MINO’s logo, type and colors. We tried the identity on uniforms, packaging, a moving guide and a website concept.",
+    "chapters": {
+      "0": {
+        "body": "Two arrows point in opposite directions, leaving an N in the space between them. The uniform concept shows how that symbol could identify a crew member without the full company name."
+      },
+      "1": {
+        "body": "A “Kitchen” label gets a box to the right room but still leaves the family looking for the kettle. The sample moving guide pairs room labels with a simple instruction: load the “Open first” box last."
+      },
+      "2": {
+        "body": "Sample social posts and a website concept offer packing tips before a customer books. Once customers know where they’re headed and what they’re taking, the site invites them to request an estimate."
+      },
+      "3": {
+        "body": "A printer making tape and an embroiderer stitching a cap work with different constraints. The uniform and packaging concepts show where to use the light or dark wordmark and when a single-color symbol works best."
+      }
+    }
+  },
+  "intana": {
+    "headline": "A law firm’s identity",
+    "discipline": "Brand & web",
+    "detail": "2 years",
+    "summary": "I designed Intana’s identity, website and PowerPoint templates for client pitches and conference talks.",
+    "deck": "When we met, Intana had a name. The lawyers needed a website and a way to make their work recognizable in print.",
+    "role": "I worked on the identity and website. Over two years on retainer we extended both to client documents, presentations, brochures, emails and social posts.",
+    "chapters": {
+      "0": {
+        "body": "A letter from Intana might land on a client’s desk alongside papers from several other advisers. A red fold in the wordmark repeats on letters and folders. Monochrome versions suit office printing, while the reception rendering shows the mark at architectural scale."
+      },
+      "1": {
+        "body": "A property buyer may know the problem well and know very little about the firm. The site lets visitors start with a practice area, find the lawyers who handle that kind of work and contact the team."
+      },
+      "2": {
+        "body": "The team created a fictional property deal, The Printworks, to show how three templates work together. The opening document defines what the firm will review. The slides bring unresolved questions to the meeting. A checklist sets out what to collect at closing."
+      },
+      "3": {
+        "body": "Intana used a white cover for its firm profile and a dark one for a conference talk on tax overpayments. A photograph of the factory floor opens a joint pitch with Rosexpertiza. Inside, questions a client might ask take the place of long lists of tax services."
+      },
+      "5": {
+        "body": "A question like “Who pays for repairs?” can introduce a prospective client to the real estate practice. Brochures, emails and social posts give lawyers room to explain the answer. The event materials show how the firm could invite people to a briefing and share it afterward."
+      },
+      "6": {
+        "body": "Over the next two years, the design team adapted the identity for Intana’s social channel and created layouts for articles and announcements. Lawyers could introduce a topic in a short post and develop it in a client presentation using the same visual language."
+      }
+    }
+  },
+  "mcg": {
+    "headline": "A bilingual advisory site",
+    "discipline": "Web design",
+    "detail": "Tilda",
+    "summary": "I designed English and Russian layouts for a firm advising owners on selling a business or passing it on to their family.",
+    "deck": "When an owner is thinking of selling a company, the first question is often who they’ll be talking to.",
+    "role": "I designed the desktop and mobile layouts. We built both languages in Tilda Zero Block, including article templates and the enquiry form.",
+    "chapters": {
+      "0": {
+        "body": "A business owner may recognise a situation before they know what advice to ask for. The homepage opens with decisions such as selling a stake or passing a company to the next generation. City skylines give way to a portrait of MCG’s founder, Dmitry Plotnikov."
+      },
+      "1": {
+        "body": "Three principles sit side by side on a wide screen. On a phone, they stack and the vertical dividers become horizontal rules. The team adjusted spacing in Zero Block for each language so the longer Russian paragraphs could keep the same type size."
+      },
+      "2": {
+        "body": "An essay about AI in negotiations gives a prospective client a way to get to know the firm. Separate Tilda feeds serve English and Russian readers. Four illustrated stories sit in a row on the homepage. Open one and the text settles into a narrow reading column."
+      },
+      "5": {
+        "body": "Each homepage has its own selection of articles. MCG can publish a new piece through Tilda Feeds using the same layout for the date, headline, cover and text."
+      }
+    }
+  },
+  "online-banking": {
+    "headline": "Both sides of banking",
+    "discipline": "Product design",
+    "detail": "2020",
+    "summary": "I helped prototype how a business owner applies for a loan and how a branch team picks up the application.",
+    "deck": "Jamie, a fictional café owner, uses the same bank at home and at work. What does the bank see when Jamie applies for a loan?",
+    "role": "I worked with consultants and the bank’s product teams in 2020. We tested prototypes with staff and focus groups. Names and figures in these screens are fictional.",
+    "chapters": {
+      "0": {
+        "body": "The free card earns one mile per dollar. The Plus plan costs $5 a month and earns more. Comparing both plans against the same monthly spending shows Jamie exactly what the extra $5 buys."
+      },
+      "1": {
+        "body": "Jamie can check recent purchases and freeze the card while looking for it. The temporary freeze sits alongside spending limits and other controls for that card."
+      },
+      "8": {
+        "body": "The design team worked with the bank’s analysts on the CEO dashboard. Opening a delayed project keeps the business figures in sight and reveals where help is needed. Six roles are still open on the business side and three in technology. The next milestone is an interview shortlist."
+      },
+      "9": {
+        "body": "The team prototyped several approaches to the same tasks, from familiar patterns to more experimental options. The bank chose several ideas for development, and the designers adapted the final interfaces to its guidelines. The refreshed screens in this case study use fictional people and figures to keep the bank anonymous."
+      }
+    }
+  },
+  "zyxel-keenetic": {
+    "headline": "Home Wi‑Fi controls",
+    "discipline": "Product design",
+    "detail": "2018",
+    "summary": "I helped design two generations of the Keenetic app and brought the most useful router controls to the web.",
+    "deck": "Which device is slowing down the Wi-Fi, and can I limit just that one?",
+    "role": "I worked from the architecture and prototypes supplied by Zyxel’s engineers in 2018. We refined the flows across two generations of the app and adapted key controls for Keenetic Cloud.",
+    "chapters": {
+      "0": {
+        "body": "In the original My.Keenetic app, connection speeds sat in small type above the device list. The redesign brings live traffic to the top and gives each device its own controls. The redrawn screens show Mia’s phone with its speed limit and content filter beside the network overview."
+      },
+      "7": {
+        "body": "Guests need internet access but don’t need a connection to a home printer or camera. The guest network name, password and timer sit together. Once the network is on, the same screen offers a way to share it."
+      },
+      "9": {
+        "body": "The first web designs focused on a smaller set of tasks. Someone looking after a home, a studio and a lake house needs to spot an offline location quickly. Cards show activity, while a compact list makes it easier to compare routers and open their details."
+      },
+      "15": {
+        "body": "The mobile app shipped on the App Store and Google Play. Zyxel’s in-house team continued development after the first two versions."
+      }
+    }
+  },
+  "homesmile": {
+    "headline": "House hunting by map",
+    "discipline": "Product design",
+    "detail": "Web & mobile",
+    "summary": "I designed HomeSmile from scratch, from the logo to the way buyers search a map and book a viewing.",
+    "deck": "A buyer likes the kitchen in one house and the street of another. Comparing them shouldn’t mean starting the search over.",
+    "role": "I designed the logo, web and mobile interfaces, and the components they share. Over nearly a year, we developed a prototype, visual identity and social campaign.",
+    "chapters": {
+      "0": {
+        "body": "A buyer might like the kitchen in one house and the street of another. Comparing the two means moving between photos, prices and a map. The team studied how competing services handled those switches and mapped the steps from choosing a neighbourhood to arranging a visit."
+      },
+      "1": {
+        "title": "Starting on a phone",
+        "body": "A list of homes can easily hide the streets behind it. In the mobile prototype, buyers pull the list up to browse and slide it down to check the location. A shortlist lets them compare rooms and floor area side by side."
+      },
+      "2": {
+        "body": "A pin can show a home for sale, a recent sale or a place the buyer just saved. The team developed those states alongside the logo, type and icons. A shared component library keeps the same cues across the map, search results and property pages."
+      },
+      "6": {
+        "body": "The mortgage calculator starts with the price of the Argyle Street home. As the buyer adjusts the down payment or the number of years, the monthly payment and total interest change together."
+      },
+      "8": {
+        "body": "Buyers want to know when they’ll receive cashback. Sellers want to understand how the commission is split. Both pages share a three-step layout, each with its own calculator. Here’s how the two views compare for a million-dollar home."
+      },
+      "9": {
+        "body": "HomeSmile offers buyers a digital illustration of their new home. The gift page pairs a watercolour with a short explanation of what the buyer receives."
+      },
+      "10": {
+        "body": "The CN Tower runs through the centre of the grid. Around it, the posts follow people looking for a place, preparing to sell and moving in. In Stories, price pins, a budget slider and a viewing calendar appear over the photographs."
+      },
+      "11": {
+        "title": "Beyond the first prototype",
+        "body": "The first prototype followed a buyer from the map to a viewing. By the end of the project, the design system also covered rentals, seller services, mortgage estimates and contact with a realtor. The team revisited the screens for this case study with lighter typography and more space around the controls."
+      }
+    }
+  },
+  "iic": {
+    "headline": "Insurance claims online",
+    "discipline": "Web design",
+    "detail": "Illustration",
+    "summary": "I worked on how people compare policies, get a quote and find the right form to report a claim.",
+    "deck": "IIC offers seven kinds of personal insurance. What does each cover, and where do you go when a pipe bursts?",
+    "role": "I worked on the structure and interface of IIC’s website. We reorganized seven personal policies, illustrated them and built custom quote and claim forms in WordPress.",
+    "chapters": {
+      "0": {
+        "body": "Individuals, businesses and partners have separate routes into the site. In the personal catalogue, a familiar object identifies each policy. The same yellow sports bag appears on the homepage, in the catalogue and in the mobile menu."
+      },
+      "1": {
+        "body": "A suitcase for a trip, a chair for a flat, a hard hat for a job site. Consistent angles, lighting and scale keep the objects recognisable even at the size of a menu icon."
+      },
+      "2": {
+        "body": "A traveller might need to see a doctor abroad or get home after an accident. Each question has its own place on the page, and the quote button stays in reach as people open each answer."
+      },
+      "3": {
+        "body": "Business owners may rent the space they work in and own everything inside it. The page separates the building, individual rooms, utilities and equipment, with examples for each."
+      },
+      "4": {
+        "body": "IIC has insured people and businesses since 1998. Its track record sits beside the catalogue. The policy pages explain cover through everyday situations. A single leak can ruin a floor, damage a sofa and reach the flat below. The apartment page shows how the policy treats each one."
+      },
+      "5": {
+        "body": "A monthly price is easy to read but hard to compare with an annual payment. The calculator puts both options on the same twelve-month basis. The total updates as people switch, and the quote stays visible while they enter their details."
+      },
+      "7": {
+        "body": "Someone standing in a wet living room can go straight to “Report a claim” from the header or the policy page. The form starts with what they insured, then guides them through the incident, their contact details and the supporting documents."
+      }
+    }
+  },
+  "bryan-harwood": {
+    "headline": "A coaching website",
+    "discipline": "Web design",
+    "detail": "Two programs",
+    "summary": "I designed a site that helps visitors choose between leadership and communication coaching and book a first call.",
+    "deck": "Some visitors come to Bryan for help leading a team. Others want to change how they talk to a partner.",
+    "role": "I designed the site structure and responsive pages so people can choose a program and book a call, even if they skip the homepage.",
+    "chapters": {
+      "0": {
+        "body": "A founder struggling to delegate and a couple stuck in the same argument are looking for different kinds of help. The homepage starts with situations visitors recognize so they can choose between leadership and communication coaching before they know either program by name."
+      },
+      "1": {
+        "body": "The Executive Edge speaks to leaders who find that working harder has stopped helping. The UPLVL Communication page pairs familiar reactions with other ways to respond. On a phone, each example stays next to its alternative for comparison."
+      },
+      "2": {
+        "body": "Someone following a colleague’s link may never see the homepage. Each program page introduces Bryan’s approach and offers a direct way to book a free 30-minute conversation with him."
+      }
+    }
+  },
+  "bryan-harwood-branding": {
+    "headline": "Two chairs, one initial",
+    "discipline": "Brand identity",
+    "detail": "Print & digital",
+    "summary": "I worked on a monogram for Bryan Harwood that turns two chairs facing each other into the letter H.",
+    "deck": "Bryan’s two coaching programs have one thing in common: a conversation between two people.",
+    "role": "I worked on the monogram and wordmark. We applied the identity to stationery, coaching materials and online templates.",
+    "chapters": {
+      "0": {
+        "body": "A chief executive and a couple can come to Bryan for very different reasons. Both sit down with someone who listens. The team used that shared experience as the starting point for the mark."
+      },
+      "1": {
+        "body": "A notebook gives clients a place to record decisions between sessions. Cards carry questions they can put to use later. “What have I left unsaid?” works in a team meeting or at the kitchen table."
+      },
+      "2": {
+        "body": "A social post asks, “What makes you go quiet?” Someone considering coaching can try the exercise in private. The LinkedIn banner and video call background carry the same identity from the first introduction to an online session."
+      },
+      "3": {
+        "body": "The identity and Bryan’s coaching website were separate projects. These alternative layouts introduce the two programs with a question about a conversation the visitor has been putting off. Someone arriving from a social post would recognize that format."
+      },
+      "4": {
+        "body": "The monogram appears with Bryan’s name wherever someone might encounter his practice for the first time. On materials clients take home, the small H leaves room for their notes. Both programs can share the same stationery and templates."
+      }
+    }
+  }
+}

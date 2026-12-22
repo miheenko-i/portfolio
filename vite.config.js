@@ -1,7 +1,92 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
 
-export default defineConfig({
-  plugins: [react()],
-  base: '/portfolio/',
+// A case's strongest short clip is not always its opening frame.
+const reel = {
+  homesmile: 10,
+  'zyxel-keenetic': 1,
+  'online-banking': 1,
+  belka: 10,
+  intosquare: 2,
+  'di-group': 'divisions',
+  intana: 'slideTemplate',
+  'mighty-buildings': 'courtyardFilms',
+}
+
+export default defineConfig(({ mode, command }) => {
+  const drafts = mode === 'drafts'
+  const read = file => JSON.parse(readFileSync('src/work/' + file, 'utf8'))
+  const projects = read('projects.json')
+  const draft = drafts && existsSync('src/work/drafts/everworker.json') && read('drafts/everworker.json')
+  if (draft) projects.unshift(draft.project)
+  function narratives() {
+    const copy = read('narrative.json')
+    if (draft) copy[draft.project.slug] = draft.narrative
+    return copy
+  }
+  const portfolio = {
+    name: 'portfolio-pages',
+    // Vite rebuilds the module tag without the render blocker in production.
+    transformIndexHtml: {
+      order: 'post',
+      handler(html) {
+        return html.replace('<script type="module" crossorigin', '<script type="module" blocking="render" crossorigin')
+      },
+    },
+    resolveId(id) {
+      if (id === 'virtual:projects' || id === 'virtual:listing') return '\0' + id
+    },
+    load(id) {
+      if (id !== '\0virtual:listing' && id !== '\0virtual:projects') return
+      this.addWatchFile(join(process.cwd(), 'src/work/narrative.json'))
+      const copy = narratives()
+      if (id === '\0virtual:listing') {
+        const cards = projects.map(({ slug, listing, categories, companion, media, cover }) => {
+          const { headline, discipline, detail, summary } = copy[slug]
+          const frame = media[slug === 'bryan-harwood-branding' ? 11 : cover]
+          return {
+            slug, categories, companion, title: listing.title, image: listing.image,
+            headline, discipline, detail, summary,
+            preview: frame.still || { src: frame.video.poster },
+            reel: slug in reel ? {
+              ...media[reel[slug]].video,
+              order: Object.keys(reel).indexOf(slug),
+            } : undefined,
+          }
+        })
+        return 'export default ' + JSON.stringify(cards)
+      }
+      return 'export default ' + JSON.stringify(projects.map(project => {
+        const { chapters, media, ...intro } = copy[project.slug]
+        return {
+          ...project, ...intro,
+          chapters: project.chapters.map((c, i) => ({ ...c, ...chapters?.[i] })),
+          media: Object.fromEntries(Object.entries(project.media).map(([key, value]) =>
+            [key, { ...value, ...media?.[key] }])),
+        }
+      }))
+    },
+    writeBundle({ dir }) {
+      cpSync('public', dir, { recursive: true, filter: path => drafts || !/everworker/i.test(path) })
+      const html = readFileSync(join(dir, 'index.html'), 'utf8')
+      const copy = narratives()
+      for (const { slug, title } of [{ slug: '', title: 'All work' }, ...projects]) {
+        const folder = join(dir, 'work', slug)
+        mkdirSync(folder, { recursive: true })
+        const label = slug ? title + ': ' + copy[slug].headline : title
+        writeFileSync(join(folder, 'index.html'), html
+          .replace(/<title>.*?<\/title>/, '<title>' + label + ' | Ilia Mikheenko</title>')
+          .replace(/<meta name="description" content="[^"]*"\s*\/?>/,
+            '<meta name="description" content="' + (copy[slug]?.summary || 'Products, websites, identities and presentations by Ilia Mikheenko.') + '">'))
+      }
+    },
+  }
+  return {
+    plugins: [react(), portfolio],
+    base: '/portfolio/',
+    publicDir: command === 'build' ? false : 'public',
+    build: { outDir: drafts ? 'dist-drafts' : 'dist' },
+  }
 })

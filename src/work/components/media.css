@@ -1,0 +1,36 @@
+.project-row { display: flex; gap: var(--s-gap, 16px); align-items: center; margin-block: var(--s-gap, 16px); }
+.project-frame { position: relative; flex: 1; min-width: 0; margin: 0; }
+.project-frame img { display: block; width: 100%; height: auto; }
+.project-frame picture, .project-frame > a { display: block; }
+.project-frame > a { cursor: zoom-in; }
+.project-frame > a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 809px) {
+  .project-row { flex-direction: column; }
+  .project-frame { width: 100%; }
+}
+.project-frame .s-art-label, .project-frame .s-art-outline {
+  position: absolute;
+  pointer-events: none;
+}
+.project-frame .s-art-label {
+  inset-inline-start: min(var(--s-gutter, 16px), 3.5%);
+  inset-block-end: min(var(--s-gutter, 16px), 4%);
+  font: 500 .75rem/1.1 var(--font-body);
+  letter-spacing: 0;
+  text-transform: uppercase;
+  color: #000;
+}
+.project-frame .s-art-label[data-light="true"] { color: #fff; }
+.project-frame .s-art-label[data-tight="true"] { inset-block-end: min(var(--s-gutter, 16px), 2%); }
+.project-frame .s-art-outline {
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  color: #fff;
+  opacity: .6;
+  overflow: hidden;
+}
+.project-frame .s-art-outline :is(path, rect) {
+  vector-effect: non-scaling-stroke;
+  stroke-width: clamp(.8px, .075vw, 1.5px);
+}
