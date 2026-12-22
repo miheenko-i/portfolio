@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { BookOpen, LayoutGrid, FileClock, UserRound } from 'lucide-react'
 import listing from 'virtual:listing'
+import { productStories } from '../cases'
 import { resolveMedia } from './paths'
 import { base, Lettering, SectionTitle, useEntrance } from '../Interface'
 import Cover from './Cover'
@@ -81,7 +82,7 @@ export function Selection() {
     <section className="section workSection" id="work" data-section="work">
       <div className="sectionHead">
         <SectionTitle>Selected work</SectionTitle>
-        <a className="inlineLink" href={workUrl}>All projects ({cards.length}) <LayoutGrid /></a>
+        <a className="inlineLink" href={workUrl}>All projects ({cards.length + productStories.length}) <LayoutGrid /></a>
       </div>
       <div className="workList">
         {selected.map(slug => <WorkCard key={slug} card={getCard(slug)} origin="?from=home" />)}
@@ -141,6 +142,12 @@ export function Archive({ personal }) {
         {visible.map(card => <WorkCard key={card.slug} card={card}
           origin={category === 'all' ? '' : '?type=' + category} />)}
       </div>
+      {(category === 'all' || category === 'products') && <section className="otherWork">
+        <SectionTitle>Product stories</SectionTitle>
+        {productStories.map(item => <a key={item.id} id={'work-' + item.id} href={caseUrl(item.id, '')}>
+          <strong>{item.title}</strong><span>{item.company}</span><BookOpen />
+        </a>)}
+      </section>}
       {category === 'all' && <section className="otherWork">
         <SectionTitle>In-house work</SectionTitle>
         {personal.map(item => <a key={item.id} href={base + '#' + item.id}>

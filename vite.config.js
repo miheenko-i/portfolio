@@ -2,6 +2,7 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { productStories } from './src/cases.js'
 
 // A case's strongest short clip is not always its opening frame.
 const reel = {
@@ -72,7 +73,9 @@ export default defineConfig(({ mode, command }) => {
       cpSync('public', dir, { recursive: true, filter: path => drafts || !/everworker/i.test(path) })
       const html = readFileSync(join(dir, 'index.html'), 'utf8')
       const copy = narratives()
-      for (const { slug, title } of [{ slug: '', title: 'All work' }, ...projects]) {
+      const stories = productStories.map(item => ({ slug: item.id, title: item.company }))
+      for (const item of productStories) copy[item.id] = { headline: item.title, summary: item.summary }
+      for (const { slug, title } of [{ slug: '', title: 'All work' }, ...projects, ...stories]) {
         const folder = join(dir, 'work', slug)
         mkdirSync(folder, { recursive: true })
         const label = slug ? title + ': ' + copy[slug].headline : title

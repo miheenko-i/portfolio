@@ -6,10 +6,8 @@ import './transitions'
 import { base, Contact, Navigation, SectionTitle, jumpToFragment, useEntrance } from './Interface'
 import { Archive, Hero, Selection, workUrl } from './work/Archive'
 import Study from './work/Study'
-
-const route = location.pathname.slice(base.length).replace(/(index\.html)?\/?$/, '')
-const archive = route === 'work' || route.startsWith('work/')
-const slug = archive && route.split('/')[1]
+import { productStories } from './cases'
+import { CaseStudy } from './CaseStudy'
 
 const experience = [
   {
@@ -105,7 +103,7 @@ function Profile() {
   )
 }
 
-function Site() {
+function Site({ archive }) {
   useEffect(() => {
     if (archive) document.title = 'All work | Ilia Mikheenko'
     jumpToFragment()
@@ -124,5 +122,14 @@ function Home() {
 }
 
 export default function App() {
-  return <div id="top">{slug ? <Study slug={slug} /> : <Site />}</div>
+  const [section, slug] = location.pathname.slice(base.length).split('/')
+  const archive = section === 'work'
+  const story = archive && productStories.find(item => item.id === slug)
+  if (story) return <div id="top">
+    <Navigation archive />
+    <main data-section="work"><CaseStudy item={story} /></main>
+    <Contact />
+  </div>
+  return <div id="top">{archive && slug && slug !== 'index.html'
+    ? <Study slug={slug} /> : <Site archive={archive} />}</div>
 }
