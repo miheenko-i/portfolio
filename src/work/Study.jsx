@@ -7,6 +7,7 @@ import { ProjectMedia, ProjectRows } from './components/ProjectMedia'
 import './study.css'
 
 const demos = {
+  'kicks-catalog': lazy(() => import('./components/KicksCatalog')),
   hotkeys: lazy(() => import('./components/HotkeysDemo')),
   loan: lazy(() => import('./components/LoanDemo')),
 }
@@ -49,6 +50,7 @@ function Chapter({ project, chapter, index }) {
         <h2>{chapter.title}</h2>
         <div>
           <p>{chapter.body}</p>
+          {chapter.systemLink && <a className="workLink" href={chapter.systemLink}><Globe /> Design system</a>}
           {chapter.film && <a className="workLink" href={chapter.film}><CirclePlay /> Watch the film</a>}
         </div>
       </div>
@@ -100,7 +102,7 @@ export default function Study({ slug }) {
   return (
     <>
     <StudyBar project={project} back={back} path={path} />
-    <main className="portfolioWork study">
+    <main className="portfolioWork study" data-project={project.id}>
       <header>
         <div className="eyebrow">{project.discipline} / {project.detail}</div>
         <h1 aria-label={titleFor(project)}><Lettering text={titleFor(project)} /></h1>

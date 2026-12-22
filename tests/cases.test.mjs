@@ -110,15 +110,51 @@ test('hash parsing is bounded and unknown cases fail safely', () => {
 
 test('home links to the complete archive and keeps unpublished work out of the selection', async () => {
   await mount()
-  assert.equal(container.querySelectorAll('#work .caseCard').length, 6)
+  assert.equal(container.querySelectorAll('#work .caseCard').length, 7)
+  assert.equal(container.querySelectorAll('#work .stackCard video[loop][playsinline][data-poster]').length, 7)
+  assert.equal(container.querySelectorAll('.jobMark img').length, 7)
+  assert.ok(container.querySelector('#work-kicks-spy[href="/portfolio/work/kicks-spy/?from=home"]'))
   assert.ok(container.querySelector('#work a[href="/portfolio/work/"]'))
   assert.equal(container.querySelector('a[href*="everworker"]'), null)
   await mount('/portfolio/work/')
   const links = container.querySelectorAll('a[id^="work-"]')
-  assert.equal(links.length, 18)
-  assert.equal(new Set([...links].map(link => link.href)).size, 18)
+  assert.equal(links.length, 19)
+  assert.equal(new Set([...links].map(link => link.href)).size, 19)
   assert.equal(container.querySelector('a[href*="everworker"]'), null)
   for (const item of productCases) assert.ok(container.querySelector(`#work-${item.id}[href="/portfolio/work/${item.id}/"]`))
+})
+
+test('the two reel cuts share the same public case links and loop back to Kicks Spy', async () => {
+  const { duration, fps, timeline } = JSON.parse(await readFile(new URL('../src/work/reel.json', import.meta.url)))
+  assert.equal(timeline[0].frame, 0)
+  assert.equal(timeline[0].slug, timeline.at(-1).slug)
+  const projects = new Set()
+  for (const [i, item] of timeline.entries()) {
+    assert.ok(item.frame < duration && (!i || item.frame > timeline[i - 1].frame))
+    if (projects.has(item.slug)) continue
+    projects.add(item.slug)
+    await mount('/portfolio/?reel=' + item.slug)
+    assert.equal(container.querySelectorAll('.cover video').length, 1)
+    assert.equal(container.querySelector('.reelCase').getAttribute('href'), '/portfolio/work/' + item.slug + '/?from=reel')
+    assert.equal(Number(container.querySelector('.reelTransport input').value), item.frame / fps)
+  }
+  assert.equal(projects.size, 14)
+  assert.ok(!projects.has('everworker'))
+})
+
+test('Kicks Spy preserves paired scenes, the catalog and the return path', async () => {
+  await mount('/portfolio/work/kicks-spy/?from=home')
+  assert.equal(container.querySelector('.studyBar a').getAttribute('href'), '/portfolio/#work-kicks-spy')
+  assert.equal(container.querySelectorAll('.project-frame').length, 19)
+  assert.equal(container.querySelectorAll('.project-frame video').length, 14)
+  assert.equal(container.querySelectorAll('.project-row .project-frame + .project-frame').length, 2)
+  assert.ok(container.querySelector('a[href="https://kicksspy.com/design-system"]'))
+  const table = container.querySelector('.s-kicks-catalog')
+  assert.equal(table.querySelectorAll('tbody tr').length, 8)
+  assert.equal(table.querySelector('thead th:last-child').textContent, 'Offers')
+  await click(table.querySelector('button:last-child'))
+  assert.equal(table.querySelector('thead th:last-child').textContent, 'Share')
+  assert.match(table.querySelector('tbody tr').textContent, /41\.6%/)
 })
 
 test('product stories open with focus and return to the exact archive row', async () => {

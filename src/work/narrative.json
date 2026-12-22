@@ -1,4 +1,10 @@
 {
+  "kicks-spy": {
+    "headline": "Who has my size?",
+    "discipline": "Product design",
+    "detail": "Independent",
+    "summary": "I built Kicks Spy to find shoes in my size across US stores. It compares prices, suggests similar pairs and sends a Telegram alert when a size comes back."
+  },
   "belka": {
     "headline": "AI in a processing plant",
     "discipline": "Web design",

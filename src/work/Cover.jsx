@@ -1,138 +1,142 @@
 import React, { useEffect, useRef, useState } from 'react'
-import useEmblaCarousel from 'embla-carousel-react'
-import { BookOpen, LayoutGrid } from 'lucide-react'
+import { BookOpen, LayoutGrid, Maximize, Pause, Play } from 'lucide-react'
 import { base, Lettering } from '../Interface'
+import { duration, fps, timeline } from './reel.json'
 import './cover.css'
 
-const duration = 3000
+const length = duration / fps
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
-const tags = {
-  homesmile: 'Web & mobile',
-  'zyxel-keenetic': 'Product design',
-  'online-banking': 'Fintech UX',
-  belka: 'Web & motion',
-  intosquare: 'Design tool',
-  intana: 'Slide design',
+const portrait = matchMedia('(max-aspect-ratio: 4/5)')
+const formatTime = seconds => Math.floor(seconds / 60) + ':' + String(Math.floor(seconds % 60)).padStart(2, '0')
+
+// Extend only the outer pixels into any letterboxing. The film itself stays uncropped.
+function extendEdges(video, matte) {
+  let frame
+  const paint = () => {
+    const { videoWidth: w, videoHeight: h, clientWidth, clientHeight } = video
+    if (video.readyState < 2 || !w || !h || !clientHeight) return
+    const ctx = matte.getContext('2d')
+    if (!ctx) return
+    const { width, height } = matte
+    if (clientWidth / clientHeight > w / h) {
+      ctx.drawImage(video, 0, 0, 2, h, 0, 0, width / 2, height)
+      ctx.drawImage(video, w - 2, 0, 2, h, width / 2, 0, width / 2, height)
+    } else {
+      ctx.drawImage(video, 0, 0, w, 2, 0, 0, width, height / 2)
+      ctx.drawImage(video, 0, h - 2, w, 2, 0, height / 2, width, height / 2)
+    }
+  }
+  const update = () => {
+    paint()
+    frame = video.requestVideoFrameCallback(update)
+  }
+  const resize = new ResizeObserver(paint)
+  resize.observe(video)
+  video.addEventListener('seeked', paint)
+  if (video.requestVideoFrameCallback) frame = video.requestVideoFrameCallback(update)
+  else video.addEventListener('timeupdate', paint)
+  return () => {
+    resize.disconnect()
+    video.removeEventListener('seeked', paint)
+    if (frame != null) video.cancelVideoFrameCallback(frame)
+    video.removeEventListener('timeupdate', paint)
+  }
 }
 
-function Background({ card, active, playing }) {
+export default function Cover({ getCard, workUrl }) {
+  const root = useRef(null)
   const player = useRef(null)
-  const { desktop, mobile, poster } = card.reel
-  useEffect(() => {
-    const el = player.current
-    if (active && playing) el.play().catch(() => {}) // The poster stays visible if autoplay is blocked.
-    else el.pause()
-    return () => el.pause()
-  }, [active, playing])
-  return <video ref={player} muted loop playsInline preload="none" poster={poster}
-    className={card.slug} data-current={active}>
-    <source media="(max-width: 1024px)" src={mobile} type="video/mp4" />
-    <source src={desktop} type="video/mp4" />
-  </video>
-}
-
-function useReel(api, root, initial) {
-  const [current, setCurrent] = useState(Math.max(0, initial))
-  const [pinned, pin] = useState(initial >= 0)
+  const matte = useRef(null)
+  const [vertical, setVertical] = useState(portrait.matches)
   const [visible, setVisible] = useState(false)
-  const [paused, pause] = useState(() => reduced.matches || !!navigator.connection?.saveData)
-  const [dragging, setDragging] = useState(false)
-  const playing = visible && !paused
+  const [paused, setPaused] = useState(() => reduced.matches || !!navigator.connection?.saveData)
+  const [reading, setReading] = useState(false)
+  const [time, setTime] = useState(() => {
+    const slug = new URLSearchParams(location.search).get('reel')
+    return (timeline.find(item => item.slug === slug)?.frame || 0) / fps
+  })
+  const position = useRef(time)
+  const current = timeline.findLast(item => item.frame <= Math.round(time * fps))
+  const card = getCard(current.slug)
+  const file = base + 'reel/' + (vertical ? 'portrait' : 'wide')
+
+  useEffect(() => extendEdges(player.current, matte.current), [vertical])
 
   useEffect(() => {
     let onScreen = false
     const menu = document.querySelector('.mobileMenu')
-    const update = () => setVisible(onScreen && !document.hidden && !menu.open)
+    const sync = () => setVisible(onScreen && !document.hidden && !menu.open)
     const observer = new IntersectionObserver(([entry]) => {
       onScreen = entry.intersectionRatio >= .15
-      update()
+      sync()
     }, { threshold: .15 })
-    const changed = () => pause(reduced.matches)
+    const rotate = () => setVertical(portrait.matches)
+    const motion = () => setPaused(reduced.matches)
     observer.observe(root.current)
-    document.addEventListener('visibilitychange', update)
-    menu.addEventListener('toggle', update)
-    reduced.addEventListener('change', changed)
+    document.addEventListener('visibilitychange', sync)
+    menu.addEventListener('toggle', sync)
+    portrait.addEventListener('change', rotate)
+    reduced.addEventListener('change', motion)
     return () => {
       observer.disconnect()
-      document.removeEventListener('visibilitychange', update)
-      menu.removeEventListener('toggle', update)
-      reduced.removeEventListener('change', changed)
+      document.removeEventListener('visibilitychange', sync)
+      menu.removeEventListener('toggle', sync)
+      portrait.removeEventListener('change', rotate)
+      reduced.removeEventListener('change', motion)
     }
-  }, [root])
+  }, [])
 
   useEffect(() => {
-    if (!api) return
-    const grab = () => setDragging(true)
-    const update = () => {
-      setDragging(false)
-      if (!pinned && !api.slidesInView().includes(current)) setCurrent(api.selectedScrollSnap())
-    }
-    api.on('pointerDown', grab).on('pointerUp', update).on('settle', update).on('reInit', update)
-    return () => {
-      api.off('pointerDown', grab).off('pointerUp', update).off('settle', update).off('reInit', update)
-    }
-  }, [api, current, pinned])
+    const el = player.current
+    if (visible && !paused && !reading) {
+      el.play().catch(error => {
+        if (error.name !== 'AbortError') setPaused(true)
+      })
+    } else el.pause()
+    return () => el.pause()
+  }, [visible, paused, reading, vertical])
 
-  // Only the visible cards rotate. The strip itself never moves without input.
-  useEffect(() => {
-    if (!api || !playing || pinned || dragging) return
-    const line = api.slideNodes()[current].querySelector('.timeLine')
-    const clock = line.animate({ transform: ['scaleX(0)', 'scaleX(1)'] }, { duration, fill: 'forwards' })
-    clock.onfinish = () => {
-      const visible = api.slidesInView().sort((a, b) =>
-        api.slideNodes()[a].getBoundingClientRect().left - api.slideNodes()[b].getBoundingClientRect().left)
-      setCurrent(visible[(visible.indexOf(current) + 1) % visible.length] ?? api.selectedScrollSnap())
-    }
-    return () => {
-      clock.onfinish = null
-      clock.cancel()
-    }
-  }, [api, playing, current, pinned, dragging])
+  function track(value) {
+    position.current = value
+    setTime(value)
+  }
 
-  function choose(index) {
-    pause(pinned && current === index && !paused)
-    pin(true)
-    setCurrent(index)
-  }
-  return { current, choose, playing, pinned, paused }
-}
-
-export default function Cover({ projects, workUrl }) {
-  const root = useRef(null)
-  const [initial] = useState(() => {
-    const requested = new URLSearchParams(location.search).get('reel')
-    return projects.findIndex(card => card.slug === requested)
-  })
-  const [viewport, api] = useEmblaCarousel({
-    align: 'start', loop: true, duration: 28, inViewThreshold: .6, startIndex: Math.max(0, initial),
-    breakpoints: { '(prefers-reduced-motion: reduce)': { duration: 0 } },
-  })
-  const { current, choose, playing, pinned, paused } = useReel(api, root, initial)
-  const previous = useRef(current)
-  useEffect(() => { previous.current = current }, [current])
-  const wheelUntil = useRef(0)
-  const wheel = e => {
-    const x = e.shiftKey ? e.deltaY : e.deltaX
-    if (e.ctrlKey || !x || (!e.shiftKey && Math.abs(e.deltaY) >= Math.abs(x))) return
-    if (e.timeStamp > wheelUntil.current && Math.abs(x) > 2) {
-      if (x > 0) api?.scrollNext()
-      else api?.scrollPrev()
+  async function expand() {
+    const el = player.current
+    const top = window.scrollY
+    el.controls = true
+    function reset() {
+      el.controls = false
+      setPaused(el.paused)
+      el.removeEventListener('fullscreenchange', exit)
+      el.removeEventListener('webkitendfullscreen', reset)
+      window.scrollTo({ top, behavior: 'instant' })
     }
-    wheelUntil.current = e.timeStamp + 180
+    function exit() {
+      if (!document.fullscreenElement) reset()
+    }
+    try {
+      if (el.requestFullscreen) {
+        el.addEventListener('fullscreenchange', exit)
+        await el.requestFullscreen()
+      } else {
+        el.addEventListener('webkitendfullscreen', reset)
+        el.webkitEnterFullscreen()
+      }
+    } catch {
+      reset()
+      window.open(el.currentSrc || el.src, '_blank', 'noopener')
+    }
   }
-  const keyboard = e => {
-    if (!api || (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft')) return
-    e.preventDefault()
-    const slides = api.slideNodes()
-    const next = slides.indexOf(e.target) + (e.key === 'ArrowRight' ? 1 : -1)
-    slides[(next + slides.length) % slides.length].focus({ preventScroll: true })
-  }
-  const activeCard = projects[current]
+
   return (
-    <header ref={root} className="cover" data-section="intro" data-pinned={pinned}>
-      <div className="coverArt" data-art={activeCard.slug} aria-hidden="true">
-        {[...new Set([previous.current, current])].map(i =>
-          <Background key={projects[i].slug} card={projects[i]} active={i === current} playing={playing} />)}
+    <header ref={root} className="cover" data-section="intro">
+      <div className="coverArt" data-art={card.slug}>
+        <canvas ref={matte} width="160" height="160" aria-hidden="true" />
+        <video key={file} ref={player} src={file + '.mp4'} poster={file + '.webp'}
+          muted loop playsInline preload="none" aria-label="Ilia Mikheenko design reel"
+          onLoadedMetadata={e => { if (position.current) e.currentTarget.currentTime = position.current }}
+          onTimeUpdate={e => { if (e.currentTarget.readyState) track(e.currentTarget.currentTime) }} />
       </div>
       <div className="coverStage">
         <h1 aria-label="Ilia Mikheenko">
@@ -145,28 +149,33 @@ export default function Cover({ projects, workUrl }) {
       </div>
       <div className="coverIndex">
         <div className="signature">
-          <p>I design products, websites, brands and presentations. I also build my own software.</p>
-          {pinned
-            ? <a className="inlineLink reelCase" href={workUrl + activeCard.slug + '/?from=reel'}>
-              <BookOpen /> View {activeCard.slug === 'zyxel-keenetic' ? 'Keenetic' : activeCard.title}
-            </a>
-            : <a className="inlineLink" href="#work"><LayoutGrid /> Selected work</a>}
+          <p>I build my own products, too. As your design partner, I’ll ask why, speak up and stay involved after launch to learn what works.</p>
+          <a className="inlineLink" href="#work"><LayoutGrid /> Selected work</a>
         </div>
-        <nav aria-label="Featured projects" className="coverProjects" ref={viewport} onWheel={wheel}>
-          <div className="reelTrack" onKeyDown={keyboard}>
-            {projects.map((card, i) => (
-              <button type="button" key={card.slug} className="coverChoice" id={'reel-' + card.slug}
-                data-current={i === current} aria-pressed={pinned && current === i}
-                title={pinned && current === i && !paused ? 'Pause preview' : 'Play preview'}
-                onClick={() => choose(i)}>
-                <img {...card.image} alt="" sizes="160px" draggable="false" />
-                <span className="timeTrack"><span className="timeLine" /></span>
-                <span className="choiceTitle">{card.slug === 'zyxel-keenetic' ? 'Keenetic' : card.title}</span>
-                <span className="choiceTag">{tags[card.slug] || card.discipline}</span>
-              </button>
-            ))}
+        <div className="reelPlayer">
+          <div className="reelCaption">
+            <a className="inlineLink reelCase" href={workUrl + card.slug + '/?from=reel'}
+              onPointerEnter={e => { if (e.pointerType === 'mouse') setReading(true) }}
+              onPointerLeave={() => setReading(false)}
+              onFocus={() => setReading(true)} onBlur={() => setReading(false)}>
+              <BookOpen /> <span key={card.slug}>{card.title}</span>
+            </a>
+            <span>{formatTime(time)} / {formatTime(length)}</span>
           </div>
-        </nav>
+          <div className="reelTransport">
+            <button type="button" aria-label={paused ? 'Play reel' : 'Pause reel'} title={paused ? 'Play reel' : 'Pause reel'}
+              onClick={() => setPaused(!paused)}>{paused ? <Play /> : <Pause />}</button>
+            <input type="range" min="0" max={length} step="0.1" aria-label="Reel position"
+              aria-valuetext={formatTime(time)} value={time} style={{ '--played': time / length * 100 + '%' }}
+              onChange={e => {
+                const value = e.currentTarget.valueAsNumber
+                if (!player.current.readyState) player.current.preload = 'auto'
+                player.current.currentTime = value
+                track(value)
+              }} />
+            <button type="button" aria-label="Full screen" title="Full screen" onClick={expand}><Maximize /></button>
+          </div>
+        </div>
       </div>
     </header>
   )

@@ -16,8 +16,28 @@ export function masthead(bar, request) {
   let ready = false, hover = false, focused = false, wasDocked = false
   let settle
 
+  // Fit the two words using TikTok Sans' width axis. Keep the portrait and both gaps fixed.
+  function fitName(width) {
+    if (innerWidth <= 640) {
+      title.style.removeProperty('--width-axis')
+      return
+    }
+    const gap = parseFloat(getComputedStyle(title).columnGap)
+    const available = width - portrait.offsetWidth - 2 * gap
+    const measureAt = axis => {
+      title.style.setProperty('--width-axis', axis)
+      return words[0].offsetWidth + words[1].offsetWidth
+    }
+    const normal = measureAt(100)
+    const other = available < normal ? 90 : 125
+    const difference = measureAt(other) - normal
+    const axis = difference ? 100 + (available - normal) * (other - 100) / difference : 94
+    title.style.setProperty('--width-axis', Math.max(88, Math.min(127, axis)))
+  }
+
   function measure() {
     const rect = stage.getBoundingClientRect()
+    fitName(rect.width)
     origin = rect.top + scrollY
     distance = Math.max(160, Math.min(360, innerHeight * .36))
     const gap = parseFloat(getComputedStyle(bar).columnGap)
@@ -74,6 +94,7 @@ export function masthead(bar, request) {
   resize.observe(stage)
   resize.observe(logo)
   resize.observe(title)
+  document.fonts?.addEventListener('loadingdone', measure)
   const update = () => {
     clearTimeout(settle)
     if (focused || hover || reduce.matches) rest.set(0)
@@ -101,6 +122,7 @@ export function masthead(bar, request) {
       clearTimeout(settle)
       rest.destroy()
       resize.disconnect()
+      document.fonts?.removeEventListener('loadingdone', measure)
       reduce.removeEventListener('change', measure)
       title.removeEventListener('pointerenter', enter)
       title.removeEventListener('pointerleave', leave)

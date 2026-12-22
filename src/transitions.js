@@ -8,6 +8,8 @@ function caseSlug(url) {
 
 function pair(transition, oldUrl, newUrl) {
   if (!transition) return
+  // A skipped transition (e.g. a rotation during navigation) rejects ready, not the navigation.
+  transition.ready.catch(() => {})
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
     transition.skipTransition()
     return

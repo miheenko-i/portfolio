@@ -34,3 +34,6 @@
   vector-effect: non-scaling-stroke;
   stroke-width: clamp(.8px, .075vw, 1.5px);
 }
+@media (max-width: 600px) {
+  [data-project="case-kicks-spy"] .s-art-label { inset-block-end: 2%; font-size: .58rem; }
+}

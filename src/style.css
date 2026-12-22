@@ -31,9 +31,10 @@
 * { box-sizing: border-box; }
 body, h1, h2, h3, p, figure { margin: 0; }
 h1, h2, h3 { font-weight: 490; line-height: 1.03; text-wrap: balance; }
-h1, h2:not(.eyebrow) { font-variation-settings: 'opsz' 36, 'wdth' 94; font-kerning: normal; }
-h1 { font-size: var(--display); line-height: .96; }
-h3 { font-size: var(--medium); }
+h1, h2:not(.eyebrow), h3 { font-kerning: normal; font-variation-settings: 'opsz' 36, 'wdth' var(--width-axis); }
+h1 { --width-axis: 94; font-size: var(--display); line-height: .96; }
+h2 { --width-axis: 91; }
+h3 { --width-axis: 93; font-size: var(--medium); }
 p { text-wrap: pretty; }
 ::selection { color: var(--paper); background: #242422; }
 a, button { -webkit-tap-highlight-color: transparent; }
@@ -179,7 +180,11 @@ html:has(.mobileMenu[open]) { overflow: hidden; }
   padding-block: 2rem;
 }
 .job:first-of-type, .skill:first-of-type { border-top: 1px solid var(--text); }
-.jobMark { display: grid; place-items: center; border-radius: 50%; width: min(100%, 3.5rem); aspect-ratio: 1; background: #eaeae6; font-weight: 620; }
+.jobMark { display: grid; place-items: center; border-radius: 50%; width: min(100%, 3.5rem); aspect-ratio: 1; background: #eeefec; }
+.jobMark img { display: block; width: 65%; height: 65%; object-fit: contain; mix-blend-mode: multiply; }
+#studio .jobMark img, #print .jobMark img { width: 84%; }
+#print .jobMark img { filter: brightness(.4); }
+#app-fields .jobMark img { width: 57%; height: 57%; }
 .jobCompany { grid-column: 2 / 4; }
 .jobRole { grid-column: 4 / 7; }
 .jobStory { grid-column: 7 / -1; }
@@ -194,7 +199,7 @@ html:has(.mobileMenu[open]) { overflow: hidden; }
 .skill .inlineLink { grid-column: span 3; }
 .skill .inlineLink { justify-self: start; }
 .skill h3, .workInfo h3 { transition: transform .5s var(--ease); }
-.skill:is(:hover,:focus-visible) h3, .caseCard:is(:hover,:focus-visible) h3 { transform: translateX(.15em); }
+.skill:is(:hover,:focus-visible) h3, .caseCard:is(:hover,:focus-visible) .workInfo h3 { transform: translateX(.15em); }
 
 .contact {
   background: var(--text);

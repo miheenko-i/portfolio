@@ -5,13 +5,15 @@ import { productStories } from '../cases'
 import { resolveMedia } from './paths'
 import { base, Lettering, SectionTitle, useEntrance } from '../Interface'
 import Cover from './Cover'
+import WorkStack from './WorkStack'
+import { timeline } from './reel.json'
 import './work.css'
 
 export const workUrl = base + 'work/'
 const cards = resolveMedia(listing)
 const categories = ['all', 'products', 'websites', 'branding']
-const reel = cards.filter(card => card.reel).sort((a, b) => a.reel.order - b.reel.order)
-const selected = ['homesmile', 'belka', 'intana', 'intosquare', 'zyxel-keenetic', 'online-banking']
+const reel = [...new Set(timeline.map(entry => entry.slug))]
+const selected = ['homesmile', 'belka', 'intana', 'intosquare', 'zyxel-keenetic', 'online-banking', 'kicks-spy']
 if (import.meta.env.MODE === 'drafts' && cards.some(c => c.slug === 'everworker')) selected.unshift('everworker')
 const getCard = slug => cards.find(card => card.slug === slug)
 const caseUrl = (slug, origin) => workUrl + slug + '/' + origin
@@ -25,7 +27,7 @@ export function readingPath(slug) {
   const query = new URLSearchParams(location.search)
   const from = query.get('from')
   const category = currentFilter()
-  const group = from === 'reel' ? reel.map(card => card.slug) : selected
+  const group = from === 'reel' ? reel : selected
   let sequence = cards.map(card => card.slug)
   let origin = ''
   let label = 'All work'
@@ -49,7 +51,7 @@ export function readingPath(slug) {
 }
 
 export function Hero() {
-  return <Cover projects={reel} workUrl={workUrl} />
+  return <Cover getCard={getCard} workUrl={workUrl} />
 }
 
 export function WorkCard({ card, origin = '' }) {
@@ -85,18 +87,17 @@ export function Selection() {
         <a className="inlineLink" href={workUrl}>All projects ({cards.length + productStories.length}) <LayoutGrid /></a>
       </div>
       <div className="workList">
-        {selected.map(slug => <WorkCard key={slug} card={getCard(slug)} origin="?from=home" />)}
+        <WorkStack projects={selected.map(getCard)} workUrl={workUrl} />
         <article className="mediaWork" id="presentations" data-enter="">
           <span className="eyebrow">McKinsey &amp; Company</span>
           <span className="eyebrow">Media design / 2019–2022</span>
           <h3>Executive presentations</h3>
           <p>I worked with consultants on strategy decks and workshops. My part was often to find the one comparison that mattered, turn it into a chart and build the story around it.</p>
         </article>
-        {['Kicks Spy', 'Slide decks'].map(title =>
-          <div className="upcoming" key={title}>
-            <h3>{title}</h3>
-            <span className="eyebrow"><FileClock /> Coming soon</span>
-          </div>)}
+        <div className="upcoming">
+          <h3>Slide decks</h3>
+          <span className="eyebrow"><FileClock /> Coming soon</span>
+        </div>
       </div>
       <a className="allWorkLink" href={workUrl}>View all projects <LayoutGrid /></a>
     </section>

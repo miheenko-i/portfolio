@@ -1,6 +1,6 @@
 .workSection { margin-top: clamp(3.5rem, 6%, 7rem); }
-.workList { border-top: 1px solid var(--text); }
-.caseCard {
+.archive .workList { border-top: 1px solid var(--text); }
+.caseCard:not(.stackCard) {
   display: grid;
   grid-template-columns: var(--columns);
   align-items: center;
@@ -30,7 +30,7 @@
 .workInfo p { color: var(--muted); max-width: 44ch; font-size: var(--body); line-height: 1.5; }
 .workMeta { display: grid; gap: .35em; }
 @media (min-width: 961px) {
-  .caseCard { grid-template-rows: 1fr auto auto 1fr; }
+  .caseCard:not(.stackCard) { grid-template-rows: 1fr auto auto 1fr; }
   .workInfo { display: contents; }
   .workInfo .eyebrow { grid-area: 1 / 1 / 2 / 4; align-self: end; }
   .workMeta { grid-row: 1; align-self: end; display: flex; flex-wrap: wrap; }
@@ -117,7 +117,7 @@
   .workInfo, .workMeta { grid-column: 1 / 7; }
   .upcoming { grid-template-columns: 1fr auto; padding-block: 1.5rem; }
   .upcoming h3, .upcoming span { grid-column: auto; }
-  .caseCard { gap: var(--gutter); }
+  .caseCard:not(.stackCard) { gap: var(--gutter); }
   .workMeta { display: flex; flex-wrap: wrap; gap: .5rem; align-self: start; }
   .workMeta span + span::before { content: '/'; margin-right: .5rem; }
   .workPreview { grid-area: 1 / 7 / 3 / -1; }
@@ -129,7 +129,7 @@
   .mediaWork h3, .mediaWork p { grid-column: 1 / -1; }
   .mediaWork p { font-size: var(--body); }
   .workSection { margin-top: 2.5rem; }
-  .caseCard { grid-template-columns: 1fr; gap: .85rem; padding-block: 1.5rem; }
+  .caseCard:not(.stackCard) { grid-template-columns: 1fr; gap: .85rem; padding-block: 1.5rem; }
   .workInfo, .workMeta, .otherWork strong { grid-column: 1; }
   .workPreview { grid-area: 1 / 1; }
   .previewIcon { transform: none; width: 2.4rem; height: 2.4rem; bottom: .7rem; right: .7rem; }

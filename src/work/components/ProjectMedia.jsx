@@ -1,10 +1,19 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useSyncExternalStore } from 'react';
 import { CaseArtwork, caseArtwork } from './CaseArtwork';
 import { mountCasePlayer } from './case-player';
 import './case-player.css';
 import './media.css';
 
-function Film({ video }) {
+const compact = window.matchMedia('(max-width: 809px)');
+const isCompact = () => compact.matches;
+function onWidthChange(update) {
+  compact.addEventListener('change', update);
+  return () => compact.removeEventListener('change', update);
+}
+
+function Film({ video: source }) {
+  const small = useSyncExternalStore(onWidthChange, isCompact);
+  const video = small && source.portrait ? source.portrait : source;
   const root = useRef(null);
   const { width = 1920, height = 1080 } = video;
   useEffect(() => mountCasePlayer(root.current), [video.desktop]);

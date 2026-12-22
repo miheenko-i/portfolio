@@ -5,15 +5,14 @@ import { join } from 'node:path'
 import { productStories } from './src/cases.js'
 
 // A case's strongest short clip is not always its opening frame.
-const reel = {
-  homesmile: 10,
+const previews = {
+  'kicks-spy': 1,
+  homesmile: 1,
   'zyxel-keenetic': 1,
   'online-banking': 1,
   belka: 10,
   intosquare: 2,
-  'di-group': 'divisions',
   intana: 'slideTemplate',
-  'mighty-buildings': 'courtyardFilms',
 }
 
 export default defineConfig(({ mode, command }) => {
@@ -51,10 +50,7 @@ export default defineConfig(({ mode, command }) => {
             slug, categories, companion, title: listing.title, image: listing.image,
             headline, discipline, detail, summary,
             preview: frame.still || { src: frame.video.poster },
-            reel: slug in reel ? {
-              ...media[reel[slug]].video,
-              order: Object.keys(reel).indexOf(slug),
-            } : undefined,
+            film: media[previews[slug] ?? cover]?.video,
           }
         })
         return 'export default ' + JSON.stringify(cards)
@@ -75,11 +71,12 @@ export default defineConfig(({ mode, command }) => {
       const copy = narratives()
       const stories = productStories.map(item => ({ slug: item.id, title: item.company }))
       for (const item of productStories) copy[item.id] = { headline: item.title, summary: item.summary }
-      for (const { slug, title } of [{ slug: '', title: 'All work' }, ...projects, ...stories]) {
+      for (const { slug, title, openGraph } of [{ slug: '', title: 'All work' }, ...projects, ...stories]) {
         const folder = join(dir, 'work', slug)
         mkdirSync(folder, { recursive: true })
         const label = slug ? title + ': ' + copy[slug].headline : title
-        writeFileSync(join(folder, 'index.html'), html
+        const meta = openGraph ? '<meta property="og:image" content="https://miheenko-i.github.io/portfolio/omburo' + openGraph + '">' : ''
+        writeFileSync(join(folder, 'index.html'), html.replace('</head>', meta + '</head>')
           .replace(/<title>.*?<\/title>/, '<title>' + label + ' | Ilia Mikheenko</title>')
           .replace(/<meta name="description" content="[^"]*"\s*\/?>/,
             '<meta name="description" content="' + (copy[slug]?.summary || 'Products, websites, identities and presentations by Ilia Mikheenko.') + '">'))

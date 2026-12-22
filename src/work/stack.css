@@ -1,0 +1,105 @@
+.workSection {
+  padding-inline: 0;
+}
+.workSection :is(.sectionHead, .mediaWork, .upcoming, .allWorkLink) {
+  margin-inline: var(--page);
+}
+.workStack {
+  display: grid;
+  gap: clamp(1.5rem, 4svh, 4rem);
+  margin-bottom: var(--section);
+  isolation: isolate;
+}
+.stackCard {
+  --edge: calc(var(--bar) + 1rem + var(--level) * .55rem);
+  position: sticky;
+  top: min(var(--edge), calc(100svh - var(--card-height, 0px) - 1.5rem));
+  scroll-margin-top: calc(var(--level) * .55rem);
+  outline-offset: -3px;
+}
+/* Tab back to the card's original position, not its covered sticky edge. */
+.stackCard:focus-visible { position: relative; top: auto; }
+.stackFace {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: var(--page) minmax(0, 5fr) minmax(0, 7fr) var(--page);
+  background: #fff;
+}
+.stackFace::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #10100f;
+  opacity: calc(var(--depth, 0) * .18);
+  pointer-events: none;
+}
+.stackCopy {
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  min-width: 0;
+  padding-block: clamp(1.65rem, 6.5%, 5rem);
+  padding-right: clamp(1.65rem, 6.5%, 5rem);
+}
+.stackTop, .stackFoot { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .35rem .65rem; }
+.stackTop strong { font-size: var(--body); font-weight: 570; }
+.stackStory h3 { max-width: 15ch; font-size: 3.65rem; line-height: .98; text-wrap: balance; }
+.stackStory p { max-width: 39ch; color: #555652; font-size: var(--body); line-height: 1.4; margin-top: 1.1em; }
+.stackTop .eyebrow, .stackFoot > :last-child { color: #757573; font-weight: 450; }
+.stackFoot { align-items: center; font-size: var(--small); margin-bottom: -.65rem; }
+.stackFoot .inlineLink { color: var(--text); gap: .55rem; }
+.stackCard:is(:hover, :focus-visible) .inlineLink svg { color: var(--accent); transform: translateY(-2px); }
+.stackCard:is(:hover, :focus-visible) .inlineLink { text-decoration: underline; text-underline-offset: .23em; text-decoration-thickness: 1px; }
+.stackFilm {
+  grid-column: 3 / -1;
+  position: relative;
+  pointer-events: none;
+  min-width: 0;
+  background: #eeefec;
+  overflow: hidden;
+}
+.stackFilm::before { content: ""; display: block; aspect-ratio: 16/9; }
+.stackFilm :is(video,img) { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+@media (min-width: 1680px) {
+  .stackStory h3 { font-size: 4.5rem; }
+  .stackStory p { font-size: 1.24rem; }
+}
+@media (min-width: 2200px) {
+  .stackStory h3 { font-size: 5.75rem; }
+  .stackStory p { font-size: 1.45rem; }
+  .stackTop strong, .stackFoot, .stackFoot .inlineLink { font-size: 1.25rem; }
+}
+@media (min-width: 3100px) {
+  .stackStory h3 { font-size: 7.75rem; }
+  .stackStory p { font-size: 1.8rem; }
+}
+@media (max-width: 1320px) {
+  .stackStory h3 { font-size: 3rem; }
+  .stackCopy { gap: 1.4rem; padding: 1.75rem 1.75rem 1.75rem 0; }
+  .stackStory p { font-size: 1rem; margin-top: .9em; }
+}
+@media (max-width: 1080px) {
+  .stackFace { grid-template-columns: var(--page) minmax(0, 44fr) minmax(0, 56fr) var(--page); }
+  .stackCopy { padding: 1.25rem 1.25rem 1.25rem 0; gap: 1.1rem; }
+  .stackStory h3 { font-size: 2.45rem; }
+}
+@media (max-width: 840px) {
+  .stackFace { grid-template-columns: var(--page) minmax(0, 1fr) var(--page); }
+  .stackFilm { grid-area: 1 / 1 / 2 / -1; }
+  .stackCard { --edge: calc(var(--bar) + .75rem + var(--level) * .3rem); scroll-margin-top: calc(var(--level) * .3rem); }
+  .stackTop strong { font-size: 1rem; }
+  .stackStory h3 { max-width: none; font-size: 2.25rem; }
+  .stackStory p { max-width: 52ch; margin-top: .7em; }
+  .stackCopy { gap: 1.25rem; padding-inline: 0; }
+}
+@media (max-width: 370px) {
+  .stackCopy { padding-block: 1rem; gap: .9rem; }
+  .stackStory h3 { font-size: 1.95rem; }
+  .stackStory p { font-size: .95rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stackCard { position: relative; top: auto; }
+}

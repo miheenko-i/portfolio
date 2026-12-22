@@ -1,0 +1,21 @@
+{
+  "fps": 30,
+  "duration": 1800,
+  "timeline": [
+    {"slug": "kicks-spy", "frame": 0},
+    {"slug": "online-banking", "frame": 131},
+    {"slug": "zyxel-keenetic", "frame": 254},
+    {"slug": "homesmile", "frame": 395},
+    {"slug": "mighty-buildings", "frame": 573},
+    {"slug": "mcg", "frame": 725},
+    {"slug": "bryan-harwood", "frame": 833},
+    {"slug": "di-group", "frame": 926},
+    {"slug": "belka", "frame": 1058},
+    {"slug": "intana", "frame": 1175},
+    {"slug": "hotkeys", "frame": 1281},
+    {"slug": "intosquare", "frame": 1378},
+    {"slug": "verger", "frame": 1543},
+    {"slug": "iic", "frame": 1656},
+    {"slug": "kicks-spy", "frame": 1775}
+  ]
+}

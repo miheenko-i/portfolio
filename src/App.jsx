@@ -11,32 +11,32 @@ import { CaseStudy } from './CaseStudy'
 
 const experience = [
   {
-    id: 'mobile', company: 'Simplenight', logo: 'SN', role: 'Design Team Lead',
+    id: 'mobile', company: 'Simplenight', logo: 'simplenight.svg', role: 'Design Team Lead',
     period: '2025 – 2026', project: 'Travel technology systems',
     text: 'I led design for a white-label booking platform and worked with engineers on voice and chat booking. I rebuilt the CEO’s demo so preparing for a client meeting took about five minutes instead of an hour.',
   },
   {
-    id: 'ai', company: 'EverWorker', logo: 'EW', role: 'Product & UI/UX Designer',
+    id: 'ai', company: 'EverWorker', logo: 'ew.svg', role: 'Product & UI/UX Designer',
     period: '2024 – 2026',
     text: 'I designed the canvas and onboarding for the first version of the AI agent builder. I used language models to automate parts of a 25-page website redesign, cutting the work from a month to three days.',
   },
   {
-    id: 'web', company: 'ISDK', logo: 'IS', role: 'Media Design Lead',
+    id: 'web', company: 'ISDK', logo: 'isdk.svg', role: 'Media Design Lead',
     period: '2022 – 2026', project: 'Digital products and dashboards',
     text: 'I led the media design team, introduced shorter review cycles and designed dashboards. For sales meetings, I built interactive demos and turned product prototypes into pitch decks.',
   },
   {
-    id: 'print', company: 'McKinsey & Company', logo: 'M', role: 'Senior Graphic Designer',
+    id: 'print', company: 'McKinsey & Company', logo: 'mckinsey.svg', role: 'Senior Graphic Designer',
     period: '2019 – 2022', office: true, project: 'Executive communication',
     text: 'I ran daily design reviews and training. I worked on site with client teams, turning early product ideas into flows, wireframes and prototypes.',
   },
   {
-    id: 'golbex', company: 'Golbex', logo: 'G', role: 'Senior Lead Designer',
+    id: 'golbex', company: 'Golbex', logo: 'gx.svg', role: 'Senior Lead Designer',
     period: '2017 – 2018',
     text: 'I designed brand identities, websites and trading interfaces for crypto exchanges on the web, iOS and Android.',
   },
   {
-    id: 'app-fields', company: 'App.fields', logo: 'AF', role: 'Senior Designer',
+    id: 'app-fields', company: 'App.fields', logo: 'app.png', role: 'Senior Designer',
     period: '2011 – 2013',
     text: 'I designed mobile apps, games and websites, then made the visuals for their launches.',
   },
@@ -51,6 +51,12 @@ const skills = [
   ['Design leadership', 'Team planning, design reviews, training and collaboration with engineers', 'Experience', '#experience'],
 ]
 
+function CompanyMark({ file }) {
+  return <span className="jobMark" aria-hidden="true">
+    <img src={base + 'companies/' + file} alt="" loading="lazy" />
+  </span>
+}
+
 function Profile() {
   return (
     <>
@@ -60,7 +66,7 @@ function Profile() {
           <p>I started with HTML after school and got my first paid work designing business cards. In 12+ years, I’ve gone from mobile apps to executive presentations at McKinsey. After that, a colleague and I started <a href="https://new.omburo.com/" target="_blank" rel="noreferrer">ombüro</a>.</p>
         </div>
         <article className="job" id="studio" data-enter="">
-          <span className="jobMark" aria-hidden="true">oü</span>
+          <CompanyMark file="omburo.svg" />
           <div className="jobCompany">
             <span className="eyebrow">Design studio</span>
             <h3><a href="https://new.omburo.com/" target="_blank" rel="noreferrer">ombüro</a></h3>
@@ -73,7 +79,7 @@ function Profile() {
         </article>
         {experience.map(item => (
           <article className="job" id={item.id} key={item.id} data-enter="">
-            <span className="jobMark" aria-hidden="true">{item.logo}</span>
+            <CompanyMark file={item.logo} />
             <div className="jobCompany">
               <span className="eyebrow">{item.period}</span>
               <h3>{item.company}</h3>

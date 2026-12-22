@@ -1,5 +1,535 @@
 [
   {
+    "id": "case-kicks-spy",
+    "source": "https://new.omburo.com/work/products/kicks-spy",
+    "categories": [
+      "products"
+    ],
+    "title": "Kicks Spy",
+    "website": "https://kicksspy.com/",
+    "deck": "I kept finding the shoes I wanted, only to discover that my size was gone. I built Kicks Spy to check the exact pair across US stores and let me know when it came back.",
+    "tags": "Product design, research, development & automation",
+    "services": [
+      "development",
+      "websites",
+      "automation"
+    ],
+    "role": "I started the product, designed the search and recommendation flows, set the rules for verifying stock and set up the first affiliate links. I used Codex throughout the research, prototyping, engineering and testing.",
+    "slug": "kicks-spy",
+    "listing": {
+      "image": {
+        "src": "/assets/case-covers/kicks-spy-scene-1440.webp",
+        "srcSet": "/assets/case-covers/kicks-spy-scene-768.webp 768w, /assets/case-covers/kicks-spy-scene-1440.webp 1440w, /assets/case-covers/kicks-spy-scene-2400.webp 2400w",
+        "sizes": "(max-width: 809px) 100vw, 50vw",
+        "width": 1440,
+        "height": 810,
+        "alt": "Basketball shoes from the Kicks Spy catalog"
+      },
+      "title": "Kicks Spy",
+      "description": "I kept finding the shoes I wanted, only to discover that my size was gone. I built Kicks Spy to check the exact pair across US stores and let me know when it came back.",
+      "tags": "Product design, research, development & automation"
+    },
+    "cover": 1,
+    "openGraph": "/assets/og/kicks-spy.jpg",
+    "chapters": [
+      {
+        "jump": {
+          "id": "search",
+          "title": "Search"
+        },
+        "title": "The page was live. My size was gone.",
+        "body": "One shop had the right color. Another had a better price, but only in a different size. My first prototype, CourtFinder, put basketball shoes from several stores on one screen. By the time Kicks Spy went live on November 8, 2026, the starting point was a simple question. Who has this shoe in my size?",
+        "rows": [
+          2
+        ]
+      },
+      {
+        "title": "What does a size 10 mean?",
+        "body": "On this LeBron 24, a US men’s 10 corresponds to a foot length of 27.1 cm. The label on the shoe says 28 CM. We checked size charts from 47 brands and found that only 18 explicitly gave foot length. I kept the measurements separate so a shopper can see exactly what the brand means.",
+        "rows": [
+          3
+        ]
+      },
+      {
+        "title": "The color changes the offer",
+        "body": "Switching from Royal Aura to The Gifted takes the price from $190 to $210 in this search. It can also change which sizes are available. On a phone, the model name stays in view while the shopper checks the new size grid and follows the link to that retailer.",
+        "rows": [
+          4
+        ]
+      },
+      {
+        "jump": {
+          "id": "reviews",
+          "title": "Reviews"
+        },
+        "title": "A quick read before opening a tab",
+        "body": "I wanted to compare two pairs without losing my place in the grid. Tapping the info icon turns a card over for a short assessment. A second tap opens the full review, where the reader can check the specifications, see the original scores and follow the sources.",
+        "rows": [
+          5
+        ]
+      },
+      {
+        "title": "Why the score says “provisional”",
+        "body": "For indoor basketball, traction carries the most weight. In the LeBron example we had evidence for four of five criteria. Nobody had reported enough wear to judge durability. The card names the missing criterion and keeps the expert’s own score separate from the Kicks Spy assessment.",
+        "rows": [
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      {
+        "jump": {
+          "id": "finder",
+          "title": "Shoe finder"
+        },
+        "title": "“I play indoors. Where do I start?”",
+        "body": "People who have a court and a budget in mind need a different way in. The first mobile form put too many choices on one screen. I split it into sport, fit and preferences. The finder can then suggest up to five pairs from the catalog, with a reason to try each one and a note about fit.",
+        "rows": [
+          8
+        ]
+      },
+      {
+        "title": "Start with the shoes you already like",
+        "body": "Sometimes it’s easier to name a favorite pair than to describe how much cushioning feels right. On desktop, the finder opens above the search bar. Pick one to three familiar models and it compares their construction and review evidence with the rest of the catalog. This route runs on the stored profiles without a new AI request.",
+        "rows": [
+          9
+        ]
+      },
+      {
+        "title": "A shortlist to take to the store",
+        "body": "Here the Ja 3 leads to a Kobe 10 Protro. The result explains what they share and where the fit still needs a try-on. I put the evidence one tap away on mobile. A shopper can look for their size straight away or keep the shortlist as a PDF with links and the prices at the time of the search.",
+        "rows": [
+          10
+        ]
+      },
+      {
+        "title": "One set of controls for eight sports",
+        "body": "IBM Plex Mono makes half sizes, prices and product codes easy to line up. I reserved the yellow highlight for switching sections, used gray for ordinary filter selections and kept the main action black. The same pixel icons and selection states carry through to the compact mobile forms.",
+        "systemLink": "https://kicksspy.com/design-system",
+        "rows": [
+          [
+            11,
+            12
+          ]
+        ]
+      },
+      {
+        "jump": {
+          "id": "telegram",
+          "title": "Telegram"
+        },
+        "title": "Close the tab and keep looking",
+        "body": "Signing in and agreeing to receive alerts are two separate steps. Once the chat is linked, a monitor checks the saved request every six hours. An uncertain stock check stays silent. This reconstructed conversation shows what happens when the exact size returns. In Telegram, /search looks up offers, /find opens the finder and /watches manages saved requests.",
+        "rows": [
+          13
+        ]
+      },
+      {
+        "jump": {
+          "id": "grabber",
+          "title": "Grabber"
+        },
+        "title": "A price can change overnight. A review still matters.",
+        "body": "I started by reading product pages and full video transcripts by hand. Repeating that work every time a store changed a price made little sense. I gave Grabber a daily research cycle while the catalog checks stock about every six hours. An offer belongs to a store, color and size. A research profile belongs to a model and its precise version.",
+        "rows": [
+          14
+        ]
+      },
+      {
+        "title": "Matching the right version",
+        "body": "A test of the Nike Phantom 6 Low on soft ground tells us little about the High version on a different sole. Grabber checks the product code and construction before linking the two records. By November 9, the private research database held 364 full video transcripts for 334 models. Grabber keeps the timestamps so a reviewer can go back to the exact claim. Shoppers see a short summary, supporting links and any gaps in the evidence.",
+        "rows": [
+          16
+        ]
+      },
+      {
+        "title": "What a missing tag costs",
+        "body": "A shoe can be in stock and still disappear when someone selects Day hiking. I added an editor so a reviewer could fix an individual category or photo without rewriting the import rules. This reconstruction shows how a manual choice survives the next update. It leaves the store’s stock status untouched.",
+        "rows": [
+          15
+        ]
+      },
+      {
+        "title": "The same 354 models, before and after",
+        "body": "On November 18, we checked a fixed set of hiking models with confirmed stock. After reviewing how we assigned categories, the number without a subcategory fell from 217 to 43. That made 174 more models discoverable through a use filter. The remaining gaps stayed open for review.",
+        "rows": [
+          17
+        ]
+      },
+      {
+        "jump": {
+          "id": "delivery",
+          "title": "Delivery pilot"
+        },
+        "title": "Would you order it at this price?",
+        "body": "For US stores, I tested affiliate links with ANTA. A click only tells me that someone visited the retailer. I tested a second route for shoppers in Russia. A postal code was enough to compare delivery times and see the full price in rubles. The final button recorded interest without taking payment or collecting a street address. This English walkthrough uses sample quotes.",
+        "rows": [
+          18
+        ]
+      },
+      {
+        "jump": {
+          "id": "results",
+          "title": "Results"
+        },
+        "title": "How much of the catalog could we verify?",
+        "body": "On December 22, the eight sport sections listed 4,553 offers. Of those, 2,124 had a confirmed size and a positive US dollar price in the previous 24 hours. Each offer ID counts once within its sport. One model can appear in several stores, colors or sports.",
+        "demo": "kicks-catalog"
+      },
+      {
+        "title": "Back to the original question",
+        "body": "CourtFinder started with basketball. By November 18, the research database held 1,718 profiles. Sharing that work across the store listings, the finder and Telegram meant I could update an offer without reprocessing a single review. It also meant a pair I used to wear could still help me choose the next one, even after stores stopped selling it.",
+        "rows": [
+          19
+        ]
+      },
+      {
+        "title": "What I’d check next",
+        "body": "A tester asked whether saving a foot measurement could take the guesswork out of the next search. I’d start with brands that publish reliable conversion charts, then check whether shoppers reach a matching offer more often. I also want to verify alerts across all eight sports before expanding them to new releases."
+      }
+    ],
+    "artwork": {
+      "2": {
+        "label": "Search · Desktop",
+        "light": false
+      },
+      "3": {
+        "label": "Colorways and sizing",
+        "light": false
+      },
+      "4": {
+        "label": "Sizing · Mobile",
+        "light": true
+      },
+      "5": {
+        "label": "Quick take and sources",
+        "light": false
+      },
+      "8": {
+        "label": "Shoe finder · Mobile",
+        "light": false
+      },
+      "9": {
+        "label": "Similar shoes · Desktop",
+        "light": false
+      },
+      "10": {
+        "label": "Shortlist · Mobile",
+        "light": false
+      },
+      "13": {
+        "label": "Telegram · Reconstructed chat",
+        "light": false
+      },
+      "15": {
+        "label": "Catalog editor · Example",
+        "light": false
+      },
+      "16": {
+        "label": "Hiking · Desktop",
+        "light": false
+      },
+      "17": {
+        "label": "Classification audit",
+        "light": true
+      },
+      "18": {
+        "label": "Delivery pilot · Sample quote",
+        "light": false
+      }
+    },
+    "media": {
+      "1": {
+        "alt": "The Kicks Spy mobile catalog between two moving rows of basketball shoes",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/kicks-spy/01-1920.mp4",
+          "mobile": "/assets/cases/kicks-spy/01-1024.mp4",
+          "width": 1920,
+          "height": 1080,
+          "label": "The Kicks Spy mobile catalog between two moving rows of basketball shoes",
+          "showLabel": true,
+          "poster": "/assets/cases/kicks-spy/01-1440.webp"
+        }
+      },
+      "2": {
+        "alt": "Searching for a Nike LeBron 24 in US Men 10 and opening a matching offer",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/kicks-spy/02-1920.mp4",
+          "mobile": "/assets/cases/kicks-spy/02-1024.mp4",
+          "width": 1920,
+          "height": 1080,
+          "label": "Searching for a Nike LeBron 24 in US Men 10 and opening a matching offer",
+          "showLabel": true,
+          "poster": "/assets/cases/kicks-spy/02-1440.webp"
+        }
+      },
+      "3": {
+        "alt": "Switching from a US size to foot length and comparing two colorways",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/kicks-spy/03-1920.mp4",
+          "mobile": "/assets/cases/kicks-spy/03-1024.mp4",
+          "width": 1920,
+          "height": 1080,
+          "label": "Switching from a US size to foot length and comparing two colorways",
+          "showLabel": true,
+          "poster": "/assets/cases/kicks-spy/03-1440.webp"
+        }
+      },
+      "4": {
+        "alt": "Choosing a color, size and measurement on a phone",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/kicks-spy/04-1920.mp4",
+          "mobile": "/assets/cases/kicks-spy/04-1024.mp4",
+          "width": 1920,
+          "height": 1080,
+          "label": "Choosing a color, size and measurement on a phone",
+          "showLabel": true,
+          "portrait": {
+            "desktop": "/assets/cases/kicks-spy/04-portrait.mp4",
+            "mobile": "/assets/cases/kicks-spy/04-portrait.mp4",
+            "width": 864,
+            "height": 1080,
+            "poster": "/assets/cases/kicks-spy/04-portrait.webp",
+            "label": "Choosing a color, size and measurement on a phone"
+          },
+          "poster": "/assets/cases/kicks-spy/04-1440.webp"
+        }
+      },
+      "5": {
+        "alt": "Flipping a product card, opening the rating and following the evidence to an expert review",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/kicks-spy/05-1920.mp4",
+          "mobile": "/assets/cases/kicks-spy/05-1024.mp4",
+          "width": 1920,
+          "height": 1080,
+          "label": "Flipping a product card, opening the rating and following the evidence to an expert review",
+          "showLabel": true,
+          "poster": "/assets/cases/kicks-spy/05-1440.webp"
+        }
+      },
+      "6": {
+        "alt": "Nike G.T. Cut 4 basketball shoes in the Specter colorway",
+        "still": {
+          "src": "/assets/cases/kicks-spy/06-1440.webp",
+          "srcSet": "/assets/cases/kicks-spy/06-768.webp 768w, /assets/cases/kicks-spy/06-1440.webp 1440w, /assets/cases/kicks-spy/06-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Nike G.T. Cut 4 basketball shoes in the Specter colorway"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/kicks-spy/06-2400.webp"
+      },
+      "7": {
+        "alt": "Indoor basketball weights. Traction 30%, lockdown and stability 25%, impact protection 20%, upper comfort 15% and durability 10%",
+        "still": {
+          "src": "/assets/cases/kicks-spy/07-1440.webp",
+          "srcSet": "/assets/cases/kicks-spy/07-768.webp 768w, /assets/cases/kicks-spy/07-1440.webp 1440w, /assets/cases/kicks-spy/07-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Indoor basketball weights. Traction 30%, lockdown and stability 25%, impact protection 20%, upper comfort 15% and durability 10%"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/kicks-spy/07-2400.webp"
+      },
+      "8": {
+        "alt": "Three steps on mobile to select a court, foot width, priorities and budget",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/kicks-spy/08-1920.mp4",
+          "mobile": "/assets/cases/kicks-spy/08-1024.mp4",
+          "width": 1920,
+          "height": 1080,
+          "label": "Three steps on mobile to select a court, foot width, priorities and budget",
+          "showLabel": true,
+          "portrait": {
+            "desktop": "/assets/cases/kicks-spy/08-portrait.mp4",
+            "mobile": "/assets/cases/kicks-spy/08-portrait.mp4",
+            "width": 864,
+            "height": 1080,
+            "poster": "/assets/cases/kicks-spy/08-portrait.webp",
+            "label": "Three steps on mobile to select a court, foot width, priorities and budget"
+          },
+          "poster": "/assets/cases/kicks-spy/08-1440.webp"
+        }
+      },
+      "9": {
+        "alt": "Finding similar shoes on desktop using a Nike Ja 3 as a reference",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/kicks-spy/09-1920.mp4",
+          "mobile": "/assets/cases/kicks-spy/09-1024.mp4",
+          "width": 1920,
+          "height": 1080,
+          "label": "Finding similar shoes on desktop using a Nike Ja 3 as a reference",
+          "showLabel": true,
+          "poster": "/assets/cases/kicks-spy/09-1440.webp"
+        }
+      },
+      "10": {
+        "alt": "Selecting a familiar pair, checking the sources and opening PDF export on a phone",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/kicks-spy/10-1920.mp4",
+          "mobile": "/assets/cases/kicks-spy/10-1024.mp4",
+          "width": 1920,
+          "height": 1080,
+          "label": "Selecting a familiar pair, checking the sources and opening PDF export on a phone",
+          "showLabel": true,
+          "portrait": {
+            "desktop": "/assets/cases/kicks-spy/10-portrait.mp4",
+            "mobile": "/assets/cases/kicks-spy/10-portrait.mp4",
+            "width": 864,
+            "height": 1080,
+            "poster": "/assets/cases/kicks-spy/10-portrait.webp",
+            "label": "Selecting a familiar pair, checking the sources and opening PDF export on a phone"
+          },
+          "poster": "/assets/cases/kicks-spy/10-1440.webp"
+        }
+      },
+      "11": {
+        "alt": "The Kicks Spy detective and IBM Plex Mono type specimen",
+        "still": {
+          "src": "/assets/cases/kicks-spy/11-1440.webp",
+          "srcSet": "/assets/cases/kicks-spy/11-768.webp 768w, /assets/cases/kicks-spy/11-1440.webp 1440w, /assets/cases/kicks-spy/11-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "The Kicks Spy detective and IBM Plex Mono type specimen"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/kicks-spy/11-2400.webp"
+      },
+      "12": {
+        "alt": "Pixel icons from the live design system for search, size charts, tracking and other controls",
+        "still": {
+          "src": "/assets/cases/kicks-spy/12-1440.webp",
+          "srcSet": "/assets/cases/kicks-spy/12-768.webp 768w, /assets/cases/kicks-spy/12-1440.webp 1440w, /assets/cases/kicks-spy/12-2400.webp 2400w",
+          "sizes": "(max-width: 809px) 100vw, 50vw",
+          "width": 1440,
+          "height": 1080,
+          "alt": "Pixel icons from the live design system for search, size charts, tracking and other controls"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/kicks-spy/12-2400.webp"
+      },
+      "13": {
+        "alt": "Reconstructed Telegram conversation from linking the chat to a restock alert and a return to the store offer",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/kicks-spy/13-1920.mp4",
+          "mobile": "/assets/cases/kicks-spy/13-1024.mp4",
+          "width": 1920,
+          "height": 1080,
+          "label": "Reconstructed Telegram conversation from linking the chat to a restock alert and a return to the store offer",
+          "showLabel": true,
+          "portrait": {
+            "desktop": "/assets/cases/kicks-spy/13-portrait.mp4",
+            "mobile": "/assets/cases/kicks-spy/13-portrait.mp4",
+            "width": 864,
+            "height": 1080,
+            "poster": "/assets/cases/kicks-spy/13-portrait.webp",
+            "label": "Reconstructed Telegram conversation from linking the chat to a restock alert and a return to the store offer"
+          },
+          "poster": "/assets/cases/kicks-spy/13-1440.webp"
+        }
+      },
+      "14": {
+        "alt": "How Grabber connects retailer listings to model research for the website, finder and Telegram",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/kicks-spy/14-1920.mp4",
+          "mobile": "/assets/cases/kicks-spy/14-1024.mp4",
+          "width": 1920,
+          "height": 1080,
+          "label": "How Grabber connects retailer listings to model research for the website, finder and Telegram",
+          "showLabel": true,
+          "portrait": {
+            "desktop": "/assets/cases/kicks-spy/14-portrait.mp4",
+            "mobile": "/assets/cases/kicks-spy/14-portrait.mp4",
+            "width": 864,
+            "height": 1080,
+            "poster": "/assets/cases/kicks-spy/14-portrait.webp",
+            "label": "How Grabber connects retailer listings to model research for the website, finder and Telegram"
+          },
+          "poster": "/assets/cases/kicks-spy/14-1440.webp"
+        }
+      },
+      "15": {
+        "alt": "An illustrated example of an editor saving a category that survives the next catalog import",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/kicks-spy/15-1920.mp4",
+          "mobile": "/assets/cases/kicks-spy/15-1024.mp4",
+          "width": 1920,
+          "height": 1080,
+          "label": "An illustrated example of an editor saving a category that survives the next catalog import",
+          "showLabel": true,
+          "poster": "/assets/cases/kicks-spy/15-1440.webp"
+        }
+      },
+      "16": {
+        "alt": "Browsing hiking categories and checking an Altra Lone Peak 9 with no confirmed size or final score",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/kicks-spy/16-1920.mp4",
+          "mobile": "/assets/cases/kicks-spy/16-1024.mp4",
+          "width": 1920,
+          "height": 1080,
+          "label": "Browsing hiking categories and checking an Altra Lone Peak 9 with no confirmed size or final score",
+          "showLabel": true,
+          "poster": "/assets/cases/kicks-spy/16-1440.webp"
+        }
+      },
+      "17": {
+        "alt": "Hiking classification coverage rises from 137 to 311 of the same 354 models",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/kicks-spy/17-1920.mp4",
+          "mobile": "/assets/cases/kicks-spy/17-1024.mp4",
+          "width": 1920,
+          "height": 1080,
+          "label": "Hiking classification coverage rises from 137 to 311 of the same 354 models",
+          "showLabel": true,
+          "poster": "/assets/cases/kicks-spy/17-1440.webp"
+        }
+      },
+      "18": {
+        "alt": "Illustrative English version of the delivery pilot with example prices and an expression of interest",
+        "still": null,
+        "video": {
+          "desktop": "/assets/cases/kicks-spy/18-1920.mp4",
+          "mobile": "/assets/cases/kicks-spy/18-1024.mp4",
+          "width": 1920,
+          "height": 1080,
+          "label": "Illustrative English version of the delivery pilot with example prices and an expression of interest",
+          "showLabel": true,
+          "poster": "/assets/cases/kicks-spy/18-1440.webp"
+        }
+      },
+      "19": {
+        "alt": "The Kicks Spy detective comparing two shoes through a magnifying glass",
+        "still": {
+          "src": "/assets/cases/kicks-spy/19-1440.webp",
+          "srcSet": "/assets/cases/kicks-spy/19-768.webp 768w, /assets/cases/kicks-spy/19-1440.webp 1440w, /assets/cases/kicks-spy/19-2400.webp 2400w",
+          "sizes": "100vw",
+          "width": 1440,
+          "height": 810,
+          "alt": "The Kicks Spy detective comparing two shoes through a magnifying glass"
+        },
+        "video": null,
+        "fullSize": "/assets/cases/kicks-spy/19-2400.webp"
+      }
+    }
+  },
+  {
     "id": "case-belka",
     "position": 2,
     "source": "https://new.omburo.com/work/websites/belka-digital",

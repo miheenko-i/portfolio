@@ -19,9 +19,11 @@ npm run build
 ## Edit content
 
 Profile, jobs and skills are in `src/App.jsx`. Shared navigation and
-contact details are in `src/Interface.jsx`. The ordered `reel` in
-`vite.config.js` pairs case slugs with video frame keys. The homepage
-selection in `src/work/Archive.jsx` is independent of the reel.
+contact details are in `src/Interface.jsx`. The two synchronized cuts of the
+homepage film and their posters are in `public/reel`. The frame markers in
+`src/work/reel.json` control the case links and return positions for both cuts.
+The homepage selection in `src/work/Archive.jsx` is independent of the reel.
+Choose its preview clips by media key in `previews` in `vite.config.js`.
 Upcoming titles stay plain text until a case is ready.
 
 ## Work
