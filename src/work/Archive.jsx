@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react'
-import { BookOpen, LayoutGrid, FileClock, UserRound } from 'lucide-react'
+import { flushSync } from 'react-dom'
+import { BookOpen, Layers, LayoutGrid, List, FileClock, UserRound } from 'lucide-react'
 import listing from 'virtual:listing'
 import { productStories } from '../cases'
 import { resolveMedia } from './paths'
@@ -33,10 +34,11 @@ export function readingPath(slug) {
   let label = 'All work'
   let back = workUrl + '#work-' + slug
   if ((from === 'reel' || from === 'home') && group.includes(slug)) {
-    origin = '?from=' + from
+    const list = from === 'home' && query.get('view') === 'list'
+    origin = '?from=' + from + (list ? '&view=list' : '')
     sequence = group
     label = from === 'reel' ? 'Home' : 'Selected work'
-    back = base + (from === 'reel' ? '?reel=' + slug : '#work-' + slug)
+    back = from === 'reel' ? base + '?reel=' + slug : base + (list ? '?view=list' : '') + '#work-' + slug
   } else if (from === 'skills') {
     label = 'Skills'
     back = base + '#skills'
@@ -80,14 +82,50 @@ export function WorkCard({ card, origin = '' }) {
 }
 
 export function Selection() {
+  const isList = () => new URLSearchParams(location.search).get('view') === 'list'
+  const [list, setList] = useState(isList)
+  useEffect(() => {
+    const restore = () => setList(isList())
+    window.addEventListener('popstate', restore)
+    return () => window.removeEventListener('popstate', restore)
+  }, [])
+
+  function changeView(showList) {
+    if (showList === list) return
+    const url = new URL(location.href)
+    if (showList) url.searchParams.set('view', 'list')
+    else url.searchParams.delete('view')
+    history.replaceState(history.state, '', url)
+    if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setList(showList)
+      return
+    }
+    const root = document.documentElement
+    const layout = showList ? 'list' : 'stack'
+    root.dataset.workSwitch = layout
+    const transition = document.startViewTransition(() => flushSync(() => setList(showList)))
+    transition.ready.catch(() => {})
+    transition.finished.then(() => {
+      if (root.dataset.workSwitch === layout) delete root.dataset.workSwitch
+    })
+  }
+
   return (
     <section className="section workSection" id="work" data-section="work">
       <div className="sectionHead">
         <SectionTitle>Selected work</SectionTitle>
-        <a className="inlineLink" href={workUrl}>All projects ({cards.length + productStories.length}) <LayoutGrid /></a>
+        <div className="workTools">
+          <div role="group" aria-label="Selected work layout" className="workViews">
+            <button type="button" title="Stacked cards" aria-label="Stacked cards" aria-pressed={!list}
+              onClick={() => changeView(false)}><Layers /></button>
+            <button type="button" title="Compact list" aria-label="Compact list" aria-pressed={list}
+              onClick={() => changeView(true)}><List /></button>
+          </div>
+          <a className="inlineLink" href={workUrl}>All projects ({cards.length + productStories.length})</a>
+        </div>
       </div>
       <div className="workList">
-        <WorkStack projects={selected.map(getCard)} workUrl={workUrl} />
+        <WorkStack projects={selected.map(getCard)} workUrl={workUrl} list={list} />
         <article className="mediaWork" id="presentations" data-enter="">
           <span className="eyebrow">McKinsey &amp; Company</span>
           <span className="eyebrow">Media design / 2019–2022</span>

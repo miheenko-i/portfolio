@@ -28,6 +28,27 @@
   object-fit: cover;
   animation-duration: .48s;
 }
+/* Keep the header still when switching layouts and move the films to their new rows. */
+:root[data-work-switch] .stackFilm { view-transition-name: var(--preview); view-transition-class: film; }
+:root[data-work-switch]::view-transition-old(root),
+:root[data-work-switch]::view-transition-new(root) { animation: none; }
+:root[data-work-switch]::view-transition-old(root) { opacity: 0; }
+::view-transition-group(.film) { animation-duration: .42s; animation-timing-function: var(--ease); }
+::view-transition-old(.film), ::view-transition-new(.film) {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  animation-duration: .32s;
+}
+@keyframes showWorkCopy {
+  from { opacity: 0; transform: translateY(.5rem); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-work-switch="list"] .rowCopy > * {
+    animation: showWorkCopy .18s var(--ease) calc(.2s + var(--level) * 12ms) backwards;
+  }
+  :root[data-work-switch="stack"] .stackCopy { animation: showWorkCopy .24s var(--ease) .14s backwards; }
+}
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-group(*), ::view-transition-new(*), ::view-transition-old(*) { animation: none !important; }
 }

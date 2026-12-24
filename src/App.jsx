@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react'
 import { BookOpen } from 'lucide-react'
+import '@fontsource-variable/stack-sans-headline'
 import '@fontsource-variable/tiktok-sans/standard.css'
 import './style.css'
 import './transitions'

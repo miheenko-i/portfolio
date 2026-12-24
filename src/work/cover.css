@@ -1,5 +1,6 @@
 .cover {
   position: relative;
+  overflow-x: clip;
   display: flex;
   flex-direction: column;
   min-height: 94svh;
@@ -39,14 +40,14 @@
   justify-content: flex-start;
   gap: .115em;
 }
-.cover h1 .lettering { position: relative; z-index: 3; pointer-events: auto; transform-origin: 0 0; }
+.cover h1 .lettering { position: relative; z-index: 3; pointer-events: auto; transform-origin: 0 0; flex: none; }
 .headshot {
   position: relative;
   z-index: 3;
   transform-origin: 0 0;
   pointer-events: auto;
   display: block;
-  height: .71em;
+  height: 1cap;
   flex: none;
   aspect-ratio: 1.32;
   overflow: hidden;

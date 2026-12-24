@@ -12,32 +12,16 @@ export function masthead(bar, request) {
   const words = title.querySelectorAll('.lettering')
   const reduce = matchMedia('(prefers-reduced-motion: reduce)')
   const rest = springValue(0, { stiffness: 104, damping: 16, mass: 1 })
-  let distance, origin, pieces, picture, restingScale
+  let distance, origin, pieces, picture, initialScale, restingScale
   let ready = false, hover = false, focused = false, wasDocked = false
   let settle
 
-  // Fit the two words using TikTok Sans' width axis. Keep the portrait and both gaps fixed.
-  function fitName(width) {
-    if (innerWidth <= 640) {
-      title.style.removeProperty('--width-axis')
-      return
-    }
-    const gap = parseFloat(getComputedStyle(title).columnGap)
-    const available = width - portrait.offsetWidth - 2 * gap
-    const measureAt = axis => {
-      title.style.setProperty('--width-axis', axis)
-      return words[0].offsetWidth + words[1].offsetWidth
-    }
-    const normal = measureAt(100)
-    const other = available < normal ? 90 : 125
-    const difference = measureAt(other) - normal
-    const axis = difference ? 100 + (available - normal) * (other - 100) / difference : 94
-    title.style.setProperty('--width-axis', Math.max(88, Math.min(127, axis)))
-  }
-
   function measure() {
     const rect = stage.getBoundingClientRect()
-    fitName(rect.width)
+    // Measure before transforms so the portrait and both words keep the same proportions.
+    const naturalWidth = words[1].offsetLeft + words[1].offsetWidth
+    const fit = naturalWidth ? rect.width / naturalWidth : 1
+    initialScale = innerWidth <= 640 ? Math.min(1, fit) : fit
     origin = rect.top + scrollY
     distance = Math.max(160, Math.min(360, innerHeight * .36))
     const gap = parseFloat(getComputedStyle(bar).columnGap)
@@ -61,7 +45,7 @@ export function masthead(bar, request) {
     const shrink = reduce.matches ? 0 : rest.get()
     if (docked && wasDocked) return
     wasDocked = docked
-    const scale = 1 - shrink * (1 - restingScale)
+    const scale = initialScale * (1 - shrink * (1 - restingScale))
     const t = reduce.matches ? 0 : 1 - (1 - progress) ** 2
     const vertical = t ** 2.6
     const compensation = reduce.matches ? 0 : Math.min(scrollY, distance)

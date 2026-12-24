@@ -124,6 +124,28 @@ test('home links to the complete archive and keeps unpublished work out of the s
   for (const item of productCases) assert.ok(container.querySelector(`#work-${item.id}[href="/portfolio/work/${item.id}/"]`))
 })
 
+test('the compact selection preserves previews and returns to the chosen row', async () => {
+  await mount('/portfolio/#work')
+  const buttons = container.querySelectorAll('.workViews button')
+  const preview = container.querySelector('#work-kicks-spy video')
+  await click(buttons[1])
+  assert.equal(buttons[1].getAttribute('aria-pressed'), 'true')
+  assert.equal(container.querySelector('#work-kicks-spy video'), preview)
+  assert.equal(container.querySelectorAll('.rowCopy').length, 7)
+  const link = container.querySelector('#work-kicks-spy').getAttribute('href')
+  assert.equal(link, '/portfolio/work/kicks-spy/?from=home&view=list')
+  await mount(link)
+  const back = container.querySelector('.studyBar a').getAttribute('href')
+  assert.equal(back, '/portfolio/?view=list#work-kicks-spy')
+  assert.equal(container.querySelector('.studyBar > a:last-child').getAttribute('href'), '/portfolio/work/homesmile/?from=home&view=list')
+  await mount(back)
+  assert.ok(container.querySelector('#work-kicks-spy .rowCopy'))
+  await click(container.querySelector('.workViews button'))
+  assert.equal(location.search, '')
+  assert.equal(location.hash, '#work-kicks-spy')
+  assert.ok(container.querySelector('#work-kicks-spy .stackStory'))
+})
+
 test('the two reel cuts share the same public case links and loop back to Kicks Spy', async () => {
   const { duration, fps, timeline } = JSON.parse(await readFile(new URL('../src/work/reel.json', import.meta.url)))
   assert.equal(timeline[0].frame, 0)

@@ -1,6 +1,6 @@
 :root {
   --font-body: "TikTok Sans Variable", Arial, sans-serif;
-  --font-heading: var(--font-body);
+  --font-heading: "Stack Sans Headline Variable", var(--font-body);
   --paper: #fafaf8;
   --text: #161615;
   --muted: #62625e;
@@ -29,12 +29,10 @@
   scroll-behavior: smooth;
 }
 * { box-sizing: border-box; }
-body, h1, h2, h3, p, figure { margin: 0; }
-h1, h2, h3 { font-weight: 490; line-height: 1.03; text-wrap: balance; }
-h1, h2:not(.eyebrow), h3 { font-kerning: normal; font-variation-settings: 'opsz' 36, 'wdth' var(--width-axis); }
-h1 { --width-axis: 94; font-size: var(--display); line-height: .96; }
-h2 { --width-axis: 91; }
-h3 { --width-axis: 93; font-size: var(--medium); }
+body, h1, h2, h3, h4, p, figure { margin: 0; }
+h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 490; font-kerning: normal; line-height: 1.03; text-wrap: balance; }
+h1 { font-size: var(--display); line-height: .96; }
+h3 { font-size: var(--medium); scale: .98 1; transform-origin: left center; }
 p { text-wrap: pretty; }
 ::selection { color: var(--paper); background: #242422; }
 a, button { -webkit-tap-highlight-color: transparent; }
@@ -103,7 +101,7 @@ button { background: none; padding: 0; border: 0; cursor: pointer; color: inheri
 .brandArea > * { grid-area: 1 / 1; }
 .brand, .desktopNav, .navTools { display: flex; align-items: center; }
 .brand { min-height: 44px; }
-.brandText { font-weight: 590; }
+.brandText { font-family: var(--font-heading); font-weight: 540; }
 .brandText, .brandRole { white-space: nowrap; }
 .brandRole { color: var(--muted); pointer-events: none; }
 .topbar:not(.compact) .brandArea .brandText, .compact .brandRole { opacity: 0; }
